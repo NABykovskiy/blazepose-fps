@@ -1,0 +1,49 @@
+{
+  "run_id": "20261207T141309.830545Z",
+  "checks": [
+    {
+      "condition": "jazz_d01_k01_p00",
+      "frames": 1259,
+      "landmark_rows": 41547,
+      "events": 16,
+      "status": "passed"
+    },
+    {
+      "condition": "jazz_d01_k02_p00",
+      "frames": 630,
+      "landmark_rows": 20790,
+      "events": 19,
+      "status": "passed"
+    },
+    {
+      "condition": "jazz_d01_k03_p00",
+      "frames": 420,
+      "landmark_rows": 13860,
+      "events": 19,
+      "status": "passed"
+    },
+    {
+      "condition": "jazz_d01_k04_p00",
+      "frames": 315,
+      "landmark_rows": 10395,
+      "events": 18,
+      "status": "passed"
+    },
+    {
+      "condition": "jazz_d01_k06_p00",
+      "frames": 210,
+      "landmark_rows": 6930,
+      "events": 21,
+      "status": "passed"
+    },
+    {
+      "condition": "jazz_d01_k12_p00",
+      "frames": 105,
+      "landmark_rows": 3465,
+      "events": 18,
+      "status": "passed"
+    }
+  ],
+  "accuracy_evaluated": false,
+  "status": "passed"
+}

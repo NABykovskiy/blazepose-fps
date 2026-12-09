@@ -1,0 +1,59 @@
+{
+  "study": "BlazePose input frame rate pilot",
+  "status": "technical_pilot_not_accuracy_evaluation",
+  "source_rate": "60000/1001",
+  "clips": [
+    {
+      "id": "jazz_d01",
+      "filename": "gJS_sFM_c01_d01_mJS3_ch04.mp4",
+      "start_seconds": 12,
+      "end_seconds": 32,
+      "pilot_enabled": true
+    },
+    {
+      "id": "hiphop_d22",
+      "filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+      "start_seconds": 6,
+      "end_seconds": 30,
+      "pilot_enabled": false
+    },
+    {
+      "id": "hiphop_d23",
+      "filename": "gMH_sFM_c01_d23_mMH3_ch11.mp4",
+      "start_seconds": 10,
+      "end_seconds": 34,
+      "pilot_enabled": false
+    }
+  ],
+  "sampling": {
+    "factors": [1, 2, 3, 4, 6, 12],
+    "phases": [0],
+    "phase_anchor": "original_video_frame_zero",
+    "warmup_seconds": 1
+  },
+  "model": {
+    "variant": "full",
+    "running_mode": "VIDEO",
+    "delegate": "CPU",
+    "num_poses": 1,
+    "min_pose_detection_confidence": 0.5,
+    "min_pose_presence_confidence": 0.5,
+    "min_tracking_confidence": 0.5,
+    "output_segmentation_masks": false
+  },
+  "event_detector": {
+    "event": "wrist_crosses_same_side_shoulder_upward_in_image",
+    "min_visibility": 0.5,
+    "min_presence": 0.5,
+    "rearm_margin_torso_fraction": 0.05,
+    "minimum_interval_seconds": 0.2,
+    "time_assignment": "first_retained_frame_at_or_above_shoulder",
+    "interpolation": false,
+    "external_smoothing": false,
+    "parameters_status": "provisional_pilot_not_validated"
+  },
+  "reference": {
+    "status": "incomplete_assistant_visual_candidates_require_human_review",
+    "used_for_accuracy_metrics": false
+  }
+}

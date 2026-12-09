@@ -1,0 +1,74 @@
+{
+  "review_request_id": "hiphop_d22_review_01",
+  "clip_id": "hiphop_d22",
+  "status": "human_observations_recorded_partial_clip_not_frozen_reference",
+  "reviewer_kind": "human",
+  "recorded_by": "AI_assistant",
+  "feedback_verbatim_ru": "на sheet_000.png: кадр 476 - лево запястье выше плеча, 477, 478, 479  - левое запястье тоже выше плеча\nна sheet_000.png: кадр 479 - левое запястье выше плеча\nНа остальных все ниже\n\n\nДля sheet_001.png: 480, 481, 482, 483 - оба запястья выше плеча\n\n483, 484 - левое запястье выше, правое одинаково\n485 - левое выше, правое ниже\n486 - левое выше, правое ниже,\n487 , 488, 489, 490, 491 - оба ниже",
+  "interpretation_notes": [
+    "The repeated left-wrist statement for frame479 is retained literally, not reassigned to the right wrist.",
+    "The unlisted wrist states in sheet_000 are interpreted as below according to the reviewer's statement that all others are below.",
+    "Right wrist at frame483 is described both as above and at shoulder level. Preserve that distinction as unresolved; both descriptions satisfy the detector-independent at-or-above event state and yield the same earlier crossing bracket.",
+    "Only the presented frames468-491 have been reviewed here; this is not a complete reference for the recording."
+  ],
+  "source_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+  "source_identity_manifest": "results/20261208T140321.883605Z/manifest.json",
+  "frame_rate": "60000/1001",
+  "frame_indices_zero_based": true,
+  "start_frame": 468,
+  "end_frame": 491,
+  "frame_step": 1,
+  "selection_basis": "Previously recorded non-exhaustive visual candidates in reference_candidates.csv; not a complete review of this recording.",
+  "review_manifest": "review_frames/hiphop_d22_human_review_01/index.json",
+  "images": [
+    "review_frames/hiphop_d22_human_review_01/sheet_000.png",
+    "review_frames/hiphop_d22_human_review_01/sheet_001.png"
+  ],
+  "display": {
+    "source_only_no_pose_overlays": true,
+    "crop_xywh": [650, 330, 600, 400],
+    "pixel_scale": 1,
+    "all_presented_sheets_visually_checked": true
+  },
+  "questions": [
+    {
+      "id": "H22-01",
+      "side": "left",
+      "image_side_in_this_window": "right",
+      "question_ru": "Видно ли пересечение левым запястьем уровня своего плеча снизу вверх? Если да, укажите последний кадр ниже и первый кадр на уровне или выше; если границу определить нельзя, укажите неопределённый диапазон.",
+      "response": {
+        "event_presence": "present_per_reviewer",
+        "last_below_frame": 475,
+        "first_at_or_above_frame": 476,
+        "timing_basis": "adjacent_presented_source_frames_from_human_report",
+        "wrist_states": [
+          {"start_frame": 468, "end_frame": 475, "state": "below"},
+          {"start_frame": 476, "end_frame": 486, "state": "above"},
+          {"start_frame": 487, "end_frame": 491, "state": "below"}
+        ]
+      }
+    },
+    {
+      "id": "H22-02",
+      "side": "right",
+      "image_side_in_this_window": "left",
+      "question_ru": "Видно ли пересечение правым запястьем уровня своего плеча снизу вверх? Если да, укажите последний кадр ниже и первый кадр на уровне или выше; если границу определить нельзя, укажите неопределённый диапазон.",
+      "response": {
+        "event_presence": "present_per_reviewer",
+        "last_below_frame": 479,
+        "first_at_or_above_frame": 480,
+        "timing_basis": "adjacent_presented_source_frames_from_human_report",
+        "wrist_states": [
+          {"start_frame": 468, "end_frame": 479, "state": "below"},
+          {"start_frame": 480, "end_frame": 482, "state": "above"},
+          {"start_frame": 483, "end_frame": 483, "state": "at_or_above", "note": "Conflicting above/equal descriptions retained; no ambiguity in binary event state."},
+          {"start_frame": 484, "end_frame": 484, "state": "at_level"},
+          {"start_frame": 485, "end_frame": 491, "state": "below"}
+        ]
+      }
+    }
+  ],
+  "uncertainty": "Shoulder joint centres are obscured by loose clothing and wrist motion is blurred; sleeve silhouette alone is not an anatomical shoulder label.",
+  "reference_updated": false,
+  "accuracy_metrics_updated": false
+}

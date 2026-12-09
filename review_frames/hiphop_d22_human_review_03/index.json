@@ -1,0 +1,120 @@
+{
+  "video_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+  "pose_predictions_used": false,
+  "frame_indices_zero_based": true,
+  "crop": [
+    650,
+    330,
+    600,
+    400
+  ],
+  "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a",
+  "sheets": [
+    {
+      "file": "sheet_000.png",
+      "frames": [
+        {
+          "frame_index": 568,
+          "time_fraction_seconds": "71071/7500"
+        },
+        {
+          "frame_index": 569,
+          "time_fraction_seconds": "569569/60000"
+        },
+        {
+          "frame_index": 570,
+          "time_fraction_seconds": "19019/2000"
+        },
+        {
+          "frame_index": 571,
+          "time_fraction_seconds": "571571/60000"
+        },
+        {
+          "frame_index": 572,
+          "time_fraction_seconds": "143143/15000"
+        },
+        {
+          "frame_index": 573,
+          "time_fraction_seconds": "191191/20000"
+        },
+        {
+          "frame_index": 574,
+          "time_fraction_seconds": "287287/30000"
+        },
+        {
+          "frame_index": 575,
+          "time_fraction_seconds": "23023/2400"
+        },
+        {
+          "frame_index": 576,
+          "time_fraction_seconds": "6006/625"
+        },
+        {
+          "frame_index": 577,
+          "time_fraction_seconds": "577577/60000"
+        },
+        {
+          "frame_index": 578,
+          "time_fraction_seconds": "289289/30000"
+        },
+        {
+          "frame_index": 579,
+          "time_fraction_seconds": "193193/20000"
+        }
+      ]
+    },
+    {
+      "file": "sheet_001.png",
+      "frames": [
+        {
+          "frame_index": 600,
+          "time_fraction_seconds": "1001/100"
+        },
+        {
+          "frame_index": 601,
+          "time_fraction_seconds": "601601/60000"
+        },
+        {
+          "frame_index": 602,
+          "time_fraction_seconds": "301301/30000"
+        },
+        {
+          "frame_index": 603,
+          "time_fraction_seconds": "201201/20000"
+        },
+        {
+          "frame_index": 604,
+          "time_fraction_seconds": "151151/15000"
+        },
+        {
+          "frame_index": 605,
+          "time_fraction_seconds": "121121/12000"
+        },
+        {
+          "frame_index": 606,
+          "time_fraction_seconds": "101101/10000"
+        },
+        {
+          "frame_index": 607,
+          "time_fraction_seconds": "607607/60000"
+        },
+        {
+          "frame_index": 608,
+          "time_fraction_seconds": "19019/1875"
+        },
+        {
+          "frame_index": 609,
+          "time_fraction_seconds": "203203/20000"
+        },
+        {
+          "frame_index": 610,
+          "time_fraction_seconds": "61061/6000"
+        },
+        {
+          "frame_index": 611,
+          "time_fraction_seconds": "611611/60000"
+        }
+      ]
+    }
+  ]
+}

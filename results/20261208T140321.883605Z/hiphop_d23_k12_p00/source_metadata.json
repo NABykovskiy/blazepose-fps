@@ -1,0 +1,9 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "average_rate": "60000/1001",
+  "time_base": "1/60000",
+  "start_time": 0,
+  "declared_frames": 2950,
+  "codec": "h264"
+}

@@ -1,0 +1,20 @@
+{
+  "clip_id": "hiphop_d23",
+  "factor": 12,
+  "phase": 0,
+  "input_fps_fraction": "5000/1001",
+  "input_fps": 4.995004995004995,
+  "analysis_start_seconds": 10.0,
+  "analysis_end_seconds": 34.0,
+  "submitted_frames": 125,
+  "analysis_frames": 120,
+  "analysis_pose_frames": 120,
+  "left_valid_frames": 120,
+  "right_valid_frames": 120,
+  "left_events": 5,
+  "right_events": 6,
+  "inference_median_ms": 11.793399999987741,
+  "total_wall_seconds": 7.6921032999998715,
+  "accuracy_evaluated": false,
+  "status": "complete"
+}

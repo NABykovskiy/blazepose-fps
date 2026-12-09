@@ -1,0 +1,146 @@
+{
+  "review_request_id": "hiphop_d22_review_02",
+  "clip_id": "hiphop_d22",
+  "status": "human_observations_confirmed_partial_clip_not_frozen_reference",
+  "prepared_by": "AI_assistant",
+  "reviewer_kind": "human",
+  "recorded_by": "AI_assistant",
+  "feedback_verbatim_ru": "Кадры 508–519: 512 - последний кадр где рука ниже своего плеча\nКадры 538–549: 543 - последний кадр где правая рука ниже своего плеча, 545 - последний кадр где левая рука ниже своего плеча\n\n550–561: перечачение правой руки на кадре 551, левой на кадре 552",
+  "clarification": {
+    "question_ru": "Правильно понимаю: переходы снизу вверх — правая 512→513, затем правая 543→544 и левая 545→546, а 551 (правая) и 552 (левая) — уже обратные пересечения, сверху вниз?",
+    "response_verbatim_ru": "Да, правильно",
+    "confirmed_by": "human"
+  },
+  "interpretation_notes": [
+    "The human reviewer explicitly confirmed the anatomical sides and upward crossing brackets: right512-513, right543-544, left545-546.",
+    "The human reviewer confirmed that right551 and left552 describe downward crossings. They are not additional upward events and do not replace the earlier upward crossing brackets.",
+    "The precise endpoint meaning of each reported downward crossing frame remains unspecified; no adjacent downward bracket is inferred or required for the upward-event reference.",
+    "No complete per-frame state series or full-clip reference is implied by these answers."
+  ],
+  "source_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+  "source_sha256": "2590736627aac52ad0a7d52beff8b2a019051b9fccd6a8abc7edfb5cbf324827",
+  "source_hash_verified_against_manifest": true,
+  "source_identity_manifest": "results/20261208T140321.883605Z/manifest.json",
+  "frame_rate": "60000/1001",
+  "frame_indices_zero_based": true,
+  "previous_human_review": "annotations/hiphop_d22_review_request_01.json",
+  "selection_basis": "Chronological visual screening of source frames every six frames; no pose predictions or event CSVs used to select these windows.",
+  "screening": {
+    "reviewer_kind": "AI_assistant",
+    "manifest": "review_frames/hiphop_d22_screening_360_714_v1/index.json",
+    "first_sampled_frame": 360,
+    "last_sampled_frame": 714,
+    "frame_step": 6,
+    "sampled_frame_count": 60,
+    "all_five_sheets_visually_checked": true,
+    "complete_frame_by_frame_review": false,
+    "observations": [
+      {
+        "frames": [360, 456],
+        "status": "no_additional_crossing_candidate_seen_at_sampled_frames",
+        "note": "This is not a confirmed negative interval; unsampled frames have not been exhaustively checked."
+      },
+      {
+        "frames": [468, 491],
+        "status": "already_has_human_frame_observations",
+        "evidence": "annotations/hiphop_d22_review_request_01.json"
+      },
+      {"frames": [508, 519], "sides_to_check": ["right"], "status": "included_in_this_request"},
+      {"frames": [538, 561], "sides_to_check": ["left", "right"], "status": "included_in_this_request"},
+      {"frames": [570, 582], "sides_to_check": ["left", "right"], "status": "possible_crossing_requires_full_rate_review"},
+      {"frames": [600, 612], "sides_to_check": ["right"], "status": "possible_crossing_requires_full_rate_review"},
+      {"frames": [636, 648], "sides_to_check": ["left", "right"], "status": "possible_crossing_requires_full_rate_review"},
+      {"frames": [666, 678], "sides_to_check": ["left", "right"], "status": "possible_crossing_requires_full_rate_review"},
+      {"frames": [696, 708], "sides_to_check": ["left", "right"], "status": "possible_crossing_requires_full_rate_review"}
+    ],
+    "remaining_analysis_frames_after_screening": [715, 1798],
+    "limitations": "Sparse screening identifies candidates only. It cannot establish exhaustive event coverage, absence of short recrossings, or a complete human reference."
+  },
+  "review_manifest": "review_frames/hiphop_d22_human_review_02/index.json",
+  "windows": [
+    {
+      "id": "H22-W02A",
+      "start_frame": 508,
+      "end_frame": 519,
+      "frame_step": 1,
+      "images": ["review_frames/hiphop_d22_human_review_02/sheet_000.png"]
+    },
+    {
+      "id": "H22-W02B",
+      "start_frame": 538,
+      "end_frame": 561,
+      "frame_step": 1,
+      "images": [
+        "review_frames/hiphop_d22_human_review_02/sheet_001.png",
+        "review_frames/hiphop_d22_human_review_02/sheet_002.png"
+      ]
+    }
+  ],
+  "display": {
+    "source_only_no_pose_overlays": true,
+    "crop_xywh": [650, 330, 600, 400],
+    "pixel_scale": 1,
+    "all_presented_sheets_visually_checked": true
+  },
+  "questions": [
+    {
+      "id": "H22-03",
+      "window_id": "H22-W02A",
+      "side": "right",
+      "wrist_image_side_in_this_window": "right",
+      "question_ru": "Кадры 508–519: пересекает ли правое запястье уровень своего правого плеча снизу вверх? Правая рука идёт поперёк груди, поэтому её кисть здесь справа на изображении. Если пересечение видно, укажите последний кадр ниже и первый на уровне или выше; иначе укажите, что пересечения нет или положение неразличимо.",
+      "response": {
+        "status": "upward_crossing_confirmed_by_human",
+        "direction": "upward",
+        "last_below_frame": 512,
+        "first_at_or_above_frame": 513,
+        "timing_basis": "adjacent_presented_source_frames_explicitly_confirmed_by_human"
+      }
+    },
+    {
+      "id": "H22-04",
+      "window_id": "H22-W02B",
+      "side": "left",
+      "wrist_image_side_in_this_window": "right",
+      "question_ru": "Кадры 538–561: пересекает ли левое запястье (справа на изображении) уровень своего левого плеча снизу вверх? Если да, укажите последний кадр ниже и первый на уровне или выше; иначе укажите отсутствие пересечения или неопределённость.",
+      "response": {
+        "status": "upward_crossing_confirmed_by_human",
+        "direction": "upward",
+        "last_below_frame": 545,
+        "first_at_or_above_frame": 546,
+        "timing_basis": "adjacent_presented_source_frames_explicitly_confirmed_by_human",
+        "additional_reported_crossing": {
+          "frame": 552,
+          "direction": "downward",
+          "frame_boundary_meaning": null,
+          "status": "direction_confirmed_by_human",
+          "counts_as_upward_event": false
+        }
+      }
+    },
+    {
+      "id": "H22-05",
+      "window_id": "H22-W02B",
+      "side": "right",
+      "wrist_image_side_in_this_window": "left",
+      "question_ru": "Кадры 538–561: пересекает ли правое запястье (слева на изображении) уровень своего правого плеча снизу вверх? Если да, укажите последний кадр ниже и первый на уровне или выше; иначе укажите отсутствие пересечения или неопределённость.",
+      "response": {
+        "status": "upward_crossing_confirmed_by_human",
+        "direction": "upward",
+        "last_below_frame": 543,
+        "first_at_or_above_frame": 544,
+        "timing_basis": "adjacent_presented_source_frames_explicitly_confirmed_by_human",
+        "additional_reported_crossing": {
+          "frame": 551,
+          "direction": "downward",
+          "frame_boundary_meaning": null,
+          "status": "direction_confirmed_by_human",
+          "counts_as_upward_event": false
+        }
+      }
+    }
+  ],
+  "review_instructions_ru": "Оценивайте запястье относительно центра плечевого сустава той же руки, не относительно шва одежды, локтя или кончиков пальцев. Не нужно угадывать скрытое положение: укажите диапазон неопределённости. Отметьте также другие пересечения, если они есть в представленных окнах.",
+  "reference_updated": false,
+  "accuracy_metrics_updated": false
+}

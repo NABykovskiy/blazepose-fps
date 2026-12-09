@@ -1,0 +1,349 @@
+{
+  "status": "integrity_checks_passed_not_visual_validation",
+  "created_utc": "2026-12-07T14:42:12.064098+00:00",
+  "annotation_id": "jazz_d01_ai_v1",
+  "annotation_sha256": "921214b9cf898ed189e4f9fbc7d47c093f9935235cb116fda322374f39928834",
+  "export_script_sha256": "97bbed6eebb3c6a0d9fb72822b4a2e3adf84d6a595d6876caeafd0729600391f",
+  "source_sha256": "0c99abbeab6ff8f5d833bf0dfcff281f85684edf14c048417954a26eb3de4758",
+  "source_rate": "60000/1001",
+  "pyav_version": "19.0.2",
+  "verified_source_timestamp_frames": 1932,
+  "analysis_frames_with_review_images": 1199,
+  "review_sheet_count": 71,
+  "event_count_by_side": {
+    "left": 9,
+    "right": 10
+  },
+  "uncertain_window_count": 8,
+  "human_validated": false,
+  "accuracy_metrics_computed": false,
+  "limitations": "Checks verify hashes, frame/time mapping, bounds, IDs and evidence references; they do not establish the correctness or completeness of visual labels.",
+  "outputs": [
+    {
+      "file": "events.csv",
+      "sha256": "491edb95d8c17659004461930fd265e6444aa4a08e4bfa9f1b93865b1fe92ba2",
+      "rows": 19
+    },
+    {
+      "file": "uncertain_windows.csv",
+      "sha256": "bbcfb810425c6bdce03349c0323156360d488c7f95b9e56eb380c95d246a9628",
+      "rows": 8
+    }
+  ],
+  "evidence": [
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/index.json",
+      "sha256": "9ca65617023bb3ae72d1765b76f145f9062c3fd69e4ce5a509f8842584f657eb",
+      "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_000.png",
+      "sha256": "1de8fb6ea764f6012fe293a281b0e9bb4b73fb3ff15eb420c60cfe9eb21b3a51"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_001.png",
+      "sha256": "c5a99e99e5e5de040726f609b74f3687d34d794d3aefc92519c8e230d72890f3"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_002.png",
+      "sha256": "3890eb11904564aacd3f6dd78155cddcd31c02d18d5f1d71b692f069234c896f"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_003.png",
+      "sha256": "6972c4517855a7e9d6b5eec232d03437e9b900cf6352e97757eba6080e4b74b7"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_004.png",
+      "sha256": "87320302cea80d751a5ff753b0fdbd46a48d4852240622b0773aad6ebf4a2cb5"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_005.png",
+      "sha256": "09a083cff354a74ea2df14bbe6a5afa9e4d7f940f67e0126df337dd1762fc0c7"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_006.png",
+      "sha256": "82cd07f38666dcc594a6e7d4e4ec70d0f9c97fe361069837a5f74ec1311e2dd6"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_007.png",
+      "sha256": "3831001dd54266c723dbf7c2323af68f183fb11da0fee9a87f5f47533c7069ca"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_008.png",
+      "sha256": "5e42703c61eebd763ec18010dcd8c2d12f298c66ef80e33f2dd851840d10c61d"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_009.png",
+      "sha256": "5c1239b340a099116716cdd655daf0f843c322f383f421964dcd1c8834cf8be8"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_010.png",
+      "sha256": "a42fe78590e652840ed26a8ee353e53011232cd2ce841d637fa45cce5e21bfe3"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_011.png",
+      "sha256": "dfcdbeb8e92f525cb7a2550dd38812cd43987fadf61e5998faf457740e5e3497"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_012.png",
+      "sha256": "78625e72d53d0b549f46ced5b8c549c7a721d017081d2584bab2f3f6a1f08ff9"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_013.png",
+      "sha256": "60c06546fceca3cabc2cf3c6f152a1bdb918edd16d3f20297610f7dad80c0ca9"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_014.png",
+      "sha256": "13ddd0b5cbaef1ae704b027ec64c7c6f94218ea093e1de74f96cae5b921c0afc"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_015.png",
+      "sha256": "b4c802d9ebdc3e57f02cca6044e1b6dd589d98c055da8a66b07bfa6e6e360dc7"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_016.png",
+      "sha256": "6dbed7586fcdfd1c004c154cdf45ec5d79113a10ad16da3502d2029921e4c280"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_017.png",
+      "sha256": "9e077ecf7e86825109d2dc6ae417799f7e071426014556fd58fbf1d45964b234"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_018.png",
+      "sha256": "be9a6be0020d4b0f51255a356822c7b6b6ebe6ff31455e373499734deaeacede"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_019.png",
+      "sha256": "b8b6e899ba9cfe426ceddefc263cfe6d10b2929ce697474fc42a8ec53ac1d31e"
+    },
+    {
+      "path": "review_frames/jazz_ai_annotation_v1/sheet_020.png",
+      "sha256": "1d8ecfb330459b43aea43e6c76993d2ec983e946582427527114e2d2bb3f7a2a"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_start/index.json",
+      "sha256": "af1c75d5fd7d0212e34b6faa8f3b3765b33608f926837b09daaf6d7457fc89ab",
+      "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_start/sheet_000.png",
+      "sha256": "771839b1c9a7a947190773cb99d37892899e78936d989637ea65283d91aaec17"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_start/sheet_001.png",
+      "sha256": "1dd23c17ec7cb41b11088035584fd6f64785978e2487ac03832177eca5d90d91"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_start/sheet_002.png",
+      "sha256": "f06144ababd1da2df6b557efacbb6b55504003aecfb3d68c87e717cb42b373fd"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/index.json",
+      "sha256": "8dfa577da2545bc1c01dc3c403a6773ff97f6c7acc4505f475dda85e4115e0d7",
+      "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_000.png",
+      "sha256": "9a756ea05fbaf07d5867fcb74568f89b10cb0efd7d7526c37fca00494b6fa188"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_001.png",
+      "sha256": "8efaf9280abc155bdfc2069529021b13a2d1004bdf2a64840c0a11c59b9288b4"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_002.png",
+      "sha256": "c3f08bb027a421dd2fbcb0932d392e6def9776e7549b6fb103f54e36a219f1db"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_003.png",
+      "sha256": "102610a31c488c6cf5d45f719ca48346011d7fb146f3610a2c80c91cb1335ef7"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_004.png",
+      "sha256": "d69c1af1574afac033fbe45ac10ca22585b75100d16b8b7588861c1f7f29400f"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_005.png",
+      "sha256": "73dcad13021f1e520fe9aba41c1ecd9db695266f0d8cb918e3e90d424958ec09"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_006.png",
+      "sha256": "74c757e6a0aebb2bd8f3199a80a5c9d001ead8b0ec4dc272f236950e81e6b934"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_007.png",
+      "sha256": "95d9e4d3f19eef85908f3d33daa87e287e36189aa2838c73766a9058a011b793"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_008.png",
+      "sha256": "ff1385553d30fe9ca0c2bcd520b7a9bd7d8a4f6d73c0ce84e9288f6fbbba2bea"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_009.png",
+      "sha256": "ba4c4e048b65067c02ba67331ce742028e9c0e4f908a40a43feb3e5eabb915ab"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_010.png",
+      "sha256": "13902943dac6795bf2f845a8def4225a34820e406e2fc6fafa9f6005c15a67df"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_011.png",
+      "sha256": "e1b0f5f8b6f072e5e8a4951b985ca6be1b824fab2da7aa5f5838b63240db1c70"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_012.png",
+      "sha256": "1020ee669ce517a22aabed35cdb1bc0873c7ab2c2e6bfe14338722bcc2db2fec"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_013.png",
+      "sha256": "b4c5542b21f44a424378477b328508bbc4a6d65746cf6a72e8fb5d2cf9759b90"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_014.png",
+      "sha256": "a68e7343a40a8291b4c5d56d8b015db6394c182b9757057275871d0bc57e6fed"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_015.png",
+      "sha256": "9c21937667db26b7f7127ac821b3d59541898a4032f8af24ea20866719d22227"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_016.png",
+      "sha256": "c96091d52336865bcb7b5dfdf35dbd4ab01497f978efbe0757b84a590312dd92"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_017.png",
+      "sha256": "f3efc17b542f995ad0e13ba8543a6383cda8c631e861fa9ff3ed78765c177972"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_018.png",
+      "sha256": "e31693469f940e77cd1ff0934fbfce74fe9e7113f09c8498550cc3503818e082"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_019.png",
+      "sha256": "7af501381eda4aca5c0a249a1c0af83ac7e19dab88035539a51e5dbd617117aa"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_020.png",
+      "sha256": "9cf2d2df3aa4ff3795fa07f0ad2d008531626d66351269a6f670544ea9cca499"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_021.png",
+      "sha256": "975ac4133817d8ad9a0a8a79f31304466f73d5ac2c0f242f2c7dea018d42fd75"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_022.png",
+      "sha256": "3dcbe8f934554bcdda0b0f95f7cd3c0524f61977ba13c5cc24c167e6b6e93c10"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_023.png",
+      "sha256": "110a080d19132c3a1ca58d9ad925402b3e3ca9ab79b0cf73040fd42cb307555a"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_024.png",
+      "sha256": "e942ab32592c04e988e6e3e57e0c952c431bb3455fa4d5d51e24326a02773606"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_025.png",
+      "sha256": "cfe40184bf7340ae502b0b22822f8413f8c384e0c2120bb006992f8a38ef539f"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_026.png",
+      "sha256": "a19432b7b1566f16ad2679866f38f2e7fd0ed1701937d6843118be06ac56772d"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_027.png",
+      "sha256": "1f0e9a0d09807588eb3e3867db8ea12f4ac34f06c8932ab136c90157ed62eae5"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_candidates/sheet_028.png",
+      "sha256": "f72e32a0d01e646a276d0958aa5453538cd5418902cb432b9fb1f5c9433b367b"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_ambiguities/index.json",
+      "sha256": "dfa3c6ab3f366c26009dd252acd9837db9f19daf441340e43147f8e1906d130f",
+      "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_ambiguities/sheet_000.png",
+      "sha256": "7e805c7e33bacf56d250346418ed6a6eed2636f0ba81e5c339e2d1b5de198442"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_ambiguities/sheet_001.png",
+      "sha256": "0222357bf6e7ad40e2d77ab95f91884c0301b496c49c5aeda9d058b7f8c25c67"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_ambiguities/sheet_002.png",
+      "sha256": "df97d3bf941955c676fb2f71bffe53edd6d432378195722297ac66847c241e13"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_ambiguities/sheet_003.png",
+      "sha256": "126a0d033c73d73c98f3f165a9ee075df6493ca3a6ba9b406dba4ffc3060ec1c"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_ambiguities/sheet_004.png",
+      "sha256": "c95b061fd8c3144c08b8ea6c13aaba00cf27b4f61f139477733f174dfe4794be"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_ambiguities/sheet_005.png",
+      "sha256": "096805174cdaf83ba398fa96d13a061ecb7fdf64326d20681a1d21b0716226d9"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_hold/index.json",
+      "sha256": "8aeaca3fbeed0c814cee7dfb32a1c8a2001a4c7928091b0828351155ade05fc2",
+      "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_hold/sheet_000.png",
+      "sha256": "1d5ddddc82d7f7229ed635b8db45abaca33a9871de1a4c6c606dc8566f92df3d"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_hold/sheet_001.png",
+      "sha256": "61de356aec1b9fd133ab21aa23102084c3bf004c39a7a2b12a795a89405e2464"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_hold/sheet_002.png",
+      "sha256": "830254139fbf4260ed4fbec30674f82a96e3fec7557f6557986b2f7db7860516"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_hold/sheet_003.png",
+      "sha256": "edf120a82467da68e0fb060a932809b525d375ae222ef84e782b5da740ab6b3b"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_hold/sheet_004.png",
+      "sha256": "eb7277f5c8face59783a3981b352a30b435ef03a788467b6e237cf7783f53f16"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_hold/sheet_005.png",
+      "sha256": "53859bda2580cd45f4b3504e77d9fda806a37d95c5ab4534010cd559712560b4"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_hold/sheet_006.png",
+      "sha256": "282254cf9597a344f6a2f6c530d27cee733ca6918d51e18dbb779ca17ebecff3"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_final/index.json",
+      "sha256": "48fadb5607f3d97e045bd4d2e4568c2a35b90109eb21a0838be569d16a26a513",
+      "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_final/sheet_000.png",
+      "sha256": "f13bdc8fea3a6e80acbd76308e3004c8b1d44d5745fb0aebdac2ad04f04e5328"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_final/sheet_001.png",
+      "sha256": "cc7a731277990033cc6d3d56e621105fe71d98feda2c9413ae8b228a6584cede"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_final/sheet_002.png",
+      "sha256": "73be765de3261d6dc83f1152dfeb9d9d526be87b9d2733e1b8745af804bde7e1"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_final/sheet_003.png",
+      "sha256": "3f832fcf856ecc08c695918ebbed4511dbf2bff31dab2077fe721e15df1bce6a"
+    },
+    {
+      "path": "review_frames/jazz_ai_fine_final/sheet_004.png",
+      "sha256": "641844ef80389250aec9362a5c1a8a3b3de225fb27b7369f1510e90fe500b795"
+    }
+  ]
+}

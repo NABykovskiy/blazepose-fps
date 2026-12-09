@@ -1,0 +1,42 @@
+{
+  "video_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+  "pose_predictions_used": false,
+  "frame_indices_zero_based": true,
+  "crop": null,
+  "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a",
+  "sheets": [
+    {
+      "file": "sheet_000.png",
+      "frames": [
+        {
+          "frame_index": 360,
+          "time_fraction_seconds": "3003/500"
+        },
+        {
+          "frame_index": 600,
+          "time_fraction_seconds": "1001/100"
+        },
+        {
+          "frame_index": 840,
+          "time_fraction_seconds": "7007/500"
+        },
+        {
+          "frame_index": 1080,
+          "time_fraction_seconds": "9009/500"
+        },
+        {
+          "frame_index": 1320,
+          "time_fraction_seconds": "11011/500"
+        },
+        {
+          "frame_index": 1560,
+          "time_fraction_seconds": "13013/500"
+        },
+        {
+          "frame_index": 1798,
+          "time_fraction_seconds": "899899/30000"
+        }
+      ]
+    }
+  ]
+}

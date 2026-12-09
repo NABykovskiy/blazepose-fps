@@ -1,0 +1,504 @@
+{
+  "schema_version": "hiphop_d23_ai_source_review_v2",
+  "clip_id": "hiphop_d23",
+  "artifact_path": "C:/Users/user/VsCodeProjects/blazepose-fps-study/annotations/hiphop_d23_ai_review_v2.json",
+  "status": "ai_only_unreviewed",
+  "human_reviewed": false,
+  "reference_updated": false,
+  "accuracy_metrics_updated": false,
+  "source": {
+    "path": "C:/Users/user/Desktop/gMH_sFM_c01_d23_mMH3_ch11.mp4",
+    "filename": "gMH_sFM_c01_d23_mMH3_ch11.mp4",
+    "sha256": "de6a2652b6290d2be9de275df2c2d325e7c473d202fba00cac5e6b21f53305d4",
+    "required_sha256_matched": true,
+    "size_bytes": 63536799,
+    "width": 1920,
+    "height": 1080,
+    "average_rate": "60000/1001",
+    "time_base": "1/60000",
+    "stream_start_time": 0,
+    "stream_declared_frame_count": 2950,
+    "frame_indices_zero_based": true,
+    "analysis_frame_range_inclusive": [600, 2037],
+    "analysis_frame_count": 1438,
+    "analysis_endpoint_time_fraction_seconds": ["1001/100", "679679/20000"],
+    "timestamp_definition": "Decoded frame PTS multiplied by frame time_base, minus stream start_time multiplied by stream time_base.",
+    "timestamp_verification": {
+      "method": "Independently decoded source PTS for every source frame 600 through 2037 and compared Fraction values with every frame record in all three new export manifests.",
+      "unique_source_timestamps_checked": 1438,
+      "manifest_frame_records_checked": 1683,
+      "all_manifest_timestamps_match_decoded_source_pts": true,
+      "all_checked_timestamps_also_equal_frame_index_times_1001_over_60000": true,
+      "rounded_sheet_captions_used_as_exact_timestamps": false
+    }
+  },
+  "event_definition": {
+    "target": "Anatomical wrist crossing from BELOW to AT OR ABOVE the same-side anatomical shoulder joint image height.",
+    "image_y_increases_downward": true,
+    "equality_counts": true,
+    "repeat_rule": "No new upward event without an intervening visibly below wrist state on that anatomical side. Reappearance after occlusion alone is not a new event or a reset.",
+    "anatomical_identity": "Track the arms through turns. Front-facing right is screen-left; back-facing right is screen-right. Screen side alone is not used during turns.",
+    "visual_landmark_rule": "Use the visible wrist/cuff junction and visually estimated shoulder joint under clothing, not fingertips, fist top, elbow, or the top of loose shoulder clothing. No predicted landmarks or inferred hidden wrist coordinates.",
+    "bracket_rule": "Inclusive conservative temporal envelopes around an observed below-to-at/above transition. An endpoint may be a bounding below frame; the bracket does not label every included frame positive. No exact event frame is assigned.",
+    "uncertainty_rule": "Hidden wrist state, possible hidden reset, and unresolved threshold presence remain unknown. Uncertainty masks are not negative intervals. Clear event existence with a small timing disagreement is retained as a bracket rather than a human timing question."
+  },
+  "provenance": {
+    "reviewer_type": "AI",
+    "method": "Local source-image visual inspection using Read on contact sheets, followed by enlarged source-only review of selected sequences.",
+    "independent_ground_truth": false,
+    "human_labels_created": false,
+    "pose_predictions_used": false,
+    "event_csvs_used": false,
+    "inference_run": false,
+    "network_or_uploads_used": false,
+    "exporter_path": "C:/Users/user/VsCodeProjects/blazepose-fps-study/scripts/export_review.py",
+    "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a",
+    "exporter_modified": false,
+    "python_path": "C:/Users/user/VsCodeProjects/blazepose-fps-study/.venv/Scripts/python.exe",
+    "write_scope": "Only the three new hiphop_d23_ai_review_v2 export directories and this one new annotation JSON. No human records, frozen reference, metrics, configurations, scripts, README, or d22 artifacts were updated.",
+    "downstream_use": "Research candidates only. This artifact does not authorize promotion to human/reference labels or recomputation of accuracy metrics."
+  },
+  "exports": [
+    {
+      "id": "primary",
+      "directory": "C:/Users/user/VsCodeProjects/blazepose-fps-study/review_frames/hiphop_d23_ai_review_v2_all",
+      "manifest_path": "C:/Users/user/VsCodeProjects/blazepose-fps-study/review_frames/hiphop_d23_ai_review_v2_all/index.json",
+      "manifest_sha256": "b0469bf2e78884b1fa8880546e7a633fe2e38606717f6dae3802b174543932f0",
+      "crop_xywh_source_pixels": [600, 300, 800, 550],
+      "selection": {"frame_ranges_inclusive": [[600, 2037]], "step": 1},
+      "columns": 4,
+      "tile_width": 500,
+      "frames_per_sheet": 24,
+      "exported_frame_count": 1438,
+      "exported_sheet_count": 60,
+      "all_manifest_files_exist_and_pngs_validate": true,
+      "actual_inspection": {
+        "tool": "Read",
+        "all_exported_sheets_actually_viewed": true,
+        "inspected_sheet_files": [
+          "sheet_000.png", "sheet_001.png", "sheet_002.png", "sheet_003.png", "sheet_004.png", "sheet_005.png", "sheet_006.png", "sheet_007.png", "sheet_008.png", "sheet_009.png",
+          "sheet_010.png", "sheet_011.png", "sheet_012.png", "sheet_013.png", "sheet_014.png", "sheet_015.png", "sheet_016.png", "sheet_017.png", "sheet_018.png", "sheet_019.png",
+          "sheet_020.png", "sheet_021.png", "sheet_022.png", "sheet_023.png", "sheet_024.png", "sheet_025.png", "sheet_026.png", "sheet_027.png", "sheet_028.png", "sheet_029.png",
+          "sheet_030.png", "sheet_031.png", "sheet_032.png", "sheet_033.png", "sheet_034.png", "sheet_035.png", "sheet_036.png", "sheet_037.png", "sheet_038.png", "sheet_039.png",
+          "sheet_040.png", "sheet_041.png", "sheet_042.png", "sheet_043.png", "sheet_044.png", "sheet_045.png", "sheet_046.png", "sheet_047.png", "sheet_048.png", "sheet_049.png",
+          "sheet_050.png", "sheet_051.png", "sheet_052.png", "sheet_053.png", "sheet_054.png", "sheet_055.png", "sheet_056.png", "sheet_057.png", "sheet_058.png", "sheet_059.png"
+        ],
+        "inspected_frame_ranges_inclusive": [[600, 2037]],
+        "inspected_frame_count": 1438,
+        "uninspected_exported_frames": [],
+        "sheet_mapping": "Sheet n contains consecutive frames 600+24*n through min(623+24*n,2037); sheet_059.png contains 22 frames."
+      }
+    },
+    {
+      "id": "detail",
+      "directory": "C:/Users/user/VsCodeProjects/blazepose-fps-study/review_frames/hiphop_d23_ai_review_v2_detail",
+      "manifest_path": "C:/Users/user/VsCodeProjects/blazepose-fps-study/review_frames/hiphop_d23_ai_review_v2_detail/index.json",
+      "manifest_sha256": "389e8a226db1513aab47833e117fbd701c3ab9f515c1e7a957ba8506a6f6159a",
+      "crop_xywh_source_pixels": [740, 330, 480, 360],
+      "selection": {
+        "frame_ranges_inclusive": [[600, 611], [734, 746], [900, 916], [1242, 1252], [1275, 1301], [1434, 1448], [1498, 1516], [1546, 1554], [1644, 1657], [1707, 1715], [1748, 1754], [1807, 1814], [1851, 1859], [1878, 1888]],
+        "step_within_each_range": 1
+      },
+      "columns": 3,
+      "tile_width": 600,
+      "frames_per_sheet": 12,
+      "exported_frame_count": 181,
+      "exported_sheet_count": 16,
+      "all_manifest_files_exist_and_pngs_validate": true,
+      "actual_inspection": {
+        "tool": "Read",
+        "all_exported_sheets_actually_viewed": true,
+        "inspected_sheet_files": ["sheet_000.png", "sheet_001.png", "sheet_002.png", "sheet_003.png", "sheet_004.png", "sheet_005.png", "sheet_006.png", "sheet_007.png", "sheet_008.png", "sheet_009.png", "sheet_010.png", "sheet_011.png", "sheet_012.png", "sheet_013.png", "sheet_014.png", "sheet_015.png"],
+        "inspected_frame_ranges_inclusive": [[600, 611], [734, 746], [900, 916], [1242, 1252], [1275, 1301], [1434, 1448], [1498, 1516], [1546, 1554], [1644, 1657], [1707, 1715], [1748, 1754], [1807, 1814], [1851, 1859], [1878, 1888]],
+        "inspected_frame_count": 181,
+        "uninspected_exported_frames": [],
+        "sheet_frame_ranges_inclusive": {
+          "sheet_000.png": [[600, 611]],
+          "sheet_001.png": [[734, 745]],
+          "sheet_002.png": [[746, 746], [900, 910]],
+          "sheet_003.png": [[911, 916], [1242, 1247]],
+          "sheet_004.png": [[1248, 1252], [1275, 1281]],
+          "sheet_005.png": [[1282, 1293]],
+          "sheet_006.png": [[1294, 1301], [1434, 1437]],
+          "sheet_007.png": [[1438, 1448], [1498, 1498]],
+          "sheet_008.png": [[1499, 1510]],
+          "sheet_009.png": [[1511, 1516], [1546, 1551]],
+          "sheet_010.png": [[1552, 1554], [1644, 1652]],
+          "sheet_011.png": [[1653, 1657], [1707, 1713]],
+          "sheet_012.png": [[1714, 1715], [1748, 1754], [1807, 1809]],
+          "sheet_013.png": [[1810, 1814], [1851, 1857]],
+          "sheet_014.png": [[1858, 1859], [1878, 1887]],
+          "sheet_015.png": [[1888, 1888]]
+        }
+      }
+    },
+    {
+      "id": "detail_late",
+      "directory": "C:/Users/user/VsCodeProjects/blazepose-fps-study/review_frames/hiphop_d23_ai_review_v2_detail_late",
+      "manifest_path": "C:/Users/user/VsCodeProjects/blazepose-fps-study/review_frames/hiphop_d23_ai_review_v2_detail_late/index.json",
+      "manifest_sha256": "f259e1c94704a84ce098897fcfdb55dcef4c5729f720f5677080fe8a180287cb",
+      "crop_xywh_source_pixels": [640, 330, 480, 360],
+      "selection": {"frame_ranges_inclusive": [[1946, 1980], [1984, 2000], [2019, 2030]], "step_within_each_range": 1},
+      "columns": 3,
+      "tile_width": 600,
+      "frames_per_sheet": 12,
+      "exported_frame_count": 64,
+      "exported_sheet_count": 6,
+      "all_manifest_files_exist_and_pngs_validate": true,
+      "actual_inspection": {
+        "tool": "Read",
+        "all_exported_sheets_actually_viewed": true,
+        "inspected_sheet_files": ["sheet_000.png", "sheet_001.png", "sheet_002.png", "sheet_003.png", "sheet_004.png", "sheet_005.png"],
+        "inspected_frame_ranges_inclusive": [[1946, 1980], [1984, 2000], [2019, 2030]],
+        "inspected_frame_count": 64,
+        "uninspected_exported_frames": [],
+        "sheet_frame_ranges_inclusive": {
+          "sheet_000.png": [[1946, 1957]],
+          "sheet_001.png": [[1958, 1969]],
+          "sheet_002.png": [[1970, 1980], [1984, 1984]],
+          "sheet_003.png": [[1985, 1996]],
+          "sheet_004.png": [[1997, 2000], [2019, 2026]],
+          "sheet_005.png": [[2027, 2030]]
+        }
+      }
+    }
+  ],
+  "context_inspection": {
+    "existing_sheet_path": "C:/Users/user/VsCodeProjects/blazepose-fps-study/review_frames/hiphop_d23_context_v1/sheet_000.png",
+    "actually_viewed_with_Read": true,
+    "source_frame_indices": [600, 840, 1080, 1320, 1560, 1800, 2037],
+    "purpose": "Verify dancer location and suitability of the primary upper-body crop.",
+    "existing_context_artifact_modified": false
+  },
+  "coverage": {
+    "frame_inspection_exhaustive": true,
+    "inspected_source_frame_ranges_inclusive": [[600, 2037]],
+    "unique_source_frames_actually_inspected": 1438,
+    "uninspected_source_frame_ranges_in_scope": [],
+    "new_export_sheets_actually_inspected": 82,
+    "new_export_frame_appearances_actually_inspected": 1683,
+    "additional_enlarged_frame_appearances_actually_inspected": 245,
+    "context_sheet_count_in_addition_to_new_exports": 1,
+    "event_labeling_exhaustive": false,
+    "reason_event_labeling_is_not_exhaustive": "Every frame was viewed, but visibility and shoulder-threshold presence remain unresolved in the uncertainty masks. Visual inspection coverage does not imply complete event ground truth.",
+    "spatial_limit": "Upper-body source crops, not full-body coverage. Some feet are clipped; the event-relevant upper-body region is retained, but self-occlusion and clothing still limit landmark visibility.",
+    "unlisted_intervals_are_negative": false,
+    "complement_of_candidates_must_not_be_automatically_labeled_negative": true
+  },
+  "ai_review": {
+    "provenance_type": "ai_source_image_judgment",
+    "review_status": "unreviewed_by_human",
+    "counts": {
+      "clear_side_specific_candidate_brackets": 15,
+      "clear_candidates_by_anatomical_side": {"right": 7, "left": 8},
+      "unresolved_side_specific_masks": 9,
+      "masks_by_type": {"visibility_or_hidden_state_continuity": 4, "event_presence_threshold": 5},
+      "prioritized_human_questions": 3,
+      "negative_label_intervals": 0
+    },
+    "candidate_defaults": {
+      "human_reviewed": false,
+      "status": "clear_ai_event_existence_conservative_timing_bracket",
+      "exact_event_frame": null,
+      "below_evidence_meaning": "Visible below state before this transition, sufficient to permit this candidate under the reset rule; it is not a claim that no other event occurred earlier.",
+      "evidence_reference_resolution": "Resolve export_id against exports, then join its directory with each sheet filename. All referenced sheets were actually inspected."
+    },
+    "clear_candidates": [
+      {
+        "id": "C01", "anatomical_side": "right",
+        "frame_bracket_inclusive": [605, 608],
+        "time_bracket_fraction_seconds": ["121121/12000", "19019/1875"],
+        "below_evidence_frame_ranges_inclusive": [[600, 604]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[608, 611]],
+        "observation": "Front-facing screen-left wrist rises from below its shoulder to visibly above it. The cuff approaches the threshold around 606-607; later high frames establish event existence without selecting a single crossing frame.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_000.png"]}, {"export_id": "detail", "sheets": ["sheet_000.png"]}]
+      },
+      {
+        "id": "C02", "anatomical_side": "left",
+        "frame_bracket_inclusive": [606, 609],
+        "time_bracket_fraction_seconds": ["101101/10000", "203203/20000"],
+        "below_evidence_frame_ranges_inclusive": [[600, 605]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[609, 611]],
+        "observation": "Front-facing screen-right wrist follows the right wrist upward, becoming visibly high by 609-611. This is one raise, not repeated events during the subsequent high hold.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_000.png"]}, {"export_id": "detail", "sheets": ["sheet_000.png"]}]
+      },
+      {
+        "id": "C03", "anatomical_side": "right",
+        "frame_bracket_inclusive": [737, 741],
+        "time_bracket_fraction_seconds": ["737737/60000", "247247/20000"],
+        "below_evidence_frame_ranges_inclusive": [[734, 737]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[741, 745]],
+        "observation": "After a visible below reset, the right wrist rises through its shoulder level during the second bilateral raise. The later raised continuation is not counted again.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_005.png", "sheet_006.png"]}, {"export_id": "detail", "sheets": ["sheet_001.png", "sheet_002.png"]}]
+      },
+      {
+        "id": "C04", "anatomical_side": "left",
+        "frame_bracket_inclusive": [738, 742],
+        "time_bracket_fraction_seconds": ["123123/10000", "371371/30000"],
+        "below_evidence_frame_ranges_inclusive": [[734, 738]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[742, 745]],
+        "observation": "The left cuff reaches its shoulder level slightly later in the same bilateral raising motion. Clear existence is retained with a conservative bracket rather than a timing question.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_005.png", "sheet_006.png"]}, {"export_id": "detail", "sheets": ["sheet_001.png", "sheet_002.png"]}]
+      },
+      {
+        "id": "C05", "anatomical_side": "right",
+        "frame_bracket_inclusive": [1277, 1282],
+        "time_bracket_fraction_seconds": ["1278277/60000", "641641/30000"],
+        "below_evidence_frame_ranges_inclusive": [[1275, 1277]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1281, 1282]],
+        "observation": "Right wrist rises rapidly during the turn from a visible low state to a visible high state. Motion blur prevents exact timing. Track the near-side arm into the back view; do not count its later reappearance as another event.",
+        "related_uncertainty_mask_ids": ["U04"],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_028.png", "sheet_029.png"]}, {"export_id": "detail", "sheets": ["sheet_004.png", "sheet_005.png", "sheet_006.png"]}]
+      },
+      {
+        "id": "C06", "anatomical_side": "left",
+        "frame_bracket_inclusive": [1277, 1282],
+        "time_bracket_fraction_seconds": ["1278277/60000", "641641/30000"],
+        "below_evidence_frame_ranges_inclusive": [[1275, 1277]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1280, 1281], [1286, 1290]],
+        "observation": "Left wrist is visible rising to shoulder height or above before the short turning overlap, then visible high in the rear view. The bracket accommodates blur; no wrist position is assigned inside the subsequent occlusion.",
+        "related_uncertainty_mask_ids": ["U03"],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_028.png", "sheet_029.png"]}, {"export_id": "detail", "sheets": ["sheet_004.png", "sheet_005.png", "sheet_006.png"]}]
+      },
+      {
+        "id": "C07", "anatomical_side": "left",
+        "frame_bracket_inclusive": [1438, 1444],
+        "time_bracket_fraction_seconds": ["719719/30000", "361361/15000"],
+        "below_evidence_frame_ranges_inclusive": [[1434, 1437]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1444, 1448]],
+        "observation": "Front-facing left wrist progresses from below to at/above its shoulder during a bilateral raise; the visible cuff, rather than the raised fingers, supports the later high state.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_034.png", "sheet_035.png"]}, {"export_id": "detail", "sheets": ["sheet_006.png", "sheet_007.png"]}]
+      },
+      {
+        "id": "C08", "anatomical_side": "right",
+        "frame_bracket_inclusive": [1439, 1446],
+        "time_bracket_fraction_seconds": ["1440439/60000", "241241/10000"],
+        "below_evidence_frame_ranges_inclusive": [[1434, 1438]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1446, 1448]],
+        "observation": "Right wrist also reaches its shoulder joint height after a clearly lower approach. The broad bracket accommodates the gradual approach and clothing-obscured joint boundary, without asking for a one-frame decision.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_034.png", "sheet_035.png"]}, {"export_id": "detail", "sheets": ["sheet_006.png", "sheet_007.png"]}]
+      },
+      {
+        "id": "C09", "anatomical_side": "right",
+        "frame_bracket_inclusive": [1500, 1506],
+        "time_bracket_fraction_seconds": ["1001/40", "251251/10000"],
+        "below_evidence_frame_ranges_inclusive": [[1498, 1499]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1506, 1510]],
+        "observation": "After both wrists lowered, the right wrist leads another bilateral raise. The cuff reaches the same-side shoulder level before the left, with a sustained high continuation.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_037.png", "sheet_038.png"]}, {"export_id": "detail", "sheets": ["sheet_007.png", "sheet_008.png", "sheet_009.png"]}]
+      },
+      {
+        "id": "C10", "anatomical_side": "left",
+        "frame_bracket_inclusive": [1508, 1515],
+        "time_bracket_fraction_seconds": ["377377/15000", "101101/4000"],
+        "below_evidence_frame_ranges_inclusive": [[1498, 1504]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1513, 1515]],
+        "observation": "Left wrist reaches its own shoulder joint height later as the arms extend forward. Equality counts; this is a shoulder-level reach rather than a large overhead excursion. Timing remains a conservative envelope.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_037.png", "sheet_038.png"]}, {"export_id": "detail", "sheets": ["sheet_007.png", "sheet_008.png", "sheet_009.png"]}]
+      },
+      {
+        "id": "C11", "anatomical_side": "left",
+        "frame_bracket_inclusive": [1646, 1649],
+        "time_bracket_fraction_seconds": ["823823/30000", "1650649/60000"],
+        "below_evidence_frame_ranges_inclusive": [[1644, 1646]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1649, 1652]],
+        "observation": "Left wrist rises first toward the chin from a low chest position and reaches above its shoulder joint height. The cuff is visible; an elevated elbow is not the event evidence.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_043.png", "sheet_044.png"]}, {"export_id": "detail", "sheets": ["sheet_010.png", "sheet_011.png"]}]
+      },
+      {
+        "id": "C12", "anatomical_side": "right",
+        "frame_bracket_inclusive": [1649, 1653],
+        "time_bracket_fraction_seconds": ["1650649/60000", "551551/20000"],
+        "below_evidence_frame_ranges_inclusive": [[1644, 1649]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1652, 1654]],
+        "observation": "Right wrist follows the left upward, reaching its shoulder joint height while the arms extend forward. Later lowering does not create another upward event.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_043.png", "sheet_044.png"]}, {"export_id": "detail", "sheets": ["sheet_010.png", "sheet_011.png"]}]
+      },
+      {
+        "id": "C13", "anatomical_side": "left",
+        "frame_bracket_inclusive": [1880, 1884],
+        "time_bracket_fraction_seconds": ["47047/1500", "157157/5000"],
+        "below_evidence_frame_ranges_inclusive": [[1878, 1880]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1883, 1887]],
+        "observation": "During the lateral lean, the screen-right anatomical left wrist extends from below to at/above its lowered same-side shoulder. Compare against the moving left shoulder, not the opposite shoulder or a fixed horizontal line; the right wrist remains low in this motion.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_053.png"]}, {"export_id": "detail", "sheets": ["sheet_014.png", "sheet_015.png"]}]
+      },
+      {
+        "id": "C14", "anatomical_side": "right",
+        "frame_bracket_inclusive": [1989, 1994],
+        "time_bracket_fraction_seconds": ["663663/20000", "997997/30000"],
+        "below_evidence_frame_ranges_inclusive": [[1984, 1988]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[1994, 1999]],
+        "observation": "Back-facing right is screen-right. That wrist extends upward from a lower position and reaches its own shoulder joint height, continuing at/above through the outstretched pose. The preceding hidden interval is not used as reset evidence; the visible low frames 1984-1988 are.",
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_057.png", "sheet_058.png"]}, {"export_id": "detail_late", "sheets": ["sheet_002.png", "sheet_003.png", "sheet_004.png"]}]
+      },
+      {
+        "id": "C15", "anatomical_side": "left",
+        "frame_bracket_inclusive": [2023, 2029],
+        "time_bracket_fraction_seconds": ["2025023/60000", "2031029/60000"],
+        "below_evidence_frame_ranges_inclusive": [[2019, 2021]],
+        "at_or_above_evidence_frame_ranges_inclusive": [[2029, 2030]],
+        "observation": "Tracking from the back view into the screen-right-facing profile identifies the forward-raising far arm as anatomical left; the near anatomical right arm stays low. The visible left cuff rises to at/above its shoulder and continues high to the analysis endpoint.",
+        "high_continuation_observed_through_frame": 2037,
+        "return_below_after_event_observed_within_scope": false,
+        "continuation_right_censored_at_analysis_end": true,
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_059.png"]}, {"export_id": "detail_late", "sheets": ["sheet_004.png", "sheet_005.png"]}]
+      }
+    ],
+    "uncertainty_mask_defaults": {
+      "status": "unresolved_ai_observation",
+      "human_reviewed": false,
+      "event_present": null,
+      "negative_label": false,
+      "coordinate_inference_permitted": false,
+      "interval_semantics": "Conservative envelopes including visibility/threshold boundaries; not a claim that every frame in a mask is completely hidden.",
+      "handling": "Retain as unknown independently of the clear candidate inventory. Do not fill with absent events, invent hidden resets, or use these exclusions to improve metrics."
+    },
+    "uncertainty_masks": [
+      {
+        "id": "U01", "anatomical_side": "left", "type": "visibility_or_hidden_state_continuity",
+        "frame_range_inclusive": [768, 810],
+        "time_range_fraction_seconds": ["8008/625", "27027/2000"],
+        "observation": "Left wrist passes behind the torso/hip and cannot be followed reliably over much of this interval. Low visibility near the boundaries does not establish its hidden path. The visible right arm or elbow choreography cannot settle left-side event presence.",
+        "context_frame_range_inclusive": [744, 815],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_006.png", "sheet_007.png", "sheet_008.png"]}],
+        "human_question_id": null
+      },
+      {
+        "id": "U02", "anatomical_side": "right", "type": "event_presence_threshold",
+        "frame_range_inclusive": [903, 912],
+        "time_range_fraction_seconds": ["301301/20000", "19019/1250"],
+        "observation": "Right hand rises near the shoulder, especially 905-910, but the cuff overlaps the shoulder region. Fist/fingers are higher than the wrist. The wrist-versus-covered-joint comparison does not securely establish equality or crossing, even after enlargement; later frames descend across the chest.",
+        "context_frame_range_inclusive": [900, 916],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_012.png", "sheet_013.png"]}, {"export_id": "detail", "sheets": ["sheet_002.png", "sheet_003.png"]}],
+        "human_question_id": "Q01"
+      },
+      {
+        "id": "U03", "anatomical_side": "left", "type": "visibility_or_hidden_state_continuity",
+        "frame_range_inclusive": [1282, 1285],
+        "time_range_fraction_seconds": ["641641/30000", "257257/12000"],
+        "observation": "After the visible bilateral raise, left wrist overlaps or is obscured during the turn. It reappears high around 1286. No below reset is visible inside this interval, so no additional event is asserted and hidden state is not interpolated.",
+        "related_candidate_ids": ["C06"],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_028.png"]}, {"export_id": "detail", "sheets": ["sheet_005.png"]}],
+        "human_question_id": null
+      },
+      {
+        "id": "U04", "anatomical_side": "right", "type": "visibility_or_hidden_state_continuity",
+        "frame_range_inclusive": [1291, 1298],
+        "time_range_fraction_seconds": ["1292291/60000", "649649/30000"],
+        "observation": "Right wrist becomes partly then substantially obscured by the head/torso during the return toward front view. It is visible high again around 1299-1301, without an observed below reset. A hidden reset or extra crossing is neither asserted nor ruled out.",
+        "related_candidate_ids": ["C05"],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_028.png", "sheet_029.png"]}, {"export_id": "detail", "sheets": ["sheet_005.png", "sheet_006.png"]}],
+        "human_question_id": null
+      },
+      {
+        "id": "U05", "anatomical_side": "right", "type": "event_presence_threshold",
+        "frame_range_inclusive": [1548, 1552],
+        "time_range_fraction_seconds": ["129129/5000", "97097/3750"],
+        "observation": "The forward right wrist reaches close to its covered shoulder joint around 1549-1551. Hand/fist height alone would overstate the crossing; enlarged cuff comparison still leaves event presence unresolved. Left wrist is substantially lower.",
+        "context_frame_range_inclusive": [1546, 1554],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_039.png"]}, {"export_id": "detail", "sheets": ["sheet_009.png", "sheet_010.png"]}],
+        "human_question_id": "Q02"
+      },
+      {
+        "id": "U06", "anatomical_side": "left", "type": "event_presence_threshold",
+        "frame_range_inclusive": [1710, 1714],
+        "time_range_fraction_seconds": ["57057/2000", "857857/30000"],
+        "observation": "During the outward step, the left wrist/cuff briefly approaches the same-side shoulder joint band. The small separation and loose clothing prevent a clear distinction between just below and equality. This provisional apparent raise is not promoted to the clear candidate list.",
+        "context_frame_range_inclusive": [1707, 1715],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_046.png"]}, {"export_id": "detail", "sheets": ["sheet_011.png", "sheet_012.png"]}],
+        "human_question_id": "Q03"
+      },
+      {
+        "id": "U07", "anatomical_side": "left", "type": "event_presence_threshold",
+        "frame_range_inclusive": [1750, 1754],
+        "time_range_fraction_seconds": ["7007/240", "877877/30000"],
+        "observation": "Left wrist is close to, and appears mostly below, its shoulder while the elbow is lifted. The fleeting closest approach cannot securely exclude equality under the clothing. Retain a presence uncertainty rather than count the elevated elbow or assign a negative event label.",
+        "context_frame_range_inclusive": [1748, 1754],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_047.png", "sheet_048.png"]}, {"export_id": "detail", "sheets": ["sheet_012.png"]}],
+        "human_question_id": null
+      },
+      {
+        "id": "U08", "anatomical_side": "left", "type": "event_presence_threshold",
+        "frame_range_inclusive": [1809, 1813],
+        "time_range_fraction_seconds": ["603603/20000", "1814813/60000"],
+        "observation": "During the leaning arm extension, the left wrist is near its own shoulder joint level, especially around 1810-1811. The joint boundary and cuff comparison do not clearly establish a crossing. Right wrist appears lower; the apparent arm-level pose alone is insufficient.",
+        "context_frame_range_inclusive": [1807, 1814],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_050.png"]}, {"export_id": "detail", "sheets": ["sheet_012.png", "sheet_013.png"]}],
+        "human_question_id": null
+      },
+      {
+        "id": "U09", "anatomical_side": "right", "type": "visibility_or_hidden_state_continuity",
+        "frame_range_inclusive": [1949, 1967],
+        "time_range_fraction_seconds": ["1950949/60000", "1968967/60000"],
+        "observation": "While turning through the screen-left-facing profile into a back view, the far anatomical right wrist is overlapped and then hidden. Fingers are intermittently visible but do not reliably locate the wrist. It reappears low around 1968-1970; that does not prove an absent crossing during occlusion.",
+        "context_frame_range_inclusive": [1946, 1970],
+        "evidence": [{"export_id": "primary", "sheets": ["sheet_056.png", "sheet_057.png"]}, {"export_id": "detail_late", "sheets": ["sheet_000.png", "sheet_001.png", "sheet_002.png"]}],
+        "human_question_id": null
+      }
+    ],
+    "local_observations_not_negative_labels": [
+      {
+        "frame_range_inclusive": [1242, 1252],
+        "anatomical_sides": ["right", "left"],
+        "observation": "Enlarged profile review resolves the earlier coarse overlap concern sufficiently for this motion: the visible cuffs/hands stay low near waist/chest, not near shoulder height. No clear new crossing or additional unresolved shoulder-threshold mask is recorded here. This is not a general negative label for surrounding frames.",
+        "evidence": [{"export_id": "detail", "sheets": ["sheet_003.png", "sheet_004.png"]}]
+      },
+      {
+        "frame_range_inclusive": [1851, 1859],
+        "anatomical_sides": ["right"],
+        "observation": "Enlarged lateral-extension review shows the right wrist below its raised same-side shoulder. The extended arm and dropped fingers do not establish a wrist crossing. No candidate is added for this motion.",
+        "evidence": [{"export_id": "detail", "sheets": ["sheet_013.png", "sheet_014.png"]}]
+      },
+      {
+        "frame_range_inclusive": [1958, 1980],
+        "anatomical_sides": ["left"],
+        "observation": "The visible left wrist stays below its same-side shoulder during this turning extension. This observation does not resolve the hidden right wrist in U09.",
+        "evidence": [{"export_id": "detail_late", "sheets": ["sheet_001.png", "sheet_002.png"]}]
+      }
+    ],
+    "negative_label_intervals": [],
+    "human_question_selection": "Only three prioritized, unresolved event-presence decisions are queued. No exact-frame timing questions are asked. Other masks remain unknown without creating a longer manual checklist; inability to see a hidden wrist is not treated as absence.",
+    "human_questions": [
+      {
+        "id": "Q01", "priority": 1, "uncertainty_mask_id": "U02",
+        "kind": "event_presence", "anatomical_side": "right", "frame_range_inclusive": [903, 912],
+        "question": "Does the anatomical right wrist itself reach at or above its same-side shoulder joint anywhere in frames 903-912, rather than only the fist/fingers appearing high? If the cuff/joint comparison is not visible enough, retain unknown.",
+        "evidence": [{"export_id": "detail", "sheets": ["sheet_002.png", "sheet_003.png"]}],
+        "exact_frame_requested": false,
+        "answer": null,
+        "human_reviewed": false
+      },
+      {
+        "id": "Q02", "priority": 2, "uncertainty_mask_id": "U05",
+        "kind": "event_presence", "anatomical_side": "right", "frame_range_inclusive": [1548, 1552],
+        "question": "In the forward right-arm motion at frames 1548-1552, does the wrist actually reach shoulder-joint height, or remain just below? Decide presence only; retain unknown if the covered joint cannot be located reliably.",
+        "evidence": [{"export_id": "detail", "sheets": ["sheet_009.png", "sheet_010.png"]}],
+        "exact_frame_requested": false,
+        "answer": null,
+        "human_reviewed": false
+      },
+      {
+        "id": "Q03", "priority": 3, "uncertainty_mask_id": "U06",
+        "kind": "event_presence", "anatomical_side": "left", "frame_range_inclusive": [1710, 1714],
+        "question": "Does the anatomical left wrist reach at least its own shoulder-joint height during frames 1710-1714, or is the apparent rise only hand/finger height while the wrist stays below? No exact crossing frame is needed; unknown is an acceptable visibility-limited answer.",
+        "evidence": [{"export_id": "detail", "sheets": ["sheet_011.png", "sheet_012.png"]}],
+        "exact_frame_requested": false,
+        "answer": null,
+        "human_reviewed": false
+      }
+    ]
+  },
+  "human_labels": [],
+  "promotion_to_reference_authorized": false,
+  "validation": {
+    "source_hash_verified": true,
+    "all_three_export_manifests_parsed": true,
+    "exporter_hash_matches_all_manifests": true,
+    "primary_frame_sequence_exactly_600_through_2037_without_gaps_or_duplicates": true,
+    "detail_frame_selections_match_manifests": true,
+    "all_export_pngs_exist_and_validate": true,
+    "exact_manifest_timestamps_verified_against_decoded_source_pts": true,
+    "source_image_inspection_is_separate_from_export_and_manifest_validation": true
+  }
+}

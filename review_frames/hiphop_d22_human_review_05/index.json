@@ -1,0 +1,67 @@
+{
+  "video_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+  "pose_predictions_used": false,
+  "frame_indices_zero_based": true,
+  "crop": [
+    650,
+    330,
+    600,
+    400
+  ],
+  "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a",
+  "sheets": [
+    {
+      "file": "sheet_000.png",
+      "frames": [
+        {
+          "frame_index": 696,
+          "time_fraction_seconds": "29029/2500"
+        },
+        {
+          "frame_index": 697,
+          "time_fraction_seconds": "697697/60000"
+        },
+        {
+          "frame_index": 698,
+          "time_fraction_seconds": "349349/30000"
+        },
+        {
+          "frame_index": 699,
+          "time_fraction_seconds": "233233/20000"
+        },
+        {
+          "frame_index": 700,
+          "time_fraction_seconds": "7007/600"
+        },
+        {
+          "frame_index": 701,
+          "time_fraction_seconds": "701701/60000"
+        },
+        {
+          "frame_index": 702,
+          "time_fraction_seconds": "117117/10000"
+        },
+        {
+          "frame_index": 703,
+          "time_fraction_seconds": "703703/60000"
+        },
+        {
+          "frame_index": 704,
+          "time_fraction_seconds": "22022/1875"
+        },
+        {
+          "frame_index": 705,
+          "time_fraction_seconds": "47047/4000"
+        },
+        {
+          "frame_index": 706,
+          "time_fraction_seconds": "353353/30000"
+        },
+        {
+          "frame_index": 707,
+          "time_fraction_seconds": "707707/60000"
+        }
+      ]
+    }
+  ]
+}

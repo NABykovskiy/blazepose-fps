@@ -1,0 +1,394 @@
+{
+  "annotation_id": "hiphop_d22_ai_early_v2",
+  "clip_id": "hiphop_d22",
+  "status": "source_only_ai_supplement_not_frozen_reference",
+  "reviewer_kind": "AI_assistant",
+  "human_reviewed": false,
+  "reference_updated": false,
+  "accuracy_metrics_updated": false,
+  "project_root": "C:/Users/user/VsCodeProjects/blazepose-fps-study",
+  "path_convention": "Other project paths are relative to project_root unless absolute.",
+  "scope": {
+    "first_frame": 360,
+    "last_frame": 809,
+    "endpoints_inclusive": true,
+    "frame_step": 1,
+    "unique_source_frames_visually_inspected": 450,
+    "analysis_start_seconds": 6,
+    "first_in_scope_source_time_seconds": "3003/500",
+    "last_in_scope_source_time_seconds": "809809/60000",
+    "scope_exclusions": ["hiphop_d22 frames810 onward", "hiphop_d23", "frames before360"],
+    "complete_consecutive_frame_visual_coverage_of_scope": true,
+    "complete_human_reference": false,
+    "all_event_states_resolved": false
+  },
+  "event_definition": {
+    "transition": "wrist BELOW to AT OR ABOVE the shoulder joint of the same anatomical side in the image plane",
+    "equality_counts": true,
+    "no_repeat_while_at_or_above": true,
+    "unseen_or_indistinguishable_state": "unresolved, not negative",
+    "anatomical_sides_not_fixed_image_sides": true,
+    "shoulder_joint_not_sleeve_silhouette": true,
+    "ai_timing_policy": "Use conservative intervals, not guessed adjacent-frame boundaries. An interval assembled by AI is not human-confirmed even when one endpoint comes from human evidence."
+  },
+  "source": {
+    "path": "C:/Users/user/Desktop/gMH_sFM_c01_d22_mMH3_ch04.mp4",
+    "sha256": "2590736627aac52ad0a7d52beff8b2a019051b9fccd6a8abc7edfb5cbf324827",
+    "expected_sha256_matches": true,
+    "size_bytes": 61027514,
+    "original_mtime_ns": 1796662243230000000,
+    "hash_and_mtime_unchanged_after_exports": true,
+    "frame_rate": "60000/1001",
+    "frame_indices_zero_based": true,
+    "width": 1920,
+    "height": 1080,
+    "stream_time_base": "1/60000",
+    "stream_start_pts": 0,
+    "source_timestamp_verification": {
+      "method": "Sequential PyAV source decode; checked every in-scope frame against source PTS and independently checked every exported manifest timestamp.",
+      "checked_source_frames": [360, 809],
+      "checked_count": 450,
+      "pts_formula": "frame_index * 1001",
+      "time_seconds_formula": "frame_index * 1001 / 60000",
+      "first_pts": 360360,
+      "last_pts": 809809,
+      "all_matched": true,
+      "rounded_sheet_labels_not_used_as_exact_timestamps": true
+    }
+  },
+  "method": {
+    "source_only_no_pose_overlays": true,
+    "pose_predictions_used": false,
+    "model_outputs_used": false,
+    "event_csvs_used": false,
+    "prior_six_frame_screening_used_to_claim_negatives": false,
+    "source_video_and_six_human_records_only_for_event_evidence": true,
+    "exporter": "scripts/export_review.py",
+    "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a",
+    "exporter_original_mtime_ns": 1796653440633815200,
+    "exporter_hash_and_mtime_unchanged": true,
+    "all_exported_image_sheets_actually_opened_with_Read": true,
+    "inspected_sheet_count": 27,
+    "refinement_frame_presentations": 78,
+    "new_human_questions": [],
+    "human_question_policy": "No repeated timing annotation requests. Escalate only a genuinely new severe event-presence or visibility ambiguity. Do not ask again about right609-611."
+  },
+  "inspection_exports": [
+    {
+      "id": "full_scope",
+      "directory": "review_frames/hiphop_d22_ai_early_v2",
+      "manifest": "review_frames/hiphop_d22_ai_early_v2/index.json",
+      "manifest_sha256": "658af489fd85e6bb76f846a274391e9fbe566e0f3a06c9b917e30e522531d199",
+      "crop_xywh": [650, 330, 600, 400],
+      "tile_width": 450,
+      "pixel_scale": 0.75,
+      "columns": 4,
+      "per_sheet": 24,
+      "frame_step": 1,
+      "all_sheets_visually_inspected": true,
+      "human_reviewed": false,
+      "sheets": [
+        {"file": "sheet_000.png", "frames": [360, 383], "observation": "Both wrists visibly well below shoulders; no upward candidate."},
+        {"file": "sheet_001.png", "frames": [384, 407], "observation": "Both wrists remain below through the small outward movement and lowering."},
+        {"file": "sheet_002.png", "frames": [408, 431], "observation": "Crossed low forearms; neither wrist reaches its own shoulder."},
+        {"file": "sheet_003.png", "frames": [432, 455], "observation": "Low hand/forearm motion, no shoulder-level candidate."},
+        {"file": "sheet_004.png", "frames": [456, 479], "observation": "Continuous opening rise; human left475-476 retained. No separate earlier event seen."},
+        {"file": "sheet_005.png", "frames": [480, 503], "observation": "Human right479-480 retained across sheet boundary; sustained raised state then lowering, not a repeated upward event."},
+        {"file": "sheet_006.png", "frames": [504, 527], "observation": "Right arm crosses the chest and rises, matching human right512-513; left stays lower. Subsequent motion lowers the wrists."},
+        {"file": "sheet_007.png", "frames": [528, 551], "observation": "Opening rise matches human right543-544 and left545-546. Human right551 downward report is not a new upward event."},
+        {"file": "sheet_008.png", "frames": [552, 575], "observation": "Human left552 downward report retained; visible below-state reset before next rise. Equality-onset window refined at native width."},
+        {"file": "sheet_009.png", "frames": [576, 599], "observation": "Preserve human left576 and approximate right577 equality reports, without fabricating exact boundaries. Lowering follows; no separate recrossing seen."},
+        {"file": "sheet_010.png", "frames": [600, 623], "observation": "Cross-body right wrist approaches shoulder level then lowers. Right609-611 remains human-confirmed indistinguishable, not an event or negative. Native refinement inspected surrounding frames."},
+        {"file": "sheet_011.png", "frames": [624, 647], "observation": "Opening rise matches human right638-639 and left640-641, followed by lowering; no additional distinct upward candidate."},
+        {"file": "sheet_012.png", "frames": [648, 671], "observation": "Below-state reset and crossed-arm rise; human left670-671 retained."},
+        {"file": "sheet_013.png", "frames": [672, 695], "observation": "Human right672-673 retained; raised wrists then descend and remain low before the next rise."},
+        {"file": "sheet_014.png", "frames": [696, 719], "observation": "Rise matches human left701-702 and right703-704. Hold then descent; frames715-719 were actually inspected, not inferred from sparse screening."},
+        {"file": "sheet_015.png", "frames": [720, 743], "observation": "Below-state reset then both wrists rise clearly above. Human right731/left732 last-below observations retained; AI supplements only conservative upper bounds. Taller crop inspected overhead continuation."},
+        {"file": "sheet_016.png", "frames": [744, 767], "observation": "Overhead continuation is the same event, not repeated. Taller crop removes upper-edge clipping. Wrists subsequently descend across the face/chest; no separate upward episode seen."},
+        {"file": "sheet_017.png", "frames": [768, 791], "observation": "Crossed wrists stay below own shoulders while torso bends; no upward candidate."},
+        {"file": "sheet_018.png", "frames": [792, 809], "observation": "Low transition then opening arms. Preserve the human both-below798-809 result. No additional event before that window."}
+      ]
+    },
+    {
+      "id": "native_568_585",
+      "directory": "review_frames/hiphop_d22_ai_early_v2/hiphop_d22_ai_early_v2_native_568_585",
+      "manifest": "review_frames/hiphop_d22_ai_early_v2/hiphop_d22_ai_early_v2_native_568_585/index.json",
+      "manifest_sha256": "5c7796042d0a5592b23e283a9743a79aaf57aeb773122a66737d89f0552c2c82",
+      "crop_xywh": [650, 330, 600, 400],
+      "tile_width": 600,
+      "pixel_scale": 1,
+      "frame_step": 1,
+      "all_sheets_visually_inspected": true,
+      "human_reviewed": false,
+      "sheets": [
+        {"file": "sheet_000.png", "frames": [568, 579]},
+        {"file": "sheet_001.png", "frames": [580, 585]}
+      ],
+      "observation": "Continuous rise toward reported equality, then descent. Loose clothing and wrist orientation do not justify an exact new one-frame boundary. Existing human equality evidence is preserved."
+    },
+    {
+      "id": "native_600_617",
+      "directory": "review_frames/hiphop_d22_ai_early_v2/hiphop_d22_ai_early_v2_native_600_617",
+      "manifest": "review_frames/hiphop_d22_ai_early_v2/hiphop_d22_ai_early_v2_native_600_617/index.json",
+      "manifest_sha256": "cfb35403fd1fb69ed5d2e4aad7f0b6e30f7719945a457096233f2e127477d839",
+      "crop_xywh": [650, 330, 600, 400],
+      "tile_width": 600,
+      "pixel_scale": 1,
+      "frame_step": 1,
+      "all_sheets_visually_inspected": true,
+      "human_reviewed": false,
+      "sheets": [
+        {"file": "sheet_000.png", "frames": [600, 611]},
+        {"file": "sheet_001.png", "frames": [612, 617]}
+      ],
+      "observation": "No separate later upward episode appears; motion returns downward. Right609-611 ambiguity remains unresolved. Neighboring near-level frames are not used to force exact uncertain-interval endpoints. Left wrist remains visibly lower than its same-side shoulder."
+    },
+    {
+      "id": "native_726_767",
+      "directory": "review_frames/hiphop_d22_ai_early_v2/hiphop_d22_ai_early_v2_native_726_767",
+      "manifest": "review_frames/hiphop_d22_ai_early_v2/hiphop_d22_ai_early_v2_native_726_767/index.json",
+      "manifest_sha256": "008b63f7e9580006e8f0539f480b4eb76328a197ec1af8f23c991056dea2a680",
+      "crop_xywh": [650, 200, 600, 530],
+      "tile_width": 600,
+      "pixel_scale": 1,
+      "frame_step": 1,
+      "all_sheets_visually_inspected": true,
+      "human_reviewed": false,
+      "sheets": [
+        {"file": "sheet_000.png", "frames": [726, 737]},
+        {"file": "sheet_001.png", "frames": [738, 749]},
+        {"file": "sheet_002.png", "frames": [750, 761]},
+        {"file": "sheet_003.png", "frames": [762, 767]}
+      ],
+      "observation": "By734 both wrists are clearly above their shoulders. Taller crop shows overhead wrists without clipping; sustained overhead motion is not counted again. Later descent does not introduce another upward candidate."
+    }
+  ],
+  "existing_human_evidence": {
+    "policy": "The six original records remain authoritative records of what the human said, including every qualification and observation not repeated in this compact index. They were read in full and were not edited. This index and all supplementary interpretations are AI-authored, not new human review.",
+    "all_six_original_hashes_and_mtimes_verified_unchanged": true,
+    "records": [
+      {
+        "id": "human_01",
+        "file": "annotations/hiphop_d22_review_request_01.json",
+        "sha256": "3f8d476346d490a841bcef97df2911e8c4a027b3228a132b16e79e66a25decf1",
+        "original_mtime_ns": 1796740099793549800,
+        "observed_window": [468, 491],
+        "exact_upward_brackets": [
+          {"side": "left", "last_below": 475, "first_at_or_above": 476},
+          {"side": "right", "last_below": 479, "first_at_or_above": 480}
+        ],
+        "preserved_notes": [
+          "Left above476-486 and below487-491; other reported below states remain in original.",
+          "Right above480-482, frame483 has conflicting above/equal descriptions, frame484 equal, frames485-491 below.",
+          "Right483 above/equal distinction remains unresolved although both satisfy the event state.",
+          "Repeated left479 wording is not reassigned to the right."
+        ]
+      },
+      {
+        "id": "human_02",
+        "file": "annotations/hiphop_d22_review_request_02.json",
+        "sha256": "5f1be616bf161a48b3ec5b08c04d92ac294a78250d3bd413656355011f479060",
+        "original_mtime_ns": 1796741397929682600,
+        "observed_windows": [[508, 519], [538, 561]],
+        "exact_upward_brackets": [
+          {"side": "right", "last_below": 512, "first_at_or_above": 513},
+          {"side": "right", "last_below": 543, "first_at_or_above": 544},
+          {"side": "left", "last_below": 545, "first_at_or_above": 546}
+        ],
+        "preserved_notes": ["Right551 and left552 were explicitly clarified as downward crossings. Their precise endpoint meaning remains unspecified; neither is another upward event."]
+      },
+      {
+        "id": "human_03",
+        "file": "annotations/hiphop_d22_review_request_03.json",
+        "sha256": "22c5238acbe9ac46609554702b689acb50a99d5104f21810a4b97d049b391981",
+        "original_mtime_ns": 1796741834556075800,
+        "observed_windows": [[568, 579], [600, 611]],
+        "left_reported_at_level_from": 576,
+        "right_approximate_at_level_from": 577,
+        "last_below_for_these_equality_onsets": null,
+        "exact_equality_onset_brackets_confirmed": false,
+        "right_uncertain_frames": [609, 611],
+        "right_uncertain_relation": "equality_or_slightly_below_explicitly_visually_indistinguishable",
+        "right_event_presence": "undetermined",
+        "right_negative_interval_confirmed": false,
+        "preserved_notes": ["The human said no rise strictly above while reporting equality; equality still qualifies under the protocol.", "Do not ask again about right609-611 and do not mark it resolved."]
+      },
+      {
+        "id": "human_04",
+        "file": "annotations/hiphop_d22_review_request_04.json",
+        "sha256": "00e769523816d7cb5973fce77c3f39898667d072decd4bb1bf5468742734157a",
+        "original_mtime_ns": 1796797099125018000,
+        "observed_windows": [[634, 645], [664, 675]],
+        "exact_upward_brackets": [
+          {"side": "right", "last_below": 638, "first_at_or_above": 639},
+          {"side": "left", "last_below": 640, "first_at_or_above": 641},
+          {"side": "left", "last_below": 670, "first_at_or_above": 671},
+          {"side": "right", "last_below": 672, "first_at_or_above": 673}
+        ],
+        "preserved_notes": ["Human explicitly confirmed immediately following at-or-above frames, with no intermediate indistinguishable frames."]
+      },
+      {
+        "id": "human_05",
+        "file": "annotations/hiphop_d22_review_request_05.json",
+        "sha256": "8f0e928194eeac6914849f83221851a9ea922ca17e30664efbf43cb9259ea42e",
+        "original_mtime_ns": 1796797087271996400,
+        "observed_window": [696, 707],
+        "exact_upward_brackets": [
+          {"side": "left", "last_below": 701, "first_at_or_above": 702},
+          {"side": "right", "last_below": 703, "first_at_or_above": 704}
+        ],
+        "preserved_notes": ["Joint confirmation with request04 applies to these listed indices, not to request06."]
+      },
+      {
+        "id": "human_06",
+        "file": "annotations/hiphop_d22_review_request_06.json",
+        "sha256": "102402a8467e0bb26b61f5738e4ec0ed4cc817e825a33fea87d3cbde83e617fc",
+        "original_mtime_ns": 1796797341920477600,
+        "observed_windows": [[724, 735], [798, 809]],
+        "reported_last_below": {"right": 731, "left": 732},
+        "human_first_at_or_above": {"right": null, "left": null},
+        "exact_upward_brackets_confirmed": false,
+        "both_wrists_below_throughout": [798, 809],
+        "preserved_notes": ["No immediately-next-frame confirmation was supplied for731/732. Both-below798-809 is a human-confirmed negative window, not a statement about neighboring frames."]
+      }
+    ]
+  },
+  "ai_supplementary_candidate_intervals": [
+    {
+      "id": "AI-H22-EARLY-L-EQUALITY",
+      "side": "left",
+      "candidate_interval_frames": [572, 576],
+      "interval_kind": "conservative_below_to_human_reported_equality_bracket",
+      "lower_endpoint": {"frame": 572, "state": "below", "basis": "AI_native_source_inspection", "is_last_below_claim": false},
+      "upper_endpoint": {"frame": 576, "state": "at_level_reported_by_human", "basis": "human_03 H22-06"},
+      "exact_crossing_bracket_confirmed": false,
+      "relationship_to_existing_evidence": "Supplement of the already reported equality onset, not a newly discovered additional event.",
+      "inspection_ids": ["full_scope", "native_568_585"],
+      "human_reviewed": false,
+      "human_question_needed": false
+    },
+    {
+      "id": "AI-H22-EARLY-R-EQUALITY",
+      "side": "right",
+      "candidate_interval_frames": [572, 579],
+      "interval_kind": "conservative_candidate_window_not_an_exact_endpoint_state_pair",
+      "below_context_frame": 572,
+      "approximate_human_equality_frame": 577,
+      "first_at_or_above_frame": null,
+      "last_below_frame": null,
+      "event_presence_basis": "Existing human approximate equality report; AI does not promote it to an exact boundary.",
+      "exact_crossing_bracket_confirmed": false,
+      "relationship_to_existing_evidence": "Supplement of human_03 H22-07; not an additional event beyond that reported rise.",
+      "inspection_ids": ["full_scope", "native_568_585"],
+      "human_reviewed": false,
+      "human_question_needed": false
+    },
+    {
+      "id": "AI-H22-EARLY-R-RISE731",
+      "side": "right",
+      "candidate_interval_frames": [731, 734],
+      "interval_kind": "conservative_below_to_clearly_above_bracket",
+      "lower_endpoint": {"frame": 731, "state": "last_below_reported_by_human", "basis": "human_06 H22-16"},
+      "upper_endpoint": {"frame": 734, "state": "clearly_above", "basis": "AI_native_source_inspection", "is_first_at_or_above_claim": false},
+      "event_presence": "present_per_AI_source_inspection",
+      "human_first_at_or_above_frame": null,
+      "exact_crossing_bracket_confirmed": false,
+      "relationship_to_existing_evidence": "Complements the reported last-below without claiming the human confirmed732, or that734 is the first qualifying frame.",
+      "inspection_ids": ["full_scope", "native_726_767"],
+      "human_reviewed": false,
+      "human_question_needed": false
+    },
+    {
+      "id": "AI-H22-EARLY-L-RISE732",
+      "side": "left",
+      "candidate_interval_frames": [732, 734],
+      "interval_kind": "conservative_below_to_clearly_above_bracket",
+      "lower_endpoint": {"frame": 732, "state": "last_below_reported_by_human", "basis": "human_06 H22-15"},
+      "upper_endpoint": {"frame": 734, "state": "clearly_above", "basis": "AI_native_source_inspection", "is_first_at_or_above_claim": false},
+      "event_presence": "present_per_AI_source_inspection",
+      "human_first_at_or_above_frame": null,
+      "exact_crossing_bracket_confirmed": false,
+      "relationship_to_existing_evidence": "Complements the reported last-below without claiming the human confirmed733, or that734 is the first qualifying frame.",
+      "inspection_ids": ["full_scope", "native_726_767"],
+      "human_reviewed": false,
+      "human_question_needed": false
+    }
+  ],
+  "ai_uncertainty_intervals": [
+    {
+      "id": "AI-H22-EARLY-U-EQUALITY-TIMING",
+      "sides": ["left", "right"],
+      "frames": [572, 579],
+      "kind": "timing_not_new_severe_presence_ambiguity",
+      "status": "exact_onsets_unresolved",
+      "note": "Retain human left equality from576 and right approximately577; AI does not fabricate adjacent last-below frames. The conservative candidate intervals above are not newly human-reviewed boundaries.",
+      "human_evidence_id": "human_03",
+      "human_reviewed": false,
+      "ask_human_again": false
+    },
+    {
+      "id": "AI-H22-EARLY-U-RIGHT-PLATEAU",
+      "side": "right",
+      "frames": [608, 613],
+      "interval_kind": "conservative_AI_uncertainty_envelope_not_exact_uncertainty_boundaries",
+      "preserved_human_uncertainty_core": [609, 611],
+      "kind": "equality_versus_below_event_presence",
+      "status": "unresolved",
+      "event_presence": "undetermined",
+      "negative_interval_confirmed": false,
+      "note": "Native surrounding frames show the same near-level approach/plateau and descent, not an independently clear later crossing. This AI envelope does not change the human609-611 finding, resolve it, or assert that every neighboring frame is definitely ambiguous.",
+      "human_evidence_id": "human_03 H22-08",
+      "inspection_ids": ["full_scope", "native_600_617"],
+      "human_reviewed": false,
+      "ask_human_again": false,
+      "new_serious_ambiguity": false
+    },
+    {
+      "id": "AI-H22-EARLY-U-RISE-TIMING",
+      "sides": ["right", "left"],
+      "frames": [731, 734],
+      "kind": "exact_timing_only",
+      "event_presence": "present_per_AI",
+      "status": "first_qualifying_frames_not_fixed",
+      "note": "Both are clearly above by734. Human731/732 last-below statements remain unchanged; no new question is warranted merely to narrow these brackets.",
+      "human_evidence_id": "human_06",
+      "human_reviewed": false,
+      "ask_human_again": false
+    }
+  ],
+  "ai_gap_review": {
+    "human_reviewed": false,
+    "all_frames_checked_not_six_frame_inference": true,
+    "visibly_below_both_wrists_intervals": [[360, 467], [492, 507], [520, 537], [553, 567], [582, 599], [614, 633], [650, 663], [681, 695], [715, 723], [768, 797]],
+    "intervals_are_conservative_not_maximal": true,
+    "other_frames": "Accounted for in the complete sheet-by-sheet log as known human events, their approaches/holds/descents, AI supplementary intervals, or preserved uncertainty. Omitted gaps in this below-state list are not automatically negative.",
+    "overhead_hold": {"frames": [735, 758], "sides": ["left", "right"], "note": "Continuation of the same rise, no repeat event; taller native crop actually inspected."},
+    "descent_context": {"frames": [759, 767], "note": "Wrists lower across face and chest. Exact downward crossings not assigned; no distinct upward episode observed."},
+    "human_negative_window_preserved": {"frames": [798, 809], "sides": ["left", "right"], "evidence": "human_06"},
+    "new_previously_unreported_clear_upward_events_found": 0,
+    "exhaustive_human_confirmed_negative_claim": false
+  },
+  "integrity": {
+    "only_new_exports_and_this_annotation_written": true,
+    "human_records_modified": false,
+    "code_modified": false,
+    "readme_modified": false,
+    "metrics_modified": false,
+    "frozen_reference_modified": false,
+    "frozen_reference_fingerprint_only_no_event_content_used": {
+      "path": "annotations/reference_v1.json",
+      "sha256": "1335dce9ce25a3d9039ca9bfe69bf671b2c26018ba319f7060f79e1ff734ac9c",
+      "original_mtime_ns": 1796738774368625900,
+      "hash_and_mtime_unchanged": true
+    }
+  },
+  "conclusion": {
+    "human_reviewed": false,
+    "completed_extent": "All450 source frames360-809 inclusive inspected in19 base sheets, plus all8 native refinement sheets. No scope beyond809 was visually reviewed.",
+    "new_severe_ambiguities_requiring_human_questions": [],
+    "existing_serious_ambiguity_retained": "Right609-611 equality/below remains unresolved; no repeat question.",
+    "supplementary_interval_count": 4,
+    "supplementary_intervals_are_not_four_new_events": true,
+    "limitations": "Source visibility, motion blur and loose clothing limit anatomical joint localization. Full inspection is not complete resolution, human validation, a frozen reference, or authorization to update accuracy metrics."
+  }
+}

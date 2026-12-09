@@ -1,0 +1,187 @@
+{
+  "annotation_id": "hiphop_d22_ai_late_v2",
+  "clip_id": "hiphop_d22",
+  "status": "source_only_ai_supplement_not_frozen_reference",
+  "reviewer_kind": "AI_assistant",
+  "human_reviewed": false,
+  "reference_updated": false,
+  "accuracy_metrics_updated": false,
+  "scope": {
+    "first_frame": 810,
+    "last_frame": 1798,
+    "endpoints_inclusive": true,
+    "frame_step": 1,
+    "unique_source_frames_visually_inspected": 989,
+    "complete_consecutive_frame_visual_coverage_of_scope": true,
+    "complete_human_reference": false,
+    "all_event_states_resolved": false
+  },
+  "source": {
+    "video_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+    "sha256": "2590736627aac52ad0a7d52beff8b2a019051b9fccd6a8abc7edfb5cbf324827",
+    "size_bytes": 61027514,
+    "mtime_ns": 1796662243230000000,
+    "width": 1920,
+    "height": 1080,
+    "fps_fraction": "60000/1001",
+    "time_base_fraction": "1/60000",
+    "stream_start_pts": 0,
+    "frame_indices_zero_based": true,
+    "frame_pts_formula": "frame_index * 1001",
+    "frame_time_seconds_formula": "frame_index * 1001 / 60000"
+  },
+  "method": {
+    "event_definition": "An anatomical wrist changes from below to at or above the image height of its same-side shoulder joint. Equality qualifies; raised fingers alone do not.",
+    "pose_predictions_used": false,
+    "landmarks_used": false,
+    "model_event_csv_used": false,
+    "base_sheets_opened_and_visually_inspected": "sheet_000.png through sheet_041.png, inclusive",
+    "native_refinement_sheets_opened_and_visually_inspected": "sheet_000.png through sheet_009.png, inclusive",
+    "endpoint_sheets_opened_and_visually_inspected": "sheet_000.png through sheet_003.png, inclusive",
+    "native_refinement_frame_presentations": 168,
+    "boundary_policy": "Intervals are conservative AI visual brackets, not claims about the last below or first qualifying frame. Exact equality onset was not forced when clothing or blur limited precision.",
+    "visibility_policy": "Occlusion and unresolved event presence are retained separately rather than inferred from choreography. These windows are not negative examples.",
+    "human_evidence_policy": "No new observation in this file has been confirmed by the human reviewer. Existing human records remain separate and unchanged.",
+    "scientific_limitation": "Complete frame coverage is not proof of annotation correctness or an independently human-validated reference. Clothing can obscure the anatomical shoulder joint. Candidate intervals and masks remain provisional."
+  },
+  "exports": [
+    {
+      "manifest": "review_frames/hiphop_d22_ai_late_v2/index.json",
+      "sha256": "c17ef47b1d15cef472792c4a0a920d2713144403c4421e75db4d5bde9019de47",
+      "source_frames": 989,
+      "sheets": 42,
+      "crop": [600, 300, 800, 550],
+      "tile_width": 450,
+      "columns": 4,
+      "all_sheets_visually_inspected": true
+    },
+    {
+      "manifest": "review_frames/hiphop_d22_ai_late_v2_native/index.json",
+      "sha256": "7551471c555042b3c1341bb507b27df1c335066272a016f1c76333fa88332c50",
+      "source_frames": 120,
+      "sheets": 10,
+      "crop": [600, 260, 800, 500],
+      "tile_width": 800,
+      "columns": 3,
+      "all_sheets_visually_inspected": true
+    },
+    {
+      "manifest": "review_frames/hiphop_d22_ai_late_v2_endpoints/index.json",
+      "sha256": "15b32b9b2f69f28afdf00c3dd825239239c60b9b2f670817d89f699bf9b08684",
+      "source_frames": 48,
+      "sheets": 4,
+      "crop": [600, 200, 800, 560],
+      "tile_width": 800,
+      "columns": 3,
+      "all_sheets_visually_inspected": true
+    }
+  ],
+  "candidate_interval_defaults": {
+    "status": "ai_visual_upward_event_candidate_not_frozen",
+    "endpoints_inclusive": true,
+    "direction": "upward",
+    "start_frame_meaning": "conservative_below_endpoint_not_necessarily_last_below",
+    "end_frame_meaning": "conservative_qualifying_endpoint_not_necessarily_first_at_or_above",
+    "human_confirmed": false,
+    "exact_adjacent_frame_boundary_claimed": false,
+    "evidence": "Consecutive base source sheets plus native source sheets where the interval endpoints are present. All frame times are given exactly in the export manifests."
+  },
+  "candidate_intervals": [
+    {"id": "A22L-01", "side": "left", "start_frame": 862, "end_frame": 868},
+    {"id": "A22L-02", "side": "right", "start_frame": 870, "end_frame": 877},
+    {"id": "A22L-03", "side": "right", "start_frame": 894, "end_frame": 900, "note": "A visible below interval separates this rise across the face from the previous high hold."},
+    {"id": "A22L-04", "side": "left", "start_frame": 898, "end_frame": 902},
+    {"id": "A22L-05", "side": "right", "start_frame": 923, "end_frame": 926},
+    {"id": "A22L-06", "side": "left", "start_frame": 926, "end_frame": 930},
+    {"id": "A22L-07", "side": "right", "start_frame": 964, "end_frame": 970},
+    {"id": "A22L-08", "side": "right", "start_frame": 1002, "end_frame": 1006},
+    {"id": "A22L-09", "side": "right", "start_frame": 1034, "end_frame": 1038},
+    {"id": "A22L-10", "side": "left", "start_frame": 1034, "end_frame": 1041},
+    {"id": "A22L-11", "side": "right", "start_frame": 1067, "end_frame": 1071},
+    {"id": "A22L-12", "side": "left", "start_frame": 1067, "end_frame": 1073},
+    {"id": "A22L-13", "side": "right", "start_frame": 1133, "end_frame": 1140},
+    {"id": "A22L-14", "side": "left", "start_frame": 1162, "end_frame": 1168},
+    {"id": "A22L-15", "side": "right", "start_frame": 1162, "end_frame": 1168},
+    {"id": "A22L-16", "side": "left", "start_frame": 1199, "end_frame": 1203},
+    {"id": "A22L-17", "side": "left", "start_frame": 1338, "end_frame": 1344},
+    {"id": "A22L-18", "side": "right", "start_frame": 1367, "end_frame": 1371},
+    {"id": "A22L-19", "side": "right", "start_frame": 1413, "end_frame": 1417},
+    {"id": "A22L-20", "side": "left", "start_frame": 1413, "end_frame": 1417},
+    {"id": "A22L-21", "side": "right", "start_frame": 1482, "end_frame": 1486},
+    {"id": "A22L-22", "side": "left", "start_frame": 1482, "end_frame": 1486},
+    {"id": "A22L-23", "side": "right", "start_frame": 1556, "end_frame": 1560},
+    {"id": "A22L-24", "side": "left", "start_frame": 1613, "end_frame": 1623, "note": "Own-side shoulder height changes with torso lean; the opposite shoulder is not the reference."},
+    {"id": "A22L-25", "side": "right", "start_frame": 1617, "end_frame": 1623},
+    {"id": "A22L-26", "side": "right", "start_frame": 1650, "end_frame": 1656},
+    {"id": "A22L-27", "side": "right", "start_frame": 1674, "end_frame": 1678},
+    {"id": "A22L-28", "side": "right", "start_frame": 1726, "end_frame": 1738, "note": "Torso lean contributes to the wrist crossing its own shoulder height."},
+    {"id": "A22L-29", "side": "right", "start_frame": 1776, "end_frame": 1782}
+  ],
+  "visibility_limited_transition_candidates": [
+    {
+      "id": "A22L-O01",
+      "side": "left",
+      "start_frame": 978,
+      "end_frame": 1001,
+      "status": "ai_below_then_above_observed_crossing_onset_visibility_limited",
+      "human_confirmed": false,
+      "note": "Below at the early endpoint and above at the late endpoint; intervening wrist visibility and shoulder-level onset are insufficient for a narrow bracket. Retain the unresolved window, not an exact frame label."
+    }
+  ],
+  "unresolved_window_defaults": {
+    "status": "ai_unresolved_not_frozen_reference",
+    "endpoints_inclusive": true,
+    "negative_interval_confirmed": false,
+    "human_confirmed": false,
+    "bounds_meaning": "Conservative envelope; not a claim that every enclosed frame is individually unobservable.",
+    "evaluation_policy": "Not yet applied. Any later use must preserve annotation-only side-specific guard expansion and reference closure from the frozen evaluation protocol."
+  },
+  "unresolved_windows": [
+    {"id": "A22L-U01", "sides": ["left", "right"], "start_frame": 948, "end_frame": 963, "kind": "occlusion", "reason": "Turn away from the camera hides wrists and their relative shoulder height."},
+    {"id": "A22L-U02", "sides": ["left"], "start_frame": 982, "end_frame": 1001, "kind": "visibility_limited_onset", "reason": "Sleeve and hand orientation obscure the wrist before it becomes clearly high; associated with A22L-O01."},
+    {"id": "A22L-U03", "sides": ["left"], "start_frame": 1246, "end_frame": 1258, "kind": "occlusion", "reason": "Wrist passes behind the torso or hip; inferred choreography is not a negative label."},
+    {"id": "A22L-U04", "sides": ["right"], "start_frame": 1276, "end_frame": 1300, "kind": "event_presence_ambiguous", "reason": "Outstretched wrist is close to the anatomical shoulder level; loose clothing prevents a confident equality decision."},
+    {"id": "A22L-U05", "sides": ["right"], "start_frame": 1309, "end_frame": 1329, "kind": "occlusion", "reason": "Right wrist is hidden behind the torso during part of this interval."},
+    {"id": "A22L-U06", "sides": ["right"], "start_frame": 1338, "end_frame": 1348, "kind": "event_presence_ambiguous", "reason": "Raised fingers are visible but the wrist is near its own shoulder level; no positive or negative event label is forced."},
+    {"id": "A22L-U07", "sides": ["left"], "start_frame": 1391, "end_frame": 1399, "kind": "occlusion", "reason": "Left wrist briefly passes behind the torso or hip."},
+    {"id": "A22L-U08", "sides": ["left", "right"], "start_frame": 1448, "end_frame": 1456, "kind": "occluded_upward_transition", "reason": "Both wrists pass behind the shoulders during the rise; the crossing itself is not directly visible."},
+    {"id": "A22L-U09", "sides": ["left", "right"], "start_frame": 1526, "end_frame": 1534, "kind": "event_presence_ambiguous", "reason": "Fingers extend above shoulder level while wrist equality remains insufficiently distinguishable from slightly below."},
+    {"id": "A22L-U10", "sides": ["left", "right"], "start_frame": 1576, "end_frame": 1598, "kind": "occlusion", "reason": "Body turn hides one or both wrists or the corresponding shoulder reference."},
+    {"id": "A22L-U11", "sides": ["left"], "start_frame": 1772, "end_frame": 1786, "kind": "event_presence_ambiguous", "reason": "Extended left wrist remains near its shoulder height during the final cross-body movement; right-side event is recorded separately."}
+  ],
+  "negative_observation_defaults": {
+    "reviewer_kind": "AI_assistant",
+    "human_confirmed": false,
+    "endpoints_inclusive": true,
+    "meaning": "Conservative visible-below intervals, not necessarily maximal. Gaps in this list are not automatically negative."
+  },
+  "negative_observations": [
+    {"sides": ["left", "right"], "start_frame": 810, "end_frame": 857},
+    {"sides": ["left", "right"], "start_frame": 1015, "end_frame": 1032},
+    {"sides": ["left", "right"], "start_frame": 1046, "end_frame": 1065},
+    {"sides": ["left", "right"], "start_frame": 1115, "end_frame": 1131},
+    {"sides": ["right"], "start_frame": 1197, "end_frame": 1207, "note": "Native source inspection distinguishes the below-shoulder wrist from the raised fingers."},
+    {"sides": ["left", "right"], "start_frame": 1218, "end_frame": 1241},
+    {"sides": ["right"], "start_frame": 1253, "end_frame": 1263, "note": "Wrist stays below its own higher shoulder despite the lean and raised hand."},
+    {"sides": ["left"], "start_frame": 1314, "end_frame": 1324},
+    {"sides": ["left", "right"], "start_frame": 1790, "end_frame": 1798}
+  ],
+  "continuity_observations": [
+    {"side": "right", "start_frame": 1082, "end_frame": 1090, "note": "No distinct below-to-up episode established within the high hold; no additional candidate added."},
+    {"side": "left", "start_frame": 1344, "end_frame": 1373, "note": "Continued high movement is not counted as repeated upward events."}
+  ],
+  "integrity_verification": {
+    "source_sha256_matched": true,
+    "source_pts_checked_by_sequential_decode": true,
+    "all_late_export_image_tiles_compared_to_fresh_source_decode": true,
+    "late_export_presentations_verified": 1157,
+    "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a",
+    "early_agent_export_manifests_and_image_tiles_independently_verified": true,
+    "combined_early_late_unique_source_frames_verified": 1439,
+    "combined_early_late_export_presentations_verified": 1685,
+    "six_human_record_hashes_match_prior_fingerprints": true,
+    "frozen_reference_sha256_unchanged": "1335dce9ce25a3d9039ca9bfe69bf671b2c26018ba319f7060f79e1ff734ac9c"
+  },
+  "new_human_questions": [],
+  "next_step": "Consolidate with the separate early AI supplement and existing human evidence without upgrading AI-only labels to human-confirmed status. Resolve reference versioning and retained uncertainty before scoring hip-hop."
+}

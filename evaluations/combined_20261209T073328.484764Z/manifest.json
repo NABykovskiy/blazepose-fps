@@ -1,0 +1,28 @@
+{
+  "created_utc": "20261209T073328.484764Z",
+  "scope": "Three-clip descriptive comparison; jazz phase medians, hip-hop single phase",
+  "caveat": "Hip-hop reference is mixed-provenance and most hip-hop intervals are AI visual candidates, not human-confirmed labels.",
+  "inputs": {
+    "evaluations/20261208T141732.940144Z": {
+      "metrics_sha256": "2d03a7411a2f8ecc8302bc08428533638a2bf0a9493e2f6515ef19ed3591c94d",
+      "manifest_sha256": "97743d196c52e04be533403beb194dac30a64a743247e566d5a12fb3ccdfe3f6"
+    },
+    "evaluations/20261209T072207.297512Z": {
+      "metrics_sha256": "cd5ed8522c22110808207b08ca88ec9465ad01b1e371b91b12516b6e2840b790",
+      "manifest_sha256": "210c7499a29598ee74d911fcff32355b7f50f4e48ed64dab781b1d0c97231c8b"
+    }
+  },
+  "tolerances_seconds": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "primary_tolerance_seconds": 0.2,
+  "sensitivity_tolerance_seconds": 0.05,
+  "output_sha256": {
+    "combined_f1.png": "69fae1f6b7e77e23102c2e745c97577f21b9890f00d2e917fde993f5ce29bba3",
+    "combined_f1.svg": "57ac863fb2328ed864563c73458a4e91d70e8a515b28c760f5be6e49c763b49f",
+    "combined_summary.csv": "0ec358f7447528befd550c481bce25d69b3b52265b8959e2b1d234176a78d48e",
+    "plot_combined.py": "09dbe3f15626c232b8b3310d46d09264e145c3844c1cbe75fa176f82df4a3047"
+  }
+}

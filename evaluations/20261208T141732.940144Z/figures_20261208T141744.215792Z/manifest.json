@@ -1,0 +1,16 @@
+{
+  "evaluation_id": "20261208T141732.940144Z",
+  "status": "complete",
+  "evaluation_manifest_sha256": "97743d196c52e04be533403beb194dac30a64a743247e566d5a12fb3ccdfe3f6",
+  "metrics_sha256": "2d03a7411a2f8ecc8302bc08428533638a2bf0a9493e2f6515ef19ed3591c94d",
+  "summary_scope": "Per-clip per-tolerance median/min/max across available sampling phases; not confidence intervals or independent samples",
+  "matplotlib_version": "3.11.2",
+  "output_sha256": {
+    "jazz_d01_primary.png": "3d357d3f9e488e888685a3908025f72c52642fb225b6dfab2b6666baea68b6c0",
+    "jazz_d01_primary.svg": "a0fa6d0c30a1593c34a3811c57716cc71451420d9e0b0494ad0d9dc02fc0d006",
+    "jazz_d01_tolerances.png": "94d49d83a9e6b76824fad8808b4f4f844f6751c6f68e4940f2c03ea487cf054a",
+    "jazz_d01_tolerances.svg": "d8e9d9b2c93c7b20eb2388e11c11ccd9c5053f2af0346c31d624a8eb0eb96ccc",
+    "phase_summary.csv": "2013df6bed0285f1cb49f9b643b12c00358a97653d876372358afaa8a473421e",
+    "plot_evaluation.py": "eb271addc135082052369d9048343e24cae7f6975ceb5272b67ac3fba57d1945"
+  }
+}

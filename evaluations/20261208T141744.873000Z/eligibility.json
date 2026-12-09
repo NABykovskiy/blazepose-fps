@@ -1,0 +1,2614 @@
+[
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k01_p00",
+    "clip_id": "jazz_d01",
+    "factor": 1,
+    "phase": 0,
+    "input_fps": 59.94005994005994,
+    "input_fps_fraction": "60000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k01_p00",
+    "clip_id": "jazz_d01",
+    "factor": 1,
+    "phase": 0,
+    "input_fps": 59.94005994005994,
+    "input_fps_fraction": "60000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k02_p00",
+    "clip_id": "jazz_d01",
+    "factor": 2,
+    "phase": 0,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k02_p00",
+    "clip_id": "jazz_d01",
+    "factor": 2,
+    "phase": 0,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k03_p00",
+    "clip_id": "jazz_d01",
+    "factor": 3,
+    "phase": 0,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k03_p00",
+    "clip_id": "jazz_d01",
+    "factor": 3,
+    "phase": 0,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k04_p00",
+    "clip_id": "jazz_d01",
+    "factor": 4,
+    "phase": 0,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k04_p00",
+    "clip_id": "jazz_d01",
+    "factor": 4,
+    "phase": 0,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k06_p00",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 0,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k06_p00",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 0,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k12_p00",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 0,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261207T141309.830545Z",
+    "condition": "jazz_d01_k12_p00",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 0,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k01_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 1,
+    "phase": 0,
+    "input_fps": 59.94005994005994,
+    "input_fps_fraction": "60000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k02_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 2,
+    "phase": 0,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k03_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 3,
+    "phase": 0,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k04_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 4,
+    "phase": 0,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k06_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 6,
+    "phase": 0,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k12_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 12,
+    "phase": 0,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k01_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 1,
+    "phase": 0,
+    "input_fps": 59.94005994005994,
+    "input_fps_fraction": "60000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k02_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 2,
+    "phase": 0,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k03_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 3,
+    "phase": 0,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k04_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 4,
+    "phase": 0,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k06_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 6,
+    "phase": 0,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k12_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 12,
+    "phase": 0,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "status": "not_evaluated_no_reviewed_reference"
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k02_p01",
+    "clip_id": "jazz_d01",
+    "factor": 2,
+    "phase": 1,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k02_p01",
+    "clip_id": "jazz_d01",
+    "factor": 2,
+    "phase": 1,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k03_p01",
+    "clip_id": "jazz_d01",
+    "factor": 3,
+    "phase": 1,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k03_p01",
+    "clip_id": "jazz_d01",
+    "factor": 3,
+    "phase": 1,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k03_p02",
+    "clip_id": "jazz_d01",
+    "factor": 3,
+    "phase": 2,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k03_p02",
+    "clip_id": "jazz_d01",
+    "factor": 3,
+    "phase": 2,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k04_p01",
+    "clip_id": "jazz_d01",
+    "factor": 4,
+    "phase": 1,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k04_p01",
+    "clip_id": "jazz_d01",
+    "factor": 4,
+    "phase": 1,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k04_p02",
+    "clip_id": "jazz_d01",
+    "factor": 4,
+    "phase": 2,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k04_p02",
+    "clip_id": "jazz_d01",
+    "factor": 4,
+    "phase": 2,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k04_p03",
+    "clip_id": "jazz_d01",
+    "factor": 4,
+    "phase": 3,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k04_p03",
+    "clip_id": "jazz_d01",
+    "factor": 4,
+    "phase": 3,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p01",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 1,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p01",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 1,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p02",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 2,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p02",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 2,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p03",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 3,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p03",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 3,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p04",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 4,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p04",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 4,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p05",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 5,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k06_p05",
+    "clip_id": "jazz_d01",
+    "factor": 6,
+    "phase": 5,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p01",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 1,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p01",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 1,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p02",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 2,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p02",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 2,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p03",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 3,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p03",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 3,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p04",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 4,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p04",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 4,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p05",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 5,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p05",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 5,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p06",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 6,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p06",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 6,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p07",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 7,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p07",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 7,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p08",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 8,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p08",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 8,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p09",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 9,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p09",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 9,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p10",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 10,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p10",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 10,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p11",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 11,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E03",
+      "E07",
+      "E08",
+      "E11",
+      "E13",
+      "E15",
+      "E17",
+      "E19"
+    ],
+    "excluded_reference_ids": [
+      "E01",
+      "E20"
+    ],
+    "evaluated_duration_seconds": 13.550233333333333,
+    "evaluated_duration_fraction_seconds": "406507/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "28549/2400",
+        "74273/6000"
+      ],
+      [
+        "77879/6000",
+        "327323/20000"
+      ],
+      [
+        "90091/5000",
+        "1140127/60000"
+      ],
+      [
+        "130131/5000",
+        "1596583/60000"
+      ],
+      [
+        "167969/6000",
+        "1734721/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T141014.374913Z",
+    "condition": "jazz_d01_k12_p11",
+    "clip_id": "jazz_d01",
+    "factor": 12,
+    "phase": 11,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E10",
+      "E12",
+      "E14",
+      "E16",
+      "E18"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 18.232766666666667,
+    "evaluated_duration_fraction_seconds": "546983/30000",
+    "domain_start": "61/5",
+    "domain_end_exclusive": "159/5",
+    "closed_masks": [
+      [
+        "1092103/60000",
+        "1140127/60000"
+      ],
+      [
+        "1436447/60000",
+        "1470457/60000"
+      ]
+    ]
+  }
+]

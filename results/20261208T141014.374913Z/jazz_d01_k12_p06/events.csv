@@ -1,0 +1,17 @@
+side,frame_index,time_seconds,previous_frame_index,crossing_interval_start_seconds,crossing_interval_end_seconds,time_assignment,reference_status
+right,750,12.5125,738,12.3123,12.5125,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,762,12.7127,750,12.5125,12.7127,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,966,16.1161,954,15.9159,16.1161,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,990,16.5165,978,16.3163,16.5165,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1014,16.9169,1002,16.7167,16.9169,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1158,19.3193,1146,19.1191,19.3193,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1194,19.9199,1182,19.7197,19.9199,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1422,23.7237,1410,23.5235,23.7237,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1434,23.9239,1422,23.7237,23.9239,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1506,25.1251,1494,24.9249,25.1251,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1506,25.1251,1494,24.9249,25.1251,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1626,27.1271,1614,26.9269,27.1271,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1626,27.1271,1614,26.9269,27.1271,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1710,28.5285,1698,28.3283,28.5285,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1782,29.7297,1770,29.5295,29.7297,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1854,30.9309,1842,30.7307,30.9309,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth

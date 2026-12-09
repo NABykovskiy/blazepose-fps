@@ -1,0 +1,243 @@
+{
+  "run_id": "20261207T141309.830545Z",
+  "status": "complete",
+  "study_status": "technical_pilot_not_accuracy_evaluation",
+  "python": "3.15.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "model": {
+    "name": "BlazePose GHUM Full FP16 Pose Landmarker task bundle",
+    "url": "https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Full/resolve/e356612f3ba14ec42a14f14d0d7d0a14d450de59/pose_landmarker_full.task",
+    "filename": "pose_landmarker_full.task",
+    "size_bytes": 9398198,
+    "sha256": "4eaa5eb7a98365221087693fcc286334cf0858e2eb6e15b506aa4a7ecdcec4ad",
+    "license": "Apache-2.0",
+    "model_card": "https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Full",
+    "download_policy": "Explicit download only; model binary is excluded from git."
+  },
+  "source_videos": {
+    "jazz_d01": {
+      "filename": "gJS_sFM_c01_d01_mJS3_ch04.mp4",
+      "sha256": "0c99abbeab6ff8f5d833bf0dfcff281f85684edf14c048417954a26eb3de4758",
+      "bytes": 66003047
+    }
+  },
+  "effective_config": {
+    "study": "BlazePose input frame rate pilot",
+    "status": "technical_pilot_not_accuracy_evaluation",
+    "source_rate": "60000/1001",
+    "clips": [
+      {
+        "id": "jazz_d01",
+        "filename": "gJS_sFM_c01_d01_mJS3_ch04.mp4",
+        "start_seconds": 12,
+        "end_seconds": 32,
+        "pilot_enabled": true
+      },
+      {
+        "id": "hiphop_d22",
+        "filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+        "start_seconds": 6,
+        "end_seconds": 30,
+        "pilot_enabled": false
+      },
+      {
+        "id": "hiphop_d23",
+        "filename": "gMH_sFM_c01_d23_mMH3_ch11.mp4",
+        "start_seconds": 10,
+        "end_seconds": 34,
+        "pilot_enabled": false
+      }
+    ],
+    "sampling": {
+      "factors": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        12
+      ],
+      "phases": [
+        0
+      ],
+      "phase_anchor": "original_video_frame_zero",
+      "warmup_seconds": 1
+    },
+    "model": {
+      "variant": "full",
+      "running_mode": "VIDEO",
+      "delegate": "CPU",
+      "num_poses": 1,
+      "min_pose_detection_confidence": 0.5,
+      "min_pose_presence_confidence": 0.5,
+      "min_tracking_confidence": 0.5,
+      "output_segmentation_masks": false
+    },
+    "event_detector": {
+      "event": "wrist_crosses_same_side_shoulder_upward_in_image",
+      "min_visibility": 0.5,
+      "min_presence": 0.5,
+      "rearm_margin_torso_fraction": 0.05,
+      "minimum_interval_seconds": 0.2,
+      "time_assignment": "first_retained_frame_at_or_above_shoulder",
+      "interpolation": false,
+      "external_smoothing": false,
+      "parameters_status": "provisional_pilot_not_validated"
+    },
+    "reference": {
+      "status": "incomplete_assistant_visual_candidates_require_human_review",
+      "used_for_accuracy_metrics": false
+    }
+  },
+  "implementation": {
+    "package": "mediapipe==1.3.0",
+    "api": "mediapipe.tasks.vision.PoseLandmarker.detect_for_video",
+    "documentation": "https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker",
+    "privacy_notice": "https://pypi.org/project/mediapipe/1.3.0/",
+    "privacy_caveat": "Upstream states images remain on-device but API performance/utilization metrics may be sent to Google. Fully offline behavior is not established.",
+    "python_support_caveat": "Python 3.15 is outside the published 3.9-3.14 support list. Local smoke tests do not establish official support.",
+    "temporal_processing": "VIDEO mode includes tracking and built-in timestamp-aware landmark smoothing for num_poses=1. There is no external smoothing in this project.",
+    "previous_article_configuration": "Not supplied or verified; do not claim this is the identical implementation/configuration."
+  },
+  "dataset_terms": "https://aistdancedb.ongaaccel.jp/terms_of_use/",
+  "source_sha256": {
+    "assets.json": "2c2088b5ec7853a02edf92117e7bade7362d0a066b11335146e2c584f8a2d54e",
+    "events.py": "93fab77b0e3d8ceaf0ad5df9f9c88a02473bef71284ca1b49d7daf8ed294f7f1",
+    "fetch_model.py": "d7debe6ad998946b6ff88a0fbd3ed8ac5db6956baf01849d34fb1440476fdcd3",
+    "pilot.json": "3f848ca58f41d04f1e434e105fa0f5f8d0a44da34286ad31d061f6e273798f3a",
+    "reference_candidates.csv": "fc5ff55418ab6ac20304d9abc499ea3184c9be0c413077695f9f7bfb3b1fd4a8",
+    "requirements.txt": "f8da14b01cd242dc8a1b1ccb376edeeefb0ab32aec2528cbf2d6b3235b1fc574",
+    "run_pilot.py": "3ac342864ca6a3af8543f4e17a8cc813717ae76bcb454bde44822caad1ff3b16",
+    "test_events.py": "2513889fdb74ae40c3953c63a9df8f945fab0ebb45e7119050163746410d9a8d"
+  },
+  "sampling_scope": "Configured phases only; no phase-robustness conclusions from phase zero.",
+  "timestamp_conversion": "Exact presentation time in CSV; nearest integer millisecond, ties up, for API.",
+  "boundary_policy": "Half-open analysis window; events require both bracketing samples inside it.",
+  "reference_status": {
+    "status": "incomplete_assistant_visual_candidates_require_human_review",
+    "used_for_accuracy_metrics": false
+  },
+  "completed_conditions": [
+    {
+      "clip_id": "jazz_d01",
+      "factor": 1,
+      "phase": 0,
+      "input_fps_fraction": "60000/1001",
+      "input_fps": 59.94005994005994,
+      "analysis_start_seconds": 12.0,
+      "analysis_end_seconds": 32.0,
+      "submitted_frames": 1259,
+      "analysis_frames": 1199,
+      "analysis_pose_frames": 1199,
+      "left_valid_frames": 907,
+      "right_valid_frames": 1154,
+      "left_events": 8,
+      "right_events": 8,
+      "inference_median_ms": 11.507499999879656,
+      "total_wall_seconds": 47.607182400000056,
+      "accuracy_evaluated": false,
+      "status": "complete"
+    },
+    {
+      "clip_id": "jazz_d01",
+      "factor": 2,
+      "phase": 0,
+      "input_fps_fraction": "30000/1001",
+      "input_fps": 29.97002997002997,
+      "analysis_start_seconds": 12.0,
+      "analysis_end_seconds": 32.0,
+      "submitted_frames": 630,
+      "analysis_frames": 600,
+      "analysis_pose_frames": 600,
+      "left_valid_frames": 468,
+      "right_valid_frames": 597,
+      "left_events": 9,
+      "right_events": 10,
+      "inference_median_ms": 11.586499999907574,
+      "total_wall_seconds": 36.40863280000008,
+      "accuracy_evaluated": false,
+      "status": "complete"
+    },
+    {
+      "clip_id": "jazz_d01",
+      "factor": 3,
+      "phase": 0,
+      "input_fps_fraction": "20000/1001",
+      "input_fps": 19.98001998001998,
+      "analysis_start_seconds": 12.0,
+      "analysis_end_seconds": 32.0,
+      "submitted_frames": 420,
+      "analysis_frames": 400,
+      "analysis_pose_frames": 400,
+      "left_valid_frames": 318,
+      "right_valid_frames": 400,
+      "left_events": 9,
+      "right_events": 10,
+      "inference_median_ms": 11.614100000088001,
+      "total_wall_seconds": 33.38743890000001,
+      "accuracy_evaluated": false,
+      "status": "complete"
+    },
+    {
+      "clip_id": "jazz_d01",
+      "factor": 4,
+      "phase": 0,
+      "input_fps_fraction": "15000/1001",
+      "input_fps": 14.985014985014985,
+      "analysis_start_seconds": 12.0,
+      "analysis_end_seconds": 32.0,
+      "submitted_frames": 315,
+      "analysis_frames": 300,
+      "analysis_pose_frames": 300,
+      "left_valid_frames": 241,
+      "right_valid_frames": 300,
+      "left_events": 9,
+      "right_events": 9,
+      "inference_median_ms": 11.753499999940686,
+      "total_wall_seconds": 32.28850209999996,
+      "accuracy_evaluated": false,
+      "status": "complete"
+    },
+    {
+      "clip_id": "jazz_d01",
+      "factor": 6,
+      "phase": 0,
+      "input_fps_fraction": "10000/1001",
+      "input_fps": 9.99000999000999,
+      "analysis_start_seconds": 12.0,
+      "analysis_end_seconds": 32.0,
+      "submitted_frames": 210,
+      "analysis_frames": 200,
+      "analysis_pose_frames": 200,
+      "left_valid_frames": 163,
+      "right_valid_frames": 200,
+      "left_events": 10,
+      "right_events": 11,
+      "inference_median_ms": 11.759449999885874,
+      "total_wall_seconds": 28.03645439999991,
+      "accuracy_evaluated": false,
+      "status": "complete"
+    },
+    {
+      "clip_id": "jazz_d01",
+      "factor": 12,
+      "phase": 0,
+      "input_fps_fraction": "5000/1001",
+      "input_fps": 4.995004995004995,
+      "analysis_start_seconds": 12.0,
+      "analysis_end_seconds": 32.0,
+      "submitted_frames": 105,
+      "analysis_frames": 100,
+      "analysis_pose_frames": 100,
+      "left_valid_frames": 87,
+      "right_valid_frames": 100,
+      "left_events": 8,
+      "right_events": 10,
+      "inference_median_ms": 11.74459999992905,
+      "total_wall_seconds": 29.138590600000043,
+      "accuracy_evaluated": false,
+      "status": "complete"
+    }
+  ]
+}

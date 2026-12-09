@@ -1,0 +1,83 @@
+{
+  "review_request_id": "hiphop_d22_review_05",
+  "clip_id": "hiphop_d22",
+  "status": "human_upward_crossing_brackets_confirmed_partial_clip_not_frozen_reference",
+  "prepared_by": "AI_assistant",
+  "reviewer_kind": "human",
+  "recorded_by": "AI_assistant",
+  "feedback_verbatim_ru": "правая кисть последний ниже 703\nлевая кисть последний нижу 701",
+  "interpretation_notes": [
+    "The human reviewer explicitly identified right703 and left701 as the last frames below the same-side shoulder and confirmed in the joint follow-up that each immediately following frame is at or above that shoulder, with no intermediate indistinguishable frames. The upward crossing brackets are right703-704 and left701-702.",
+    "These partial observations do not establish complete per-frame states or an exhaustive full-clip reference."
+  ],
+  "boundary_clarification": {
+    "review_requests": ["hiphop_d22_review_04", "hiphop_d22_review_05"],
+    "question_ru": "Подтверди для последних отметок 638, 640, 670, 672, 701 и 703: сразу следующий кадр уже показывает запястье на уровне своего плеча или выше, без промежуточных неразличимых кадров?",
+    "response_verbatim_ru": "да",
+    "confirmed_by": "human"
+  },
+  "source_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+  "source_sha256": "2590736627aac52ad0a7d52beff8b2a019051b9fccd6a8abc7edfb5cbf324827",
+  "source_identity_manifest": "results/20261208T140321.883605Z/manifest.json",
+  "frame_rate": "60000/1001",
+  "frame_indices_zero_based": true,
+  "previous_human_review": "annotations/hiphop_d22_review_request_04.json",
+  "selection_basis": "Next chronological candidate near frames 696-708 from the source-only six-frame-step screening recorded in review_request_02; no pose predictions or automatic event CSVs used.",
+  "screening_manifest": "review_frames/hiphop_d22_screening_360_714_v1/index.json",
+  "review_manifest": "review_frames/hiphop_d22_human_review_05/index.json",
+  "windows": [
+    {
+      "id": "H22-W05A",
+      "start_frame": 696,
+      "end_frame": 707,
+      "frame_step": 1,
+      "images": ["review_frames/hiphop_d22_human_review_05/sheet_000.png"]
+    }
+  ],
+  "display": {
+    "source_only_no_pose_overlays": true,
+    "crop_xywh": [650, 330, 600, 400],
+    "pixel_scale": 1,
+    "all_presented_sheets_visually_checked": true
+  },
+  "questions": [
+    {
+      "id": "H22-13",
+      "window_id": "H22-W05A",
+      "side": "left",
+      "wrist_image_side_in_this_window": "left_of_other_wrist",
+      "question_ru": "Кадры 696–707: когда левое запястье впервые достигает уровня своего левого плеча снизу? Руки скрещены, левая кисть расположена левее правой на изображении. Укажите пару: последний кадр ниже → первый на уровне или выше. Если события нет или положение неразличимо, так и укажите.",
+      "response": {
+        "status": "upward_crossing_confirmed_by_human",
+        "reported_frame": 701,
+        "frame_boundary_meaning": "last_below",
+        "direction": "upward",
+        "last_below_frame": 701,
+        "first_at_or_above_frame": 702,
+        "exact_crossing_bracket_confirmed": true,
+        "timing_basis": "adjacent_presented_source_frames_explicitly_confirmed_by_human"
+      }
+    },
+    {
+      "id": "H22-14",
+      "window_id": "H22-W05A",
+      "side": "right",
+      "wrist_image_side_in_this_window": "right_of_other_wrist",
+      "question_ru": "Кадры 696–707: когда правое запястье впервые достигает уровня своего правого плеча снизу? Руки скрещены, правая кисть расположена правее левой на изображении. Укажите пару: последний кадр ниже → первый на уровне или выше. Если события нет или положение неразличимо, так и укажите.",
+      "response": {
+        "status": "upward_crossing_confirmed_by_human",
+        "reported_frame": 703,
+        "frame_boundary_meaning": "last_below",
+        "direction": "upward",
+        "last_below_frame": 703,
+        "first_at_or_above_frame": 704,
+        "exact_crossing_bracket_confirmed": true,
+        "timing_basis": "adjacent_presented_source_frames_explicitly_confirmed_by_human"
+      }
+    }
+  ],
+  "review_instructions_ru": "Достижение уровня плечевого сустава тоже считается событием: поднимать запястье строго выше не обязательно. Сравнивайте с плечом той же руки. Укажите обе границы отдельно; если между ними есть неразличимые кадры, сохраните этот промежуток, не угадывая. Если событие выходит за границы показанного окна, окно можно расширить. Отметьте другие переходы снизу вверх в этом окне, если они есть.",
+  "limitations": "This is one short candidate window, not an exhaustive frame-by-frame annotation or a full-clip human reference.",
+  "reference_updated": false,
+  "accuracy_metrics_updated": false
+}

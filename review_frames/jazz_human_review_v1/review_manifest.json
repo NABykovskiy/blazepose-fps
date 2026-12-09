@@ -1,0 +1,280 @@
+{
+  "status": "source_frames_for_human_review_no_decisions_recorded",
+  "source_filename": "gJS_sFM_c01_d01_mJS3_ch04.mp4",
+  "source_sha256": "0c99abbeab6ff8f5d833bf0dfcff281f85684edf14c048417954a26eb3de4758",
+  "annotation_sha256": "921214b9cf898ed189e4f9fbc7d47c093f9935235cb116fda322374f39928834",
+  "preparation_script_sha256": "781c8907014f005527bea702a8f638bc5993f313f7ec8a2d4a844893e3d59f74",
+  "source_frame_rate": "60000/1001",
+  "frame_indices_zero_based": true,
+  "side_convention": "anatomical_sides_of_performer",
+  "pose_predictions_used": false,
+  "source_images_local_only": true,
+  "groups": [
+    {
+      "ids": [
+        "U01",
+        "U02"
+      ],
+      "question_ru": "U01: видно ли ЛЕВОЕ запястье? U02: пересекает ли ПРАВОЕ запястье уровень ПРАВОГО плеча снизу вверх?",
+      "preview": "U01_U02_preview.png",
+      "preview_frames": [
+        790,
+        808,
+        832,
+        856,
+        880,
+        904,
+        928,
+        948,
+        954,
+        961,
+        969,
+        975
+      ],
+      "preview_has_temporal_gaps": true,
+      "full_frames_manifest": "U01_U02_all_frames/index.json",
+      "full_first_frame": 784,
+      "full_last_frame": 975
+    },
+    {
+      "ids": [
+        "U03"
+      ],
+      "question_ru": "Пересекает ли ЛЕВОЕ запястье уровень ЛЕВОГО плеча снизу вверх?",
+      "preview": "U03_preview.png",
+      "preview_frames": [
+        1072,
+        1075,
+        1079,
+        1082,
+        1085,
+        1088,
+        1092,
+        1095,
+        1098,
+        1101,
+        1105,
+        1108
+      ],
+      "preview_has_temporal_gaps": true,
+      "full_frames_manifest": "U03_all_frames/index.json",
+      "full_first_frame": 1072,
+      "full_last_frame": 1108
+    },
+    {
+      "ids": [
+        "U04",
+        "U05"
+      ],
+      "question_ru": "Проверьте руки отдельно: U04 — ЛЕВАЯ, U05 — ПРАВАЯ. Видно ли пересечение уровня своего плеча снизу вверх?",
+      "preview": "U04_U05_preview.png",
+      "preview_frames": [
+        1097,
+        1100,
+        1104,
+        1107,
+        1110,
+        1113,
+        1117,
+        1120,
+        1123,
+        1126,
+        1130,
+        1133
+      ],
+      "preview_has_temporal_gaps": true,
+      "full_frames_manifest": "U04_U05_all_frames/index.json",
+      "full_first_frame": 1097,
+      "full_last_frame": 1133
+    },
+    {
+      "ids": [
+        "U06"
+      ],
+      "question_ru": "Опускается ли ПРАВОЕ запястье ниже ПРАВОГО плеча перед новым подъёмом?",
+      "preview": "U06_preview.png",
+      "preview_frames": [
+        1441,
+        1443,
+        1445,
+        1447,
+        1449,
+        1451,
+        1453,
+        1455,
+        1457,
+        1459,
+        1461,
+        1463
+      ],
+      "preview_has_temporal_gaps": true,
+      "full_frames_manifest": "U06_all_frames/index.json",
+      "full_first_frame": 1441,
+      "full_last_frame": 1463
+    },
+    {
+      "ids": [
+        "U07"
+      ],
+      "question_ru": "Можно ли проследить ЛЕВОЕ запястье за корпусом и определить его высоту относительно ЛЕВОГО плеча?",
+      "preview": "U07_preview.png",
+      "preview_frames": [
+        1566,
+        1568,
+        1570,
+        1572,
+        1574,
+        1576,
+        1579,
+        1581,
+        1583,
+        1585,
+        1587,
+        1589
+      ],
+      "preview_has_temporal_gaps": true,
+      "full_frames_manifest": "U07_all_frames/index.json",
+      "full_first_frame": 1566,
+      "full_last_frame": 1589
+    },
+    {
+      "ids": [
+        "U08"
+      ],
+      "question_ru": "Можно ли увидеть ЛЕВОЕ запястье за корпусом? Не подменяйте его видимой правой рукой у колена.",
+      "preview": "U08_preview.png",
+      "preview_frames": [
+        1684,
+        1688,
+        1692,
+        1696,
+        1700,
+        1704,
+        1707,
+        1711,
+        1715,
+        1719,
+        1723,
+        1727
+      ],
+      "preview_has_temporal_gaps": true,
+      "full_frames_manifest": "U08_all_frames/index.json",
+      "full_first_frame": 1684,
+      "full_last_frame": 1727
+    }
+  ],
+  "files": [
+    {
+      "path": "U01_U02_all_frames/index.json",
+      "sha256": "6089d59bbc41a795199848bf8835f4d7b0115229be5b5bb90ae61f73c333fd6b"
+    },
+    {
+      "path": "U01_U02_all_frames/sheet_000.png",
+      "sha256": "31df66d361786f20d97c4dcdd146fc7fc11d21d38ba5fe4b46cdcfd0561fda3c"
+    },
+    {
+      "path": "U01_U02_all_frames/sheet_001.png",
+      "sha256": "97aaed1ed96b2bb9053806bf1ea7ef21a62a293c7221397c5ac5e8e4e002beb1"
+    },
+    {
+      "path": "U01_U02_all_frames/sheet_002.png",
+      "sha256": "3d011b540220cfd0a2fe9aa914b6b9ad5191f4b0291c8546218e50771df35369"
+    },
+    {
+      "path": "U01_U02_all_frames/sheet_003.png",
+      "sha256": "8ed0b23d1efd147de5c8586759f684060e3e25268ab301d0c49d4b614ece028a"
+    },
+    {
+      "path": "U01_U02_all_frames/sheet_004.png",
+      "sha256": "a3f8b143b6eea05abf8462c859edc9428ea058ed33aec16051ef7eccf9e59047"
+    },
+    {
+      "path": "U01_U02_all_frames/sheet_005.png",
+      "sha256": "0c2ade453a4777993588c7b540854aeb850ac7c8a7f3558eca08f11cc8a1f80d"
+    },
+    {
+      "path": "U01_U02_all_frames/sheet_006.png",
+      "sha256": "f629331d969efeacbe5becaf14eca643f06a7bb3b2fe84ccaf9fe797c4ca71e7"
+    },
+    {
+      "path": "U01_U02_all_frames/sheet_007.png",
+      "sha256": "a293a7ba72955d13145764db4e4ce0239dbbed2ee4df0b8a8cae6440cc035138"
+    },
+    {
+      "path": "U01_U02_preview.png",
+      "sha256": "96830983ab462045d407a204f2590f6629084e013a50976f1433274b72e8fe1e"
+    },
+    {
+      "path": "U03_all_frames/index.json",
+      "sha256": "a451b5478f07232f474b912f704577639201c3f5301ab4d8e2e4f00c3837aae9"
+    },
+    {
+      "path": "U03_all_frames/sheet_000.png",
+      "sha256": "98fa254485d958abc27a9e37e9ab30e5a038ea919b4e30c02cb8c5e8d8a74c8c"
+    },
+    {
+      "path": "U03_all_frames/sheet_001.png",
+      "sha256": "819d761bbfb57b9012f460d83e2c539470efb8d23cec879d35879916398775d3"
+    },
+    {
+      "path": "U03_preview.png",
+      "sha256": "9173dac99925d3dccb5ec54800f4c47deca1de3abe2d50db2929c103e4a05644"
+    },
+    {
+      "path": "U04_U05_all_frames/index.json",
+      "sha256": "b5ded10244f46b724a74b5bd66fb5753d4818242c311a1bf53da61302e51086f"
+    },
+    {
+      "path": "U04_U05_all_frames/sheet_000.png",
+      "sha256": "eb0cb78e30656ecee61a2ad2be555bf2a8b3c1ea9c362686e8d8743089188d79"
+    },
+    {
+      "path": "U04_U05_all_frames/sheet_001.png",
+      "sha256": "d1f2f387c1f0d0d2cf2a8739d0aab59d5397e84986049d1ea842f1036b92f926"
+    },
+    {
+      "path": "U04_U05_preview.png",
+      "sha256": "d29d8b9bad8e5e74a391cfa2f9d609dceb4a5da9f7acd4b2981c91b12a8630aa"
+    },
+    {
+      "path": "U06_all_frames/index.json",
+      "sha256": "f7345ad3ea003cfb5374e9d4d64603c8a792d77dcc94d1a431ab1200a0813716"
+    },
+    {
+      "path": "U06_all_frames/sheet_000.png",
+      "sha256": "46c60613aabdbafba059d8faa8a17182cc8350ebf143c00236949200d23e4075"
+    },
+    {
+      "path": "U06_preview.png",
+      "sha256": "da0735b3bc55c60bb7014df8e241b0150277b4e55a06bac4923a3a92a38abbca"
+    },
+    {
+      "path": "U07_all_frames/index.json",
+      "sha256": "058a323be85b26372dddf23cfe9fddd28a95c31a4765e8b29fdc02ddf85aee02"
+    },
+    {
+      "path": "U07_all_frames/sheet_000.png",
+      "sha256": "afb8869f065a9874efed30012c28dfefe1aeb3b62b1ef8b0c9bbecb5efaa31f3"
+    },
+    {
+      "path": "U07_preview.png",
+      "sha256": "5ac247502a34656567b07a5e1f8aa0e6fa294388f47c938f7f293aead18e3ac0"
+    },
+    {
+      "path": "U08_all_frames/index.json",
+      "sha256": "ee6e8d3d87d15655bf29b415bb2ef5996f15d3d15d2ceef04c267129b335b21e"
+    },
+    {
+      "path": "U08_all_frames/sheet_000.png",
+      "sha256": "cdf9bf3796c3228791280b91bfc0f34e0a2eec29f2d59acbb6ab4b736318978d"
+    },
+    {
+      "path": "U08_all_frames/sheet_001.png",
+      "sha256": "19fe67783f86dfe4172657e3a888a6041353f9f5583de9484b02da7c02e4e738"
+    },
+    {
+      "path": "U08_preview.png",
+      "sha256": "a9c296a9fe6d9ddba21e372dcab0f2687fc49341bceb7d9862996840dcd5b8ac"
+    }
+  ]
+}

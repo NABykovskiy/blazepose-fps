@@ -1,0 +1,120 @@
+{
+  "video_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+  "pose_predictions_used": false,
+  "frame_indices_zero_based": true,
+  "crop": [
+    600,
+    300,
+    800,
+    550
+  ],
+  "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a",
+  "sheets": [
+    {
+      "file": "sheet_000.png",
+      "frames": [
+        {
+          "frame_index": 720,
+          "time_fraction_seconds": "3003/250"
+        },
+        {
+          "frame_index": 726,
+          "time_fraction_seconds": "121121/10000"
+        },
+        {
+          "frame_index": 732,
+          "time_fraction_seconds": "61061/5000"
+        },
+        {
+          "frame_index": 738,
+          "time_fraction_seconds": "123123/10000"
+        },
+        {
+          "frame_index": 744,
+          "time_fraction_seconds": "31031/2500"
+        },
+        {
+          "frame_index": 750,
+          "time_fraction_seconds": "1001/80"
+        },
+        {
+          "frame_index": 756,
+          "time_fraction_seconds": "63063/5000"
+        },
+        {
+          "frame_index": 762,
+          "time_fraction_seconds": "127127/10000"
+        },
+        {
+          "frame_index": 768,
+          "time_fraction_seconds": "8008/625"
+        },
+        {
+          "frame_index": 774,
+          "time_fraction_seconds": "129129/10000"
+        },
+        {
+          "frame_index": 780,
+          "time_fraction_seconds": "13013/1000"
+        },
+        {
+          "frame_index": 786,
+          "time_fraction_seconds": "131131/10000"
+        }
+      ]
+    },
+    {
+      "file": "sheet_001.png",
+      "frames": [
+        {
+          "frame_index": 792,
+          "time_fraction_seconds": "33033/2500"
+        },
+        {
+          "frame_index": 798,
+          "time_fraction_seconds": "133133/10000"
+        },
+        {
+          "frame_index": 804,
+          "time_fraction_seconds": "67067/5000"
+        },
+        {
+          "frame_index": 810,
+          "time_fraction_seconds": "27027/2000"
+        },
+        {
+          "frame_index": 816,
+          "time_fraction_seconds": "17017/1250"
+        },
+        {
+          "frame_index": 822,
+          "time_fraction_seconds": "137137/10000"
+        },
+        {
+          "frame_index": 828,
+          "time_fraction_seconds": "69069/5000"
+        },
+        {
+          "frame_index": 834,
+          "time_fraction_seconds": "139139/10000"
+        },
+        {
+          "frame_index": 840,
+          "time_fraction_seconds": "7007/500"
+        },
+        {
+          "frame_index": 846,
+          "time_fraction_seconds": "141141/10000"
+        },
+        {
+          "frame_index": 852,
+          "time_fraction_seconds": "71071/5000"
+        },
+        {
+          "frame_index": 858,
+          "time_fraction_seconds": "143143/10000"
+        }
+      ]
+    }
+  ]
+}

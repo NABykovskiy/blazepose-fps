@@ -1,0 +1,300 @@
+{
+  "video_filename": "gMH_sFM_c01_d23_mMH3_ch11.mp4",
+  "pose_predictions_used": false,
+  "frame_indices_zero_based": true,
+  "crop": [
+    640,
+    330,
+    480,
+    360
+  ],
+  "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a",
+  "sheets": [
+    {
+      "file": "sheet_000.png",
+      "frames": [
+        {
+          "frame_index": 1946,
+          "time_fraction_seconds": "973973/30000"
+        },
+        {
+          "frame_index": 1947,
+          "time_fraction_seconds": "649649/20000"
+        },
+        {
+          "frame_index": 1948,
+          "time_fraction_seconds": "487487/15000"
+        },
+        {
+          "frame_index": 1949,
+          "time_fraction_seconds": "1950949/60000"
+        },
+        {
+          "frame_index": 1950,
+          "time_fraction_seconds": "13013/400"
+        },
+        {
+          "frame_index": 1951,
+          "time_fraction_seconds": "1952951/60000"
+        },
+        {
+          "frame_index": 1952,
+          "time_fraction_seconds": "61061/1875"
+        },
+        {
+          "frame_index": 1953,
+          "time_fraction_seconds": "651651/20000"
+        },
+        {
+          "frame_index": 1954,
+          "time_fraction_seconds": "977977/30000"
+        },
+        {
+          "frame_index": 1955,
+          "time_fraction_seconds": "391391/12000"
+        },
+        {
+          "frame_index": 1956,
+          "time_fraction_seconds": "163163/5000"
+        },
+        {
+          "frame_index": 1957,
+          "time_fraction_seconds": "1958957/60000"
+        }
+      ]
+    },
+    {
+      "file": "sheet_001.png",
+      "frames": [
+        {
+          "frame_index": 1958,
+          "time_fraction_seconds": "979979/30000"
+        },
+        {
+          "frame_index": 1959,
+          "time_fraction_seconds": "653653/20000"
+        },
+        {
+          "frame_index": 1960,
+          "time_fraction_seconds": "49049/1500"
+        },
+        {
+          "frame_index": 1961,
+          "time_fraction_seconds": "1962961/60000"
+        },
+        {
+          "frame_index": 1962,
+          "time_fraction_seconds": "327327/10000"
+        },
+        {
+          "frame_index": 1963,
+          "time_fraction_seconds": "1964963/60000"
+        },
+        {
+          "frame_index": 1964,
+          "time_fraction_seconds": "491491/15000"
+        },
+        {
+          "frame_index": 1965,
+          "time_fraction_seconds": "131131/4000"
+        },
+        {
+          "frame_index": 1966,
+          "time_fraction_seconds": "983983/30000"
+        },
+        {
+          "frame_index": 1967,
+          "time_fraction_seconds": "1968967/60000"
+        },
+        {
+          "frame_index": 1968,
+          "time_fraction_seconds": "41041/1250"
+        },
+        {
+          "frame_index": 1969,
+          "time_fraction_seconds": "1970969/60000"
+        }
+      ]
+    },
+    {
+      "file": "sheet_002.png",
+      "frames": [
+        {
+          "frame_index": 1970,
+          "time_fraction_seconds": "197197/6000"
+        },
+        {
+          "frame_index": 1971,
+          "time_fraction_seconds": "657657/20000"
+        },
+        {
+          "frame_index": 1972,
+          "time_fraction_seconds": "493493/15000"
+        },
+        {
+          "frame_index": 1973,
+          "time_fraction_seconds": "1974973/60000"
+        },
+        {
+          "frame_index": 1974,
+          "time_fraction_seconds": "329329/10000"
+        },
+        {
+          "frame_index": 1975,
+          "time_fraction_seconds": "79079/2400"
+        },
+        {
+          "frame_index": 1976,
+          "time_fraction_seconds": "247247/7500"
+        },
+        {
+          "frame_index": 1977,
+          "time_fraction_seconds": "659659/20000"
+        },
+        {
+          "frame_index": 1978,
+          "time_fraction_seconds": "989989/30000"
+        },
+        {
+          "frame_index": 1979,
+          "time_fraction_seconds": "1980979/60000"
+        },
+        {
+          "frame_index": 1980,
+          "time_fraction_seconds": "33033/1000"
+        },
+        {
+          "frame_index": 1984,
+          "time_fraction_seconds": "62062/1875"
+        }
+      ]
+    },
+    {
+      "file": "sheet_003.png",
+      "frames": [
+        {
+          "frame_index": 1985,
+          "time_fraction_seconds": "397397/12000"
+        },
+        {
+          "frame_index": 1986,
+          "time_fraction_seconds": "331331/10000"
+        },
+        {
+          "frame_index": 1987,
+          "time_fraction_seconds": "1988987/60000"
+        },
+        {
+          "frame_index": 1988,
+          "time_fraction_seconds": "497497/15000"
+        },
+        {
+          "frame_index": 1989,
+          "time_fraction_seconds": "663663/20000"
+        },
+        {
+          "frame_index": 1990,
+          "time_fraction_seconds": "199199/6000"
+        },
+        {
+          "frame_index": 1991,
+          "time_fraction_seconds": "1992991/60000"
+        },
+        {
+          "frame_index": 1992,
+          "time_fraction_seconds": "83083/2500"
+        },
+        {
+          "frame_index": 1993,
+          "time_fraction_seconds": "1994993/60000"
+        },
+        {
+          "frame_index": 1994,
+          "time_fraction_seconds": "997997/30000"
+        },
+        {
+          "frame_index": 1995,
+          "time_fraction_seconds": "133133/4000"
+        },
+        {
+          "frame_index": 1996,
+          "time_fraction_seconds": "499499/15000"
+        }
+      ]
+    },
+    {
+      "file": "sheet_004.png",
+      "frames": [
+        {
+          "frame_index": 1997,
+          "time_fraction_seconds": "1998997/60000"
+        },
+        {
+          "frame_index": 1998,
+          "time_fraction_seconds": "333333/10000"
+        },
+        {
+          "frame_index": 1999,
+          "time_fraction_seconds": "2000999/60000"
+        },
+        {
+          "frame_index": 2000,
+          "time_fraction_seconds": "1001/30"
+        },
+        {
+          "frame_index": 2019,
+          "time_fraction_seconds": "673673/20000"
+        },
+        {
+          "frame_index": 2020,
+          "time_fraction_seconds": "101101/3000"
+        },
+        {
+          "frame_index": 2021,
+          "time_fraction_seconds": "2023021/60000"
+        },
+        {
+          "frame_index": 2022,
+          "time_fraction_seconds": "337337/10000"
+        },
+        {
+          "frame_index": 2023,
+          "time_fraction_seconds": "2025023/60000"
+        },
+        {
+          "frame_index": 2024,
+          "time_fraction_seconds": "253253/7500"
+        },
+        {
+          "frame_index": 2025,
+          "time_fraction_seconds": "27027/800"
+        },
+        {
+          "frame_index": 2026,
+          "time_fraction_seconds": "1014013/30000"
+        }
+      ]
+    },
+    {
+      "file": "sheet_005.png",
+      "frames": [
+        {
+          "frame_index": 2027,
+          "time_fraction_seconds": "2029027/60000"
+        },
+        {
+          "frame_index": 2028,
+          "time_fraction_seconds": "169169/5000"
+        },
+        {
+          "frame_index": 2029,
+          "time_fraction_seconds": "2031029/60000"
+        },
+        {
+          "frame_index": 2030,
+          "time_fraction_seconds": "203203/6000"
+        }
+      ]
+    }
+  ]
+}

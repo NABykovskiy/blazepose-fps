@@ -1,0 +1,1460 @@
+[
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k01_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 1,
+    "phase": 0,
+    "input_fps": 59.94005994005994,
+    "input_fps_fraction": "60000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-01",
+      "H22-05",
+      "H22-06",
+      "H22-09",
+      "H22-10",
+      "H22-12",
+      "H22-15",
+      "A22-01",
+      "A22-04",
+      "A22-06",
+      "A22-08",
+      "A22-11",
+      "A22-13",
+      "A22-15",
+      "A22-17",
+      "A22-18",
+      "A22-21",
+      "A22-23",
+      "A22-25"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 19.544983333333334,
+    "evaluated_duration_fraction_seconds": "1172699/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "78079/5000",
+        "325321/20000"
+      ],
+      [
+        "617623/30000",
+        "635629/30000"
+      ],
+      [
+        "1380391/60000",
+        "1412399/60000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ],
+      [
+        "440443/15000",
+        "899893/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k01_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 1,
+    "phase": 0,
+    "input_fps": 59.94005994005994,
+    "input_fps_fraction": "60000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-02",
+      "H22-03",
+      "H22-04",
+      "H22-07",
+      "H22-08",
+      "H22-11",
+      "H22-13",
+      "H22-14",
+      "A22-02",
+      "A22-03",
+      "A22-05",
+      "A22-09",
+      "A22-10",
+      "A22-12",
+      "A22-14",
+      "A22-16",
+      "A22-19",
+      "A22-20",
+      "A22-22",
+      "A22-24",
+      "A22-26",
+      "A22-27",
+      "A22-28",
+      "A22-29",
+      "A22-30"
+    ],
+    "excluded_reference_ids": [
+      "A22-07"
+    ],
+    "evaluated_duration_seconds": 18.914383333333333,
+    "evaluated_duration_fraction_seconds": "1134863/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "18644/1875",
+        "625613/60000"
+      ],
+      [
+        "78079/5000",
+        "98297/6000"
+      ],
+      [
+        "316319/15000",
+        "340337/15000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k02_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 2,
+    "phase": 0,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-01",
+      "H22-05",
+      "H22-06",
+      "H22-09",
+      "H22-10",
+      "H22-12",
+      "H22-15",
+      "A22-01",
+      "A22-04",
+      "A22-06",
+      "A22-08",
+      "A22-11",
+      "A22-13",
+      "A22-15",
+      "A22-17",
+      "A22-18",
+      "A22-21",
+      "A22-23",
+      "A22-25"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 19.544983333333334,
+    "evaluated_duration_fraction_seconds": "1172699/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "78079/5000",
+        "325321/20000"
+      ],
+      [
+        "617623/30000",
+        "635629/30000"
+      ],
+      [
+        "1380391/60000",
+        "1412399/60000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ],
+      [
+        "440443/15000",
+        "899893/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k02_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 2,
+    "phase": 0,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-02",
+      "H22-03",
+      "H22-04",
+      "H22-07",
+      "H22-08",
+      "H22-11",
+      "H22-13",
+      "H22-14",
+      "A22-02",
+      "A22-03",
+      "A22-05",
+      "A22-09",
+      "A22-10",
+      "A22-12",
+      "A22-14",
+      "A22-16",
+      "A22-19",
+      "A22-20",
+      "A22-22",
+      "A22-24",
+      "A22-26",
+      "A22-27",
+      "A22-28",
+      "A22-29",
+      "A22-30"
+    ],
+    "excluded_reference_ids": [
+      "A22-07"
+    ],
+    "evaluated_duration_seconds": 18.914383333333333,
+    "evaluated_duration_fraction_seconds": "1134863/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "18644/1875",
+        "625613/60000"
+      ],
+      [
+        "78079/5000",
+        "98297/6000"
+      ],
+      [
+        "316319/15000",
+        "340337/15000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k03_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 3,
+    "phase": 0,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-01",
+      "H22-05",
+      "H22-06",
+      "H22-09",
+      "H22-10",
+      "H22-12",
+      "H22-15",
+      "A22-01",
+      "A22-04",
+      "A22-06",
+      "A22-08",
+      "A22-11",
+      "A22-13",
+      "A22-15",
+      "A22-17",
+      "A22-18",
+      "A22-21",
+      "A22-23",
+      "A22-25"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 19.544983333333334,
+    "evaluated_duration_fraction_seconds": "1172699/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "78079/5000",
+        "325321/20000"
+      ],
+      [
+        "617623/30000",
+        "635629/30000"
+      ],
+      [
+        "1380391/60000",
+        "1412399/60000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ],
+      [
+        "440443/15000",
+        "899893/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k03_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 3,
+    "phase": 0,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-02",
+      "H22-03",
+      "H22-04",
+      "H22-07",
+      "H22-08",
+      "H22-11",
+      "H22-13",
+      "H22-14",
+      "A22-02",
+      "A22-03",
+      "A22-05",
+      "A22-09",
+      "A22-10",
+      "A22-12",
+      "A22-14",
+      "A22-16",
+      "A22-19",
+      "A22-20",
+      "A22-22",
+      "A22-24",
+      "A22-26",
+      "A22-27",
+      "A22-28",
+      "A22-29",
+      "A22-30"
+    ],
+    "excluded_reference_ids": [
+      "A22-07"
+    ],
+    "evaluated_duration_seconds": 18.914383333333333,
+    "evaluated_duration_fraction_seconds": "1134863/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "18644/1875",
+        "625613/60000"
+      ],
+      [
+        "78079/5000",
+        "98297/6000"
+      ],
+      [
+        "316319/15000",
+        "340337/15000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k04_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 4,
+    "phase": 0,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-01",
+      "H22-05",
+      "H22-06",
+      "H22-09",
+      "H22-10",
+      "H22-12",
+      "H22-15",
+      "A22-01",
+      "A22-04",
+      "A22-06",
+      "A22-08",
+      "A22-11",
+      "A22-13",
+      "A22-15",
+      "A22-17",
+      "A22-18",
+      "A22-21",
+      "A22-23",
+      "A22-25"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 19.544983333333334,
+    "evaluated_duration_fraction_seconds": "1172699/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "78079/5000",
+        "325321/20000"
+      ],
+      [
+        "617623/30000",
+        "635629/30000"
+      ],
+      [
+        "1380391/60000",
+        "1412399/60000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ],
+      [
+        "440443/15000",
+        "899893/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k04_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 4,
+    "phase": 0,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-02",
+      "H22-03",
+      "H22-04",
+      "H22-07",
+      "H22-08",
+      "H22-11",
+      "H22-13",
+      "H22-14",
+      "A22-02",
+      "A22-03",
+      "A22-05",
+      "A22-09",
+      "A22-10",
+      "A22-12",
+      "A22-14",
+      "A22-16",
+      "A22-19",
+      "A22-20",
+      "A22-22",
+      "A22-24",
+      "A22-26",
+      "A22-27",
+      "A22-28",
+      "A22-29",
+      "A22-30"
+    ],
+    "excluded_reference_ids": [
+      "A22-07"
+    ],
+    "evaluated_duration_seconds": 18.914383333333333,
+    "evaluated_duration_fraction_seconds": "1134863/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "18644/1875",
+        "625613/60000"
+      ],
+      [
+        "78079/5000",
+        "98297/6000"
+      ],
+      [
+        "316319/15000",
+        "340337/15000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k06_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 6,
+    "phase": 0,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-01",
+      "H22-05",
+      "H22-06",
+      "H22-09",
+      "H22-10",
+      "H22-12",
+      "H22-15",
+      "A22-01",
+      "A22-04",
+      "A22-06",
+      "A22-08",
+      "A22-11",
+      "A22-13",
+      "A22-15",
+      "A22-17",
+      "A22-18",
+      "A22-21",
+      "A22-23",
+      "A22-25"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 19.544983333333334,
+    "evaluated_duration_fraction_seconds": "1172699/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "78079/5000",
+        "325321/20000"
+      ],
+      [
+        "617623/30000",
+        "635629/30000"
+      ],
+      [
+        "1380391/60000",
+        "1412399/60000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ],
+      [
+        "440443/15000",
+        "899893/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k06_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 6,
+    "phase": 0,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-02",
+      "H22-03",
+      "H22-04",
+      "H22-07",
+      "H22-08",
+      "H22-11",
+      "H22-13",
+      "H22-14",
+      "A22-02",
+      "A22-03",
+      "A22-05",
+      "A22-09",
+      "A22-10",
+      "A22-12",
+      "A22-14",
+      "A22-16",
+      "A22-19",
+      "A22-20",
+      "A22-22",
+      "A22-24",
+      "A22-26",
+      "A22-27",
+      "A22-28",
+      "A22-29",
+      "A22-30"
+    ],
+    "excluded_reference_ids": [
+      "A22-07"
+    ],
+    "evaluated_duration_seconds": 18.914383333333333,
+    "evaluated_duration_fraction_seconds": "1134863/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "18644/1875",
+        "625613/60000"
+      ],
+      [
+        "78079/5000",
+        "98297/6000"
+      ],
+      [
+        "316319/15000",
+        "340337/15000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k12_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 12,
+    "phase": 0,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-01",
+      "H22-05",
+      "H22-06",
+      "H22-09",
+      "H22-10",
+      "H22-12",
+      "H22-15",
+      "A22-01",
+      "A22-04",
+      "A22-06",
+      "A22-08",
+      "A22-11",
+      "A22-13",
+      "A22-15",
+      "A22-17",
+      "A22-18",
+      "A22-21",
+      "A22-23",
+      "A22-25"
+    ],
+    "excluded_reference_ids": [],
+    "evaluated_duration_seconds": 19.544983333333334,
+    "evaluated_duration_fraction_seconds": "1172699/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "78079/5000",
+        "325321/20000"
+      ],
+      [
+        "617623/30000",
+        "635629/30000"
+      ],
+      [
+        "1380391/60000",
+        "1412399/60000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ],
+      [
+        "440443/15000",
+        "899893/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d22_k12_p00",
+    "clip_id": "hiphop_d22",
+    "factor": 12,
+    "phase": 0,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "H22-02",
+      "H22-03",
+      "H22-04",
+      "H22-07",
+      "H22-08",
+      "H22-11",
+      "H22-13",
+      "H22-14",
+      "A22-02",
+      "A22-03",
+      "A22-05",
+      "A22-09",
+      "A22-10",
+      "A22-12",
+      "A22-14",
+      "A22-16",
+      "A22-19",
+      "A22-20",
+      "A22-22",
+      "A22-24",
+      "A22-26",
+      "A22-27",
+      "A22-28",
+      "A22-29",
+      "A22-30"
+    ],
+    "excluded_reference_ids": [
+      "A22-07"
+    ],
+    "evaluated_duration_seconds": 18.914383333333333,
+    "evaluated_duration_fraction_seconds": "1134863/60000",
+    "domain_start": "31/5",
+    "domain_end_exclusive": "149/5",
+    "closed_masks": [
+      [
+        "18644/1875",
+        "625613/60000"
+      ],
+      [
+        "78079/5000",
+        "98297/6000"
+      ],
+      [
+        "316319/15000",
+        "340337/15000"
+      ],
+      [
+        "179681/7500",
+        "91841/3750"
+      ],
+      [
+        "757763/30000",
+        "773767/30000"
+      ],
+      [
+        "195697/7500",
+        "805799/30000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k01_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 1,
+    "phase": 0,
+    "input_fps": 59.94005994005994,
+    "input_fps_fraction": "60000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-04",
+      "A23-07",
+      "A23-10",
+      "A23-11",
+      "A23-13"
+    ],
+    "excluded_reference_ids": [
+      "A23-02",
+      "A23-06",
+      "A23-15"
+    ],
+    "evaluated_duration_seconds": 20.155866666666668,
+    "evaluated_duration_fraction_seconds": "151169/7500",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "99101/10000",
+        "207203/20000"
+      ],
+      [
+        "7883/625",
+        "27427/2000"
+      ],
+      [
+        "1266277/60000",
+        "259657/12000"
+      ],
+      [
+        "56657/2000",
+        "863857/30000"
+      ],
+      [
+        "6959/240",
+        "883877/30000"
+      ],
+      [
+        "599603/20000",
+        "1826813/60000"
+      ],
+      [
+        "2013023/60000",
+        "2043029/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k01_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 1,
+    "phase": 0,
+    "input_fps": 59.94005994005994,
+    "input_fps_fraction": "60000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-03",
+      "A23-08",
+      "A23-09",
+      "A23-12",
+      "A23-14"
+    ],
+    "excluded_reference_ids": [
+      "A23-01",
+      "A23-05"
+    ],
+    "evaluated_duration_seconds": 20.989,
+    "evaluated_duration_fraction_seconds": "20989/1000",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "118721/12000",
+        "19394/1875"
+      ],
+      [
+        "297301/20000",
+        "19269/1250"
+      ],
+      [
+        "1266277/60000",
+        "655649/30000"
+      ],
+      [
+        "128129/5000",
+        "97847/3750"
+      ],
+      [
+        "1938949/60000",
+        "1980967/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k02_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 2,
+    "phase": 0,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-04",
+      "A23-07",
+      "A23-10",
+      "A23-11",
+      "A23-13"
+    ],
+    "excluded_reference_ids": [
+      "A23-02",
+      "A23-06",
+      "A23-15"
+    ],
+    "evaluated_duration_seconds": 20.155866666666668,
+    "evaluated_duration_fraction_seconds": "151169/7500",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "99101/10000",
+        "207203/20000"
+      ],
+      [
+        "7883/625",
+        "27427/2000"
+      ],
+      [
+        "1266277/60000",
+        "259657/12000"
+      ],
+      [
+        "56657/2000",
+        "863857/30000"
+      ],
+      [
+        "6959/240",
+        "883877/30000"
+      ],
+      [
+        "599603/20000",
+        "1826813/60000"
+      ],
+      [
+        "2013023/60000",
+        "2043029/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k02_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 2,
+    "phase": 0,
+    "input_fps": 29.97002997002997,
+    "input_fps_fraction": "30000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-03",
+      "A23-08",
+      "A23-09",
+      "A23-12",
+      "A23-14"
+    ],
+    "excluded_reference_ids": [
+      "A23-01",
+      "A23-05"
+    ],
+    "evaluated_duration_seconds": 20.989,
+    "evaluated_duration_fraction_seconds": "20989/1000",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "118721/12000",
+        "19394/1875"
+      ],
+      [
+        "297301/20000",
+        "19269/1250"
+      ],
+      [
+        "1266277/60000",
+        "655649/30000"
+      ],
+      [
+        "128129/5000",
+        "97847/3750"
+      ],
+      [
+        "1938949/60000",
+        "1980967/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k03_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 3,
+    "phase": 0,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-04",
+      "A23-07",
+      "A23-10",
+      "A23-11",
+      "A23-13"
+    ],
+    "excluded_reference_ids": [
+      "A23-02",
+      "A23-06",
+      "A23-15"
+    ],
+    "evaluated_duration_seconds": 20.155866666666668,
+    "evaluated_duration_fraction_seconds": "151169/7500",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "99101/10000",
+        "207203/20000"
+      ],
+      [
+        "7883/625",
+        "27427/2000"
+      ],
+      [
+        "1266277/60000",
+        "259657/12000"
+      ],
+      [
+        "56657/2000",
+        "863857/30000"
+      ],
+      [
+        "6959/240",
+        "883877/30000"
+      ],
+      [
+        "599603/20000",
+        "1826813/60000"
+      ],
+      [
+        "2013023/60000",
+        "2043029/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k03_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 3,
+    "phase": 0,
+    "input_fps": 19.98001998001998,
+    "input_fps_fraction": "20000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-03",
+      "A23-08",
+      "A23-09",
+      "A23-12",
+      "A23-14"
+    ],
+    "excluded_reference_ids": [
+      "A23-01",
+      "A23-05"
+    ],
+    "evaluated_duration_seconds": 20.989,
+    "evaluated_duration_fraction_seconds": "20989/1000",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "118721/12000",
+        "19394/1875"
+      ],
+      [
+        "297301/20000",
+        "19269/1250"
+      ],
+      [
+        "1266277/60000",
+        "655649/30000"
+      ],
+      [
+        "128129/5000",
+        "97847/3750"
+      ],
+      [
+        "1938949/60000",
+        "1980967/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k04_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 4,
+    "phase": 0,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-04",
+      "A23-07",
+      "A23-10",
+      "A23-11",
+      "A23-13"
+    ],
+    "excluded_reference_ids": [
+      "A23-02",
+      "A23-06",
+      "A23-15"
+    ],
+    "evaluated_duration_seconds": 20.155866666666668,
+    "evaluated_duration_fraction_seconds": "151169/7500",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "99101/10000",
+        "207203/20000"
+      ],
+      [
+        "7883/625",
+        "27427/2000"
+      ],
+      [
+        "1266277/60000",
+        "259657/12000"
+      ],
+      [
+        "56657/2000",
+        "863857/30000"
+      ],
+      [
+        "6959/240",
+        "883877/30000"
+      ],
+      [
+        "599603/20000",
+        "1826813/60000"
+      ],
+      [
+        "2013023/60000",
+        "2043029/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k04_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 4,
+    "phase": 0,
+    "input_fps": 14.985014985014985,
+    "input_fps_fraction": "15000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-03",
+      "A23-08",
+      "A23-09",
+      "A23-12",
+      "A23-14"
+    ],
+    "excluded_reference_ids": [
+      "A23-01",
+      "A23-05"
+    ],
+    "evaluated_duration_seconds": 20.989,
+    "evaluated_duration_fraction_seconds": "20989/1000",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "118721/12000",
+        "19394/1875"
+      ],
+      [
+        "297301/20000",
+        "19269/1250"
+      ],
+      [
+        "1266277/60000",
+        "655649/30000"
+      ],
+      [
+        "128129/5000",
+        "97847/3750"
+      ],
+      [
+        "1938949/60000",
+        "1980967/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k06_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 6,
+    "phase": 0,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-04",
+      "A23-07",
+      "A23-10",
+      "A23-11",
+      "A23-13"
+    ],
+    "excluded_reference_ids": [
+      "A23-02",
+      "A23-06",
+      "A23-15"
+    ],
+    "evaluated_duration_seconds": 20.155866666666668,
+    "evaluated_duration_fraction_seconds": "151169/7500",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "99101/10000",
+        "207203/20000"
+      ],
+      [
+        "7883/625",
+        "27427/2000"
+      ],
+      [
+        "1266277/60000",
+        "259657/12000"
+      ],
+      [
+        "56657/2000",
+        "863857/30000"
+      ],
+      [
+        "6959/240",
+        "883877/30000"
+      ],
+      [
+        "599603/20000",
+        "1826813/60000"
+      ],
+      [
+        "2013023/60000",
+        "2043029/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k06_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 6,
+    "phase": 0,
+    "input_fps": 9.99000999000999,
+    "input_fps_fraction": "10000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-03",
+      "A23-08",
+      "A23-09",
+      "A23-12",
+      "A23-14"
+    ],
+    "excluded_reference_ids": [
+      "A23-01",
+      "A23-05"
+    ],
+    "evaluated_duration_seconds": 20.989,
+    "evaluated_duration_fraction_seconds": "20989/1000",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "118721/12000",
+        "19394/1875"
+      ],
+      [
+        "297301/20000",
+        "19269/1250"
+      ],
+      [
+        "1266277/60000",
+        "655649/30000"
+      ],
+      [
+        "128129/5000",
+        "97847/3750"
+      ],
+      [
+        "1938949/60000",
+        "1980967/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k12_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 12,
+    "phase": 0,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "left",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-04",
+      "A23-07",
+      "A23-10",
+      "A23-11",
+      "A23-13"
+    ],
+    "excluded_reference_ids": [
+      "A23-02",
+      "A23-06",
+      "A23-15"
+    ],
+    "evaluated_duration_seconds": 20.155866666666668,
+    "evaluated_duration_fraction_seconds": "151169/7500",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "99101/10000",
+        "207203/20000"
+      ],
+      [
+        "7883/625",
+        "27427/2000"
+      ],
+      [
+        "1266277/60000",
+        "259657/12000"
+      ],
+      [
+        "56657/2000",
+        "863857/30000"
+      ],
+      [
+        "6959/240",
+        "883877/30000"
+      ],
+      [
+        "599603/20000",
+        "1826813/60000"
+      ],
+      [
+        "2013023/60000",
+        "2043029/60000"
+      ]
+    ]
+  },
+  {
+    "run_id": "20261208T140321.883605Z",
+    "condition": "hiphop_d23_k12_p00",
+    "clip_id": "hiphop_d23",
+    "factor": 12,
+    "phase": 0,
+    "input_fps": 4.995004995004995,
+    "input_fps_fraction": "5000/1001",
+    "side": "right",
+    "status": "exploratory_evaluated",
+    "eligible_reference_ids": [
+      "A23-03",
+      "A23-08",
+      "A23-09",
+      "A23-12",
+      "A23-14"
+    ],
+    "excluded_reference_ids": [
+      "A23-01",
+      "A23-05"
+    ],
+    "evaluated_duration_seconds": 20.989,
+    "evaluated_duration_fraction_seconds": "20989/1000",
+    "domain_start": "51/5",
+    "domain_end_exclusive": "169/5",
+    "closed_masks": [
+      [
+        "118721/12000",
+        "19394/1875"
+      ],
+      [
+        "297301/20000",
+        "19269/1250"
+      ],
+      [
+        "1266277/60000",
+        "655649/30000"
+      ],
+      [
+        "128129/5000",
+        "97847/3750"
+      ],
+      [
+        "1938949/60000",
+        "1980967/60000"
+      ]
+    ]
+  }
+]

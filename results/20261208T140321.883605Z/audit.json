@@ -1,0 +1,91 @@
+{
+  "run_id": "20261208T140321.883605Z",
+  "checks": [
+    {
+      "condition": "hiphop_d22_k01_p00",
+      "frames": 1499,
+      "landmark_rows": 49467,
+      "events": 47,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d22_k02_p00",
+      "frames": 750,
+      "landmark_rows": 24750,
+      "events": 46,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d22_k03_p00",
+      "frames": 500,
+      "landmark_rows": 16500,
+      "events": 45,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d22_k04_p00",
+      "frames": 375,
+      "landmark_rows": 12375,
+      "events": 45,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d22_k06_p00",
+      "frames": 250,
+      "landmark_rows": 8250,
+      "events": 43,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d22_k12_p00",
+      "frames": 125,
+      "landmark_rows": 4125,
+      "events": 32,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d23_k01_p00",
+      "frames": 1498,
+      "landmark_rows": 49434,
+      "events": 15,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d23_k02_p00",
+      "frames": 749,
+      "landmark_rows": 24717,
+      "events": 16,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d23_k03_p00",
+      "frames": 500,
+      "landmark_rows": 16500,
+      "events": 16,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d23_k04_p00",
+      "frames": 375,
+      "landmark_rows": 12375,
+      "events": 15,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d23_k06_p00",
+      "frames": 250,
+      "landmark_rows": 8250,
+      "events": 14,
+      "status": "passed"
+    },
+    {
+      "condition": "hiphop_d23_k12_p00",
+      "frames": 125,
+      "landmark_rows": 4125,
+      "events": 11,
+      "status": "passed"
+    }
+  ],
+  "accuracy_evaluated": false,
+  "status": "passed"
+}

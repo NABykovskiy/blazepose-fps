@@ -1,0 +1,332 @@
+{
+  "video_filename": "gJS_sFM_c01_d01_mJS3_ch04.mp4",
+  "pose_predictions_used": false,
+  "frame_indices_zero_based": true,
+  "crop": [
+    600,
+    300,
+    700,
+    420
+  ],
+  "exporter_sha256": "a02a297f2a1475b467e508c6df9e256e09170e3072c8fc6ca66510ea48cda58a",
+  "sheets": [
+    {
+      "file": "sheet_000.png",
+      "frames": [
+        {
+          "frame_index": 1215,
+          "time_fraction_seconds": "81081/4000"
+        },
+        {
+          "frame_index": 1216,
+          "time_fraction_seconds": "38038/1875"
+        },
+        {
+          "frame_index": 1217,
+          "time_fraction_seconds": "1218217/60000"
+        },
+        {
+          "frame_index": 1218,
+          "time_fraction_seconds": "203203/10000"
+        },
+        {
+          "frame_index": 1219,
+          "time_fraction_seconds": "1220219/60000"
+        },
+        {
+          "frame_index": 1220,
+          "time_fraction_seconds": "61061/3000"
+        },
+        {
+          "frame_index": 1221,
+          "time_fraction_seconds": "407407/20000"
+        },
+        {
+          "frame_index": 1222,
+          "time_fraction_seconds": "611611/30000"
+        },
+        {
+          "frame_index": 1223,
+          "time_fraction_seconds": "1224223/60000"
+        },
+        {
+          "frame_index": 1224,
+          "time_fraction_seconds": "51051/2500"
+        },
+        {
+          "frame_index": 1225,
+          "time_fraction_seconds": "49049/2400"
+        },
+        {
+          "frame_index": 1250,
+          "time_fraction_seconds": "1001/48"
+        }
+      ]
+    },
+    {
+      "file": "sheet_001.png",
+      "frames": [
+        {
+          "frame_index": 1251,
+          "time_fraction_seconds": "417417/20000"
+        },
+        {
+          "frame_index": 1252,
+          "time_fraction_seconds": "313313/15000"
+        },
+        {
+          "frame_index": 1253,
+          "time_fraction_seconds": "1254253/60000"
+        },
+        {
+          "frame_index": 1254,
+          "time_fraction_seconds": "209209/10000"
+        },
+        {
+          "frame_index": 1255,
+          "time_fraction_seconds": "251251/12000"
+        },
+        {
+          "frame_index": 1256,
+          "time_fraction_seconds": "157157/7500"
+        },
+        {
+          "frame_index": 1257,
+          "time_fraction_seconds": "419419/20000"
+        },
+        {
+          "frame_index": 1258,
+          "time_fraction_seconds": "629629/30000"
+        },
+        {
+          "frame_index": 1259,
+          "time_fraction_seconds": "1260259/60000"
+        },
+        {
+          "frame_index": 1260,
+          "time_fraction_seconds": "21021/1000"
+        },
+        {
+          "frame_index": 1261,
+          "time_fraction_seconds": "1262261/60000"
+        },
+        {
+          "frame_index": 1438,
+          "time_fraction_seconds": "719719/30000"
+        }
+      ]
+    },
+    {
+      "file": "sheet_002.png",
+      "frames": [
+        {
+          "frame_index": 1439,
+          "time_fraction_seconds": "1440439/60000"
+        },
+        {
+          "frame_index": 1440,
+          "time_fraction_seconds": "3003/125"
+        },
+        {
+          "frame_index": 1441,
+          "time_fraction_seconds": "1442441/60000"
+        },
+        {
+          "frame_index": 1442,
+          "time_fraction_seconds": "721721/30000"
+        },
+        {
+          "frame_index": 1443,
+          "time_fraction_seconds": "481481/20000"
+        },
+        {
+          "frame_index": 1444,
+          "time_fraction_seconds": "361361/15000"
+        },
+        {
+          "frame_index": 1445,
+          "time_fraction_seconds": "289289/12000"
+        },
+        {
+          "frame_index": 1446,
+          "time_fraction_seconds": "241241/10000"
+        },
+        {
+          "frame_index": 1447,
+          "time_fraction_seconds": "1448447/60000"
+        },
+        {
+          "frame_index": 1448,
+          "time_fraction_seconds": "181181/7500"
+        },
+        {
+          "frame_index": 1449,
+          "time_fraction_seconds": "483483/20000"
+        },
+        {
+          "frame_index": 1450,
+          "time_fraction_seconds": "29029/1200"
+        }
+      ]
+    },
+    {
+      "file": "sheet_003.png",
+      "frames": [
+        {
+          "frame_index": 1451,
+          "time_fraction_seconds": "1452451/60000"
+        },
+        {
+          "frame_index": 1452,
+          "time_fraction_seconds": "121121/5000"
+        },
+        {
+          "frame_index": 1453,
+          "time_fraction_seconds": "1454453/60000"
+        },
+        {
+          "frame_index": 1454,
+          "time_fraction_seconds": "727727/30000"
+        },
+        {
+          "frame_index": 1455,
+          "time_fraction_seconds": "97097/4000"
+        },
+        {
+          "frame_index": 1456,
+          "time_fraction_seconds": "91091/3750"
+        },
+        {
+          "frame_index": 1457,
+          "time_fraction_seconds": "1458457/60000"
+        },
+        {
+          "frame_index": 1558,
+          "time_fraction_seconds": "779779/30000"
+        },
+        {
+          "frame_index": 1559,
+          "time_fraction_seconds": "1560559/60000"
+        },
+        {
+          "frame_index": 1560,
+          "time_fraction_seconds": "13013/500"
+        },
+        {
+          "frame_index": 1561,
+          "time_fraction_seconds": "1562561/60000"
+        },
+        {
+          "frame_index": 1562,
+          "time_fraction_seconds": "781781/30000"
+        }
+      ]
+    },
+    {
+      "file": "sheet_004.png",
+      "frames": [
+        {
+          "frame_index": 1563,
+          "time_fraction_seconds": "521521/20000"
+        },
+        {
+          "frame_index": 1564,
+          "time_fraction_seconds": "391391/15000"
+        },
+        {
+          "frame_index": 1565,
+          "time_fraction_seconds": "313313/12000"
+        },
+        {
+          "frame_index": 1566,
+          "time_fraction_seconds": "261261/10000"
+        },
+        {
+          "frame_index": 1567,
+          "time_fraction_seconds": "1568567/60000"
+        },
+        {
+          "frame_index": 1568,
+          "time_fraction_seconds": "49049/1875"
+        },
+        {
+          "frame_index": 1569,
+          "time_fraction_seconds": "523523/20000"
+        },
+        {
+          "frame_index": 1570,
+          "time_fraction_seconds": "157157/6000"
+        },
+        {
+          "frame_index": 1571,
+          "time_fraction_seconds": "1572571/60000"
+        },
+        {
+          "frame_index": 1572,
+          "time_fraction_seconds": "131131/5000"
+        },
+        {
+          "frame_index": 1573,
+          "time_fraction_seconds": "1574573/60000"
+        },
+        {
+          "frame_index": 1574,
+          "time_fraction_seconds": "787787/30000"
+        }
+      ]
+    },
+    {
+      "file": "sheet_005.png",
+      "frames": [
+        {
+          "frame_index": 1575,
+          "time_fraction_seconds": "21021/800"
+        },
+        {
+          "frame_index": 1576,
+          "time_fraction_seconds": "197197/7500"
+        },
+        {
+          "frame_index": 1577,
+          "time_fraction_seconds": "1578577/60000"
+        },
+        {
+          "frame_index": 1578,
+          "time_fraction_seconds": "263263/10000"
+        },
+        {
+          "frame_index": 1579,
+          "time_fraction_seconds": "1580579/60000"
+        },
+        {
+          "frame_index": 1580,
+          "time_fraction_seconds": "79079/3000"
+        },
+        {
+          "frame_index": 1581,
+          "time_fraction_seconds": "527527/20000"
+        },
+        {
+          "frame_index": 1582,
+          "time_fraction_seconds": "791791/30000"
+        },
+        {
+          "frame_index": 1583,
+          "time_fraction_seconds": "1584583/60000"
+        },
+        {
+          "frame_index": 1584,
+          "time_fraction_seconds": "33033/1250"
+        },
+        {
+          "frame_index": 1585,
+          "time_fraction_seconds": "317317/12000"
+        },
+        {
+          "frame_index": 1586,
+          "time_fraction_seconds": "793793/30000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "clip_id": "jazz_d01",
+  "factor": 4,
+  "phase": 3,
+  "input_fps_fraction": "15000/1001",
+  "input_fps": 14.985014985014985,
+  "analysis_start_seconds": 12.0,
+  "analysis_end_seconds": 32.0,
+  "submitted_frames": 314,
+  "analysis_frames": 299,
+  "analysis_pose_frames": 299,
+  "left_valid_frames": 242,
+  "right_valid_frames": 299,
+  "left_events": 10,
+  "right_events": 10,
+  "inference_median_ms": 12.082250000048589,
+  "total_wall_seconds": 10.738089599999967,
+  "accuracy_evaluated": false,
+  "status": "complete"
+}

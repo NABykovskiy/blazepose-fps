@@ -1,0 +1,20 @@
+{
+  "evaluation_id": "20261209T072207.297512Z",
+  "status": "complete",
+  "evaluation_manifest_sha256": "210c7499a29598ee74d911fcff32355b7f50f4e48ed64dab781b1d0c97231c8b",
+  "metrics_sha256": "cd5ed8522c22110808207b08ca88ec9465ad01b1e371b91b12516b6e2840b790",
+  "summary_scope": "Per-clip per-tolerance median/min/max across available sampling phases; not confidence intervals or independent samples",
+  "matplotlib_version": "3.11.2",
+  "output_sha256": {
+    "hiphop_d22_primary.png": "dca8bfcbf54860907c95c578d81b9d6451057446b794a9b5a1c75b6e8b875e73",
+    "hiphop_d22_primary.svg": "939d1cc07888ab352eceb64cf01f530467a4f550a7de622ec2ec0f21a7ca5b66",
+    "hiphop_d22_tolerances.png": "1214c8c92bee4917446f4b896f5de74f07d810f1ec589fe242e534a0e8225953",
+    "hiphop_d22_tolerances.svg": "5ae5b69a50a12eb8525523e3f9da366bb7f877c5374a2258553e93a0221a6355",
+    "hiphop_d23_primary.png": "d5fecd43ce610394fe63576fc39b94fc258e4df0fb5fa55df3d8dcda8544613a",
+    "hiphop_d23_primary.svg": "3ff312b937e5ce8587c025fb0b80cc8b89763143d34cf7e84defb2687f902442",
+    "hiphop_d23_tolerances.png": "2e97b72c68c21664f74d43ca5b44085f3186e1e04b245258e8e61e3966ee14ba",
+    "hiphop_d23_tolerances.svg": "548343bfd235387fd85b8d56fcc51d6d33116282134af865f8df05df2e18d179",
+    "phase_summary.csv": "d13fabc366c6f467cba7b6ab0170d2a072bccd6254be6b3e3a837352e90165b0",
+    "plot_evaluation.py": "eb271addc135082052369d9048343e24cae7f6975ceb5272b67ac3fba57d1945"
+  }
+}

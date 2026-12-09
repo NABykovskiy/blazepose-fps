@@ -1,0 +1,20 @@
+{
+  "clip_id": "hiphop_d22",
+  "factor": 2,
+  "phase": 0,
+  "input_fps_fraction": "30000/1001",
+  "input_fps": 29.97002997002997,
+  "analysis_start_seconds": 6.0,
+  "analysis_end_seconds": 30.0,
+  "submitted_frames": 750,
+  "analysis_frames": 720,
+  "analysis_pose_frames": 720,
+  "left_valid_frames": 711,
+  "right_valid_frames": 714,
+  "left_events": 20,
+  "right_events": 26,
+  "inference_median_ms": 11.826500000040596,
+  "total_wall_seconds": 16.532334200000037,
+  "accuracy_evaluated": false,
+  "status": "complete"
+}

@@ -1,0 +1,318 @@
+{
+  "reference_id": "jazz_d01_reviewed_intervals_v1",
+  "status": "exploratory_user_reviewed_ai_assisted_reference",
+  "method_description_ru": "Разметка проверена и скорректирована вручную автором; предварительные отметки подготовлены с помощью ИИ.",
+  "independent_blinded_annotation": false,
+  "full_rate_timing_verified": false,
+  "completeness_independently_validated": false,
+  "protocol_id": "interval_evaluation_v1",
+  "clips": [
+    {
+      "clip_id": "jazz_d01",
+      "source": {
+        "filename": "gJS_sFM_c01_d01_mJS3_ch04.mp4",
+        "size_bytes": 66003047,
+        "sha256": "0c99abbeab6ff8f5d833bf0dfcff281f85684edf14c048417954a26eb3de4758",
+        "frame_rate": "60000/1001",
+        "frame_indices_zero_based": true,
+        "time_origin": "first_original_video_frame",
+        "time_formula_seconds": "frame_index * 1001 / 60000",
+        "analysis_start_seconds": "12",
+        "analysis_end_seconds_exclusive": "32",
+        "analysis_first_frame": 720,
+        "analysis_last_frame": 1918
+      },
+      "events": [
+        {
+          "id": "E01",
+          "side": "left",
+          "start_frame": 725,
+          "end_frame": 730,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Bent left wrist rises across the chest toward the face; shoulder center under clothing limits timing.",
+          "start_time_fraction_seconds": "29029/2400",
+          "end_time_fraction_seconds": "73073/6000"
+        },
+        {
+          "id": "E02",
+          "side": "right",
+          "start_frame": 744,
+          "end_frame": 746,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Outward upward right-arm extension; wrist motion blur near the crossing.",
+          "start_time_fraction_seconds": "31031/2500",
+          "end_time_fraction_seconds": "373373/30000"
+        },
+        {
+          "id": "E03",
+          "side": "left",
+          "start_frame": 749,
+          "end_frame": 757,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Extended left wrist crosses relative shoulder height during torso tilt; broad bracket reflects shoulder localization uncertainty.",
+          "start_time_fraction_seconds": "749749/60000",
+          "end_time_fraction_seconds": "757757/60000"
+        },
+        {
+          "id": "E04",
+          "side": "right",
+          "start_frame": 799,
+          "end_frame": 803,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Right wrist curls upward toward the face after being visibly below its shoulder.",
+          "start_time_fraction_seconds": "799799/60000",
+          "end_time_fraction_seconds": "803803/60000"
+        },
+        {
+          "id": "E05",
+          "side": "right",
+          "start_frame": 985,
+          "end_frame": 990,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Bent right wrist rises across the chest during a profile view; the other hand stays lower near the elbow.",
+          "start_time_fraction_seconds": "197197/12000",
+          "end_time_fraction_seconds": "33033/2000"
+        },
+        {
+          "id": "E06",
+          "side": "right",
+          "start_frame": 1012,
+          "end_frame": 1015,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Right arm extends outward and upward following a visible lowering of both arms.",
+          "start_time_fraction_seconds": "253253/15000",
+          "end_time_fraction_seconds": "203203/12000"
+        },
+        {
+          "id": "E07",
+          "side": "left",
+          "start_frame": 1024,
+          "end_frame": 1029,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Slow horizontal left-arm and torso-relative crossing; estimated shoulder center affects the bracket.",
+          "start_time_fraction_seconds": "32032/1875",
+          "end_time_fraction_seconds": "343343/20000"
+        },
+        {
+          "id": "E20",
+          "side": "left",
+          "start_frame": 1092,
+          "end_frame": 1095,
+          "provenance": "human_report_U03",
+          "timing_status": "provisional_preview_resolution_not_verified_last_below",
+          "note": "User reports crossing from shown frame1095; frame1092 is the preceding preview. This is not a verified full-rate bracket. Guarded evaluation may exclude this event.",
+          "start_time_fraction_seconds": "91091/5000",
+          "end_time_fraction_seconds": "73073/4000"
+        },
+        {
+          "id": "E08",
+          "side": "left",
+          "start_frame": 1153,
+          "end_frame": 1156,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Left wrist rises diagonally across the front of the torso.",
+          "start_time_fraction_seconds": "1154153/60000",
+          "end_time_fraction_seconds": "289289/15000"
+        },
+        {
+          "id": "E09",
+          "side": "right",
+          "start_frame": 1190,
+          "end_frame": 1194,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Separate diagonal raise of the right wrist across the front of the torso.",
+          "start_time_fraction_seconds": "119119/6000",
+          "end_time_fraction_seconds": "199199/10000"
+        },
+        {
+          "id": "E10",
+          "side": "right",
+          "start_frame": 1414,
+          "end_frame": 1417,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Right wrist rises outward and bends upward.",
+          "start_time_fraction_seconds": "707707/30000",
+          "end_time_fraction_seconds": "1418417/60000"
+        },
+        {
+          "id": "E11",
+          "side": "left",
+          "start_frame": 1425,
+          "end_frame": 1428,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Left wrist sweeps upward across the front while the right arm comes down.",
+          "start_time_fraction_seconds": "19019/800",
+          "end_time_fraction_seconds": "119119/5000"
+        },
+        {
+          "id": "E12",
+          "side": "right",
+          "start_frame": 1432,
+          "end_frame": 1435,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Right wrist rises again after a visible below-shoulder return.",
+          "start_time_fraction_seconds": "179179/7500",
+          "end_time_fraction_seconds": "287287/12000"
+        },
+        {
+          "id": "E13",
+          "side": "left",
+          "start_frame": 1456,
+          "end_frame": 1461,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Relative-height crossing combines a lowering torso and rising left arm; it is not solely active arm elevation.",
+          "start_time_fraction_seconds": "91091/3750",
+          "end_time_fraction_seconds": "487487/20000"
+        },
+        {
+          "id": "E14",
+          "side": "right",
+          "start_frame": 1501,
+          "end_frame": 1503,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Right-side crossing during a bilateral arm raise.",
+          "start_time_fraction_seconds": "1502501/60000",
+          "end_time_fraction_seconds": "501501/20000"
+        },
+        {
+          "id": "E15",
+          "side": "left",
+          "start_frame": 1502,
+          "end_frame": 1504,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Left-side crossing during the same bilateral arm raise; overlap of timing brackets does not establish side ordering.",
+          "start_time_fraction_seconds": "751751/30000",
+          "end_time_fraction_seconds": "47047/1875"
+        },
+        {
+          "id": "E16",
+          "side": "right",
+          "start_frame": 1617,
+          "end_frame": 1621,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Both arms rise during a turn from back/profile toward front; far-side shoulder localization and anatomical-side tracing need particular human review.",
+          "start_time_fraction_seconds": "539539/20000",
+          "end_time_fraction_seconds": "1622621/60000"
+        },
+        {
+          "id": "E17",
+          "side": "left",
+          "start_frame": 1619,
+          "end_frame": 1623,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Left-side interpretation of the bilateral overhead raise during the turn; side tracing and timing remain provisional.",
+          "start_time_fraction_seconds": "1620619/60000",
+          "end_time_fraction_seconds": "541541/20000"
+        },
+        {
+          "id": "E18",
+          "side": "right",
+          "start_frame": 1781,
+          "end_frame": 1784,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Bent right wrist rises beside the head.",
+          "start_time_fraction_seconds": "1782781/60000",
+          "end_time_fraction_seconds": "223223/7500"
+        },
+        {
+          "id": "E19",
+          "side": "left",
+          "start_frame": 1847,
+          "end_frame": 1849,
+          "provenance": "ai_candidate_confirmed_by_reviewer",
+          "timing_status": "visually_selected_uncertainty_interval",
+          "note": "Bent left wrist rises beside the head.",
+          "start_time_fraction_seconds": "1848847/60000",
+          "end_time_fraction_seconds": "1850849/60000"
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "U01",
+          "side": "left",
+          "start_frame": 790,
+          "end_frame": 969,
+          "reason": "retain exclusion: visibility is corrected but crossing presence was not explicitly decided",
+          "start_time_fraction_seconds": "79079/6000",
+          "end_time_fraction_seconds": "323323/20000"
+        },
+        {
+          "id": "U04",
+          "side": "left",
+          "start_frame": 1103,
+          "end_frame": 1127,
+          "reason": "retain exclusion: crossing not visible",
+          "start_time_fraction_seconds": "1104103/60000",
+          "end_time_fraction_seconds": "1128127/60000"
+        },
+        {
+          "id": "U05",
+          "side": "right",
+          "start_frame": 1103,
+          "end_frame": 1127,
+          "reason": "retain exclusion: crossing not visible",
+          "start_time_fraction_seconds": "1104103/60000",
+          "end_time_fraction_seconds": "1128127/60000"
+        },
+        {
+          "id": "U06",
+          "side": "right",
+          "start_frame": 1447,
+          "end_frame": 1457,
+          "reason": "retain conservative exclusion for hidden wrist despite reviewer reporting no below return; do not add event",
+          "start_time_fraction_seconds": "1448447/60000",
+          "end_time_fraction_seconds": "1458457/60000"
+        },
+        {
+          "id": "U07",
+          "side": "left",
+          "start_frame": 1572,
+          "end_frame": 1583,
+          "reason": "retain exclusion: self-occlusion",
+          "start_time_fraction_seconds": "131131/5000",
+          "end_time_fraction_seconds": "1584583/60000"
+        },
+        {
+          "id": "U08",
+          "side": "left",
+          "start_frame": 1690,
+          "end_frame": 1721,
+          "reason": "retain exclusion: self-occlusion",
+          "start_time_fraction_seconds": "169169/6000",
+          "end_time_fraction_seconds": "1722721/60000"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "AI-assisted candidates were manually checked and corrected by the user; not an independent blinded reference or inter-rater reliability study.",
+    "Pilot aggregate event counts were known before this protocol. This is not preregistered or confirmatory analysis.",
+    "Guarded evaluation deliberately omits events near uncertain windows; report excluded events and side-specific evaluated duration.",
+    "Only recordings with an explicit reviewed reference receive accuracy metrics. Other recordings remain inference-only.",
+    "Phases and FPS conditions from one recording are repeated measurements, not independent participants."
+  ],
+  "provenance_sha256": {
+    "ai_annotation": "921214b9cf898ed189e4f9fbc7d47c093f9935235cb116fda322374f39928834",
+    "human_review": "6ce057cc90855f510f9c9542029335c2adb946b83f446584ed25baf256375e4d",
+    "protocol": "8a6b5ec945c384afa9dd3d60b31234ff461a482a261dce63293131443bcf5867",
+    "builder": "3aecd4360f53a9c3e9318b9ed3f468a26d1474b8f2ee2659620b6234d96c848e"
+  }
+}

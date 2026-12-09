@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "annotation_id": "jazz_d01_ai_v1",
+  "clip_id": "jazz_d01",
+  "annotation_date": "2026-12-07",
+  "status": "provisional_ai_visual_annotations_require_human_review",
+  "annotator": "AI_assistant",
+  "human_validated": false,
+  "ground_truth": false,
+  "used_for_accuracy_metrics": false,
+  "source": {
+    "filename": "gJS_sFM_c01_d01_mJS3_ch04.mp4",
+    "size_bytes": 66003047,
+    "sha256": "0c99abbeab6ff8f5d833bf0dfcff281f85684edf14c048417954a26eb3de4758",
+    "frame_rate": "60000/1001",
+    "frame_indices_zero_based": true,
+    "time_origin": "first_original_video_frame",
+    "time_formula_seconds": "frame_index * 1001 / 60000",
+    "analysis_start_seconds": "12",
+    "analysis_end_seconds_exclusive": "32",
+    "analysis_first_frame": 720,
+    "analysis_last_frame": 1918
+  },
+  "event_definition": {
+    "name": "wrist_crosses_same_side_shoulder_upward_in_image",
+    "side_convention": "anatomical_left_or_right_not_image_left_or_right",
+    "transition": "Wrist joint center changes from below to at or above the estimated same-side shoulder joint center in image coordinates.",
+    "image_y_direction": "downward",
+    "torso_motion_counts": true,
+    "new_event_requires": "A visually established return below the same-side shoulder after the preceding crossing; remaining above does not create another event.",
+    "relationship_to_detector": "The visual review does not apply the detector's numeric hysteresis, confidence scores or minimum interval. Detector parameters are not reference labels."
+  },
+  "interval_semantics": {
+    "frame_bounds": "inclusive",
+    "event_intervals": "Conservative visually selected localization bounds, not statistical confidence intervals and not guaranteed last-below/first-above frame pairs.",
+    "point_timestamps": "Not assigned; do not silently substitute an interval midpoint as an exact reference.",
+    "uncertain_windows": "Conservative review windows, not precisely measured occlusion boundaries. Event presence, count or timing is unresolved; these are not confirmed negatives.",
+    "outside_listed_intervals": "Screened visually but not certified event-free. Event completeness and uncertainty-window completeness have not been independently validated."
+  },
+  "review": {
+    "method": "visual_inspection_of_ordered_source_frame_contact_sheets_and_enlarged_source_crops",
+    "analysis_frames_screened": 1199,
+    "overview_first_frame": 708,
+    "overview_last_frame": 1931,
+    "pose_overlays_consulted": false,
+    "automatic_event_timestamp_tables_consulted_for_annotation": false,
+    "predicted_landmark_coordinates_consulted_for_annotation": false,
+    "prior_exposure": "The assistant previously saw aggregate automatic pilot event counts. This review must not be described as fully blinded.",
+    "independent_human_annotators": 0,
+    "limitations": [
+      "Single AI visual review, not a human annotation or inter-rater agreement study.",
+      "Shoulder joint centers are inferred through loose clothing; wrist blur, self-occlusion and profile views limit localization and side attribution.",
+      "Contact-sheet crops and display resizing are for inspection only, not new video samples or inferred landmarks.",
+      "Only one participant, one recording and the interval [12,32) seconds are covered.",
+      "Human adjudication, explicit ambiguous-window handling and a fixed matching protocol are required before reporting accuracy metrics."
+    ],
+    "evidence_batches": [
+      {"manifest": "review_frames/jazz_ai_annotation_v1/index.json", "all_sheets_viewed": true, "role": "full_frame_by_frame_screening"},
+      {"manifest": "review_frames/jazz_ai_fine_start/index.json", "all_sheets_viewed": true, "role": "enlarged_first_crossings"},
+      {"manifest": "review_frames/jazz_ai_fine_candidates/index.json", "all_sheets_viewed": true, "role": "enlarged_candidate_windows"},
+      {"manifest": "review_frames/jazz_ai_fine_ambiguities/index.json", "all_sheets_viewed": true, "role": "enlarged_uncertain_and_rejected_windows"},
+      {"manifest": "review_frames/jazz_ai_fine_hold/index.json", "all_sheets_viewed": true, "role": "near_threshold_hold_review"},
+      {"manifest": "review_frames/jazz_ai_fine_final/index.json", "all_sheets_viewed": true, "role": "deep_bend_and_turn_review"}
+    ]
+  },
+  "events": [
+    {"id": "E01", "side": "left", "start_frame": 725, "end_frame": 730, "status": "observed_visual_crossing_needs_human_review", "note": "Bent left wrist rises across the chest toward the face; shoulder center under clothing limits timing."},
+    {"id": "E02", "side": "right", "start_frame": 744, "end_frame": 746, "status": "observed_visual_crossing_needs_human_review", "note": "Outward upward right-arm extension; wrist motion blur near the crossing."},
+    {"id": "E03", "side": "left", "start_frame": 749, "end_frame": 757, "status": "observed_visual_crossing_needs_human_review", "note": "Extended left wrist crosses relative shoulder height during torso tilt; broad bracket reflects shoulder localization uncertainty."},
+    {"id": "E04", "side": "right", "start_frame": 799, "end_frame": 803, "status": "observed_visual_crossing_needs_human_review", "note": "Right wrist curls upward toward the face after being visibly below its shoulder."},
+    {"id": "E05", "side": "right", "start_frame": 985, "end_frame": 990, "status": "observed_visual_crossing_needs_human_review", "note": "Bent right wrist rises across the chest during a profile view; the other hand stays lower near the elbow."},
+    {"id": "E06", "side": "right", "start_frame": 1012, "end_frame": 1015, "status": "observed_visual_crossing_needs_human_review", "note": "Right arm extends outward and upward following a visible lowering of both arms."},
+    {"id": "E07", "side": "left", "start_frame": 1024, "end_frame": 1029, "status": "observed_visual_crossing_needs_human_review", "note": "Slow horizontal left-arm and torso-relative crossing; estimated shoulder center affects the bracket."},
+    {"id": "E08", "side": "left", "start_frame": 1153, "end_frame": 1156, "status": "observed_visual_crossing_needs_human_review", "note": "Left wrist rises diagonally across the front of the torso."},
+    {"id": "E09", "side": "right", "start_frame": 1190, "end_frame": 1194, "status": "observed_visual_crossing_needs_human_review", "note": "Separate diagonal raise of the right wrist across the front of the torso."},
+    {"id": "E10", "side": "right", "start_frame": 1414, "end_frame": 1417, "status": "observed_visual_crossing_needs_human_review", "note": "Right wrist rises outward and bends upward."},
+    {"id": "E11", "side": "left", "start_frame": 1425, "end_frame": 1428, "status": "observed_visual_crossing_needs_human_review", "note": "Left wrist sweeps upward across the front while the right arm comes down."},
+    {"id": "E12", "side": "right", "start_frame": 1432, "end_frame": 1435, "status": "observed_visual_crossing_needs_human_review", "note": "Right wrist rises again after a visible below-shoulder return."},
+    {"id": "E13", "side": "left", "start_frame": 1456, "end_frame": 1461, "status": "observed_visual_crossing_needs_human_review", "note": "Relative-height crossing combines a lowering torso and rising left arm; it is not solely active arm elevation."},
+    {"id": "E14", "side": "right", "start_frame": 1501, "end_frame": 1503, "status": "observed_visual_crossing_needs_human_review", "note": "Right-side crossing during a bilateral arm raise."},
+    {"id": "E15", "side": "left", "start_frame": 1502, "end_frame": 1504, "status": "observed_visual_crossing_needs_human_review", "note": "Left-side crossing during the same bilateral arm raise; overlap of timing brackets does not establish side ordering."},
+    {"id": "E16", "side": "right", "start_frame": 1617, "end_frame": 1621, "status": "observed_visual_crossing_needs_human_review", "note": "Both arms rise during a turn from back/profile toward front; far-side shoulder localization and anatomical-side tracing need particular human review."},
+    {"id": "E17", "side": "left", "start_frame": 1619, "end_frame": 1623, "status": "observed_visual_crossing_needs_human_review", "note": "Left-side interpretation of the bilateral overhead raise during the turn; side tracing and timing remain provisional."},
+    {"id": "E18", "side": "right", "start_frame": 1781, "end_frame": 1784, "status": "observed_visual_crossing_needs_human_review", "note": "Bent right wrist rises beside the head."},
+    {"id": "E19", "side": "left", "start_frame": 1847, "end_frame": 1849, "status": "observed_visual_crossing_needs_human_review", "note": "Bent left wrist rises beside the head."}
+  ],
+  "uncertain_windows": [
+    {"id": "U01", "side": "left", "start_frame": 790, "end_frame": 969, "status": "unresolved_not_negative", "note": "Left hand is largely behind the body during the held pose; conservative window, not an assertion that every frame is occluded."},
+    {"id": "U02", "side": "right", "start_frame": 808, "end_frame": 969, "status": "unresolved_not_negative", "note": "Right wrist is held near the opposite clavicle as the torso bobs. Small own-shoulder crossings cannot be reliably counted; a possible additional rise near frames 954-961 is left unresolved rather than added as a definite event."},
+    {"id": "U03", "side": "left", "start_frame": 1078, "end_frame": 1102, "status": "unresolved_not_negative", "note": "Horizontal left-arm sweep near shoulder height; a clearly above-shoulder wrist state is not reliably established."},
+    {"id": "U04", "side": "left", "start_frame": 1103, "end_frame": 1127, "status": "unresolved_not_negative", "note": "Turn produces wrist/shoulder overlap and self-occlusion; no event count is assigned."},
+    {"id": "U05", "side": "right", "start_frame": 1103, "end_frame": 1127, "status": "unresolved_not_negative", "note": "Turn produces wrist/shoulder overlap and self-occlusion; no event count is assigned."},
+    {"id": "U06", "side": "right", "start_frame": 1447, "end_frame": 1457, "status": "unresolved_not_negative", "note": "Hand passes behind the neck before rising again; a below-shoulder return cannot be established, so a new event is not asserted."},
+    {"id": "U07", "side": "left", "start_frame": 1572, "end_frame": 1583, "status": "unresolved_not_negative", "note": "Far-side left arm disappears behind the torso during a turn; visible below states before and after do not exclude a hidden crossing."},
+    {"id": "U08", "side": "left", "start_frame": 1690, "end_frame": 1721, "status": "unresolved_not_negative", "note": "Left hand is behind the torso during the deep side bend. The visible right wrist remains near the knee; do not transfer that observation to the hidden left wrist."}
+  ],
+  "screening_notes": [
+    {"side": "left", "start_frame": 1215, "end_frame": 1238, "finding": "No crossing observed on enlarged review; the small gesture remains below shoulder height. Not a validated negative label."},
+    {"side": "right", "start_frame": 1250, "end_frame": 1273, "finding": "No crossing observed on enlarged review; the small gesture remains below shoulder height. Not a validated negative label."},
+    {"side": "both", "start_frame": 1356, "end_frame": 1385, "finding": "Hands stay near the thighs during the forward bend; no crossing observed on enlarged review. Not a validated negative label."},
+    {"side": "both", "start_frame": 1750, "end_frame": 1767, "finding": "Chest sweep stays below shoulder height on enlarged review; not added to the event list. Not a validated negative label."}
+  ],
+  "preservation": {
+    "original_videos_modified": false,
+    "completed_inference_run_modified": false,
+    "existing_reference_candidates_csv_modified": false,
+    "scope_of_supersession": "A separate, broader provisional Street Jazz review; it does not replace the original pilot snapshot or any hip-hop candidate rows.",
+    "source_images_redistribution": "Local review images are ignored by Git. Do not publish original footage or extracted frames without checking AIST terms and permission."
+  }
+}

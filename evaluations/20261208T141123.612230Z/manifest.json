@@ -1,0 +1,245 @@
+{
+  "evaluation_id": "20261208T141123.612230Z",
+  "status": "complete",
+  "reference_status": "exploratory_user_reviewed_ai_assisted_reference",
+  "reference_sha256": "1335dce9ce25a3d9039ca9bfe69bf671b2c26018ba319f7060f79e1ff734ac9c",
+  "protocol_sha256": "8a6b5ec945c384afa9dd3d60b31234ff461a482a261dce63293131443bcf5867",
+  "accuracy_scope": "exploratory_conditional_on_reviewed_intervals_and_guarded_domain",
+  "limitations": [
+    "AI-assisted candidates were manually checked and corrected by the user; not an independent blinded reference or inter-rater reliability study.",
+    "Pilot aggregate event counts were known before this protocol. This is not preregistered or confirmatory analysis.",
+    "Guarded evaluation deliberately omits events near uncertain windows; report excluded events and side-specific evaluated duration.",
+    "Only recordings with an explicit reviewed reference receive accuracy metrics. Other recordings remain inference-only.",
+    "Phases and FPS conditions from one recording are repeated measurements, not independent participants."
+  ],
+  "runs": [
+    {
+      "run_id": "20261207T141309.830545Z",
+      "audit": {
+        "run_id": "20261207T141309.830545Z",
+        "checks": [
+          {
+            "condition": "jazz_d01_k01_p00",
+            "frames": 1259,
+            "landmark_rows": 41547,
+            "events": 16,
+            "status": "passed"
+          },
+          {
+            "condition": "jazz_d01_k02_p00",
+            "frames": 630,
+            "landmark_rows": 20790,
+            "events": 19,
+            "status": "passed"
+          },
+          {
+            "condition": "jazz_d01_k03_p00",
+            "frames": 420,
+            "landmark_rows": 13860,
+            "events": 19,
+            "status": "passed"
+          },
+          {
+            "condition": "jazz_d01_k04_p00",
+            "frames": 315,
+            "landmark_rows": 10395,
+            "events": 18,
+            "status": "passed"
+          },
+          {
+            "condition": "jazz_d01_k06_p00",
+            "frames": 210,
+            "landmark_rows": 6930,
+            "events": 21,
+            "status": "passed"
+          },
+          {
+            "condition": "jazz_d01_k12_p00",
+            "frames": 105,
+            "landmark_rows": 3465,
+            "events": 18,
+            "status": "passed"
+          }
+        ],
+        "accuracy_evaluated": false,
+        "status": "passed"
+      },
+      "input_sha256": {
+        "manifest.json": "4033e37169a6a238195113101343c09c8c0ff75a78a45f473ac3f27b751d9621",
+        "config.json": "ae29515157f86c32278110055ffb9fb462b1704fb35e797bbfca815518a6367b",
+        "summary.csv": "1e75a4032db561be39ec1851033b0b627131bedc8d62cc10f0f301a2c4d01197",
+        "jazz_d01_k01_p00/events.csv": "3a39727109490827080ddd86fc1542e6ffc575bd93a8897a2148464e2a7a7e8e",
+        "jazz_d01_k01_p00/frames.csv": "6c5a985a38d1e449a9d1d32ba4e21623b076e09d3fbccecd09dd17b3f610e662",
+        "jazz_d01_k01_p00/summary.json": "735a87abe5d6026f7bde67150ca61be144e55c191f52231f1dae5972f653f052",
+        "jazz_d01_k02_p00/events.csv": "288cac386a50b6b7f8ad0abec57921c4c10db7831cd01cdd91e3a8c31edf62b6",
+        "jazz_d01_k02_p00/frames.csv": "1191ef033075fc207455d2aa1c94e29c7ead9681975752d90737658aaf2e05e9",
+        "jazz_d01_k02_p00/summary.json": "96b1291ce1f4efcda6a7dde9b2f527afc1e8a22ad38b6a60fc43210a6dc9f687",
+        "jazz_d01_k03_p00/events.csv": "e9fe0a2605bcb04a733d58e4bde4c123294343593f3eb7c33009c7c0e779a262",
+        "jazz_d01_k03_p00/frames.csv": "a1225b8cf5d771823af006c4298b07248fb9bad74e4d8958cde215f8d53eecc1",
+        "jazz_d01_k03_p00/summary.json": "c26859c6dffeff87338582f639a57447942094e022ba15f7e9dea95c473fe414",
+        "jazz_d01_k04_p00/events.csv": "a10c21db4fb3e96f9bee34e45a60ea2c8933be20dc01d2e81f2cacb09cd60a0c",
+        "jazz_d01_k04_p00/frames.csv": "8d60a6da4cf3beff4d9a2ce3d8ffeb6de33a12aed6466a7dc1fb01fe281d513e",
+        "jazz_d01_k04_p00/summary.json": "e9f6d0da43841e8600ed9f63d253c866d4917ca3bf8b8d450c233f6875fb7e7d",
+        "jazz_d01_k06_p00/events.csv": "c55f26241b34f9e87c629989409825f21cb8f91c0f377b3889c5f7f2d1292fe7",
+        "jazz_d01_k06_p00/frames.csv": "64330fa8d3512f99f71045a6a9917bfe1688ba6391f78f27e08e228554add3f9",
+        "jazz_d01_k06_p00/summary.json": "47a3844d1d37b0bbaea972c0cb4c309386d68ebc42ffbe8f0ae5398942aefad3",
+        "jazz_d01_k12_p00/events.csv": "4b5cc5f7ef715bf5eb24948ded06ee6dd8ac08c0f6f9ba796232c2ef0aaf4a60",
+        "jazz_d01_k12_p00/frames.csv": "0d0a95654b2da8d7d91d675477a09154eb3efd363615dee351533f37de79ed3e",
+        "jazz_d01_k12_p00/summary.json": "1b2731986a7acde9730f9f8bf58a01138b5dd84cc0e3b89dca530b1015e13442"
+      }
+    },
+    {
+      "run_id": "20261208T140321.883605Z",
+      "audit": {
+        "run_id": "20261208T140321.883605Z",
+        "checks": [
+          {
+            "condition": "hiphop_d22_k01_p00",
+            "frames": 1499,
+            "landmark_rows": 49467,
+            "events": 47,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d22_k02_p00",
+            "frames": 750,
+            "landmark_rows": 24750,
+            "events": 46,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d22_k03_p00",
+            "frames": 500,
+            "landmark_rows": 16500,
+            "events": 45,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d22_k04_p00",
+            "frames": 375,
+            "landmark_rows": 12375,
+            "events": 45,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d22_k06_p00",
+            "frames": 250,
+            "landmark_rows": 8250,
+            "events": 43,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d22_k12_p00",
+            "frames": 125,
+            "landmark_rows": 4125,
+            "events": 32,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d23_k01_p00",
+            "frames": 1498,
+            "landmark_rows": 49434,
+            "events": 15,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d23_k02_p00",
+            "frames": 749,
+            "landmark_rows": 24717,
+            "events": 16,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d23_k03_p00",
+            "frames": 500,
+            "landmark_rows": 16500,
+            "events": 16,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d23_k04_p00",
+            "frames": 375,
+            "landmark_rows": 12375,
+            "events": 15,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d23_k06_p00",
+            "frames": 250,
+            "landmark_rows": 8250,
+            "events": 14,
+            "status": "passed"
+          },
+          {
+            "condition": "hiphop_d23_k12_p00",
+            "frames": 125,
+            "landmark_rows": 4125,
+            "events": 11,
+            "status": "passed"
+          }
+        ],
+        "accuracy_evaluated": false,
+        "status": "passed"
+      },
+      "input_sha256": {
+        "manifest.json": "9a0d97e38960393b45ece0aa8cb50fa46b3c68caf8c8d76b0c436ee739cc6281",
+        "config.json": "ae29515157f86c32278110055ffb9fb462b1704fb35e797bbfca815518a6367b",
+        "summary.csv": "d8aa1660913de614910f2be229be5dd7753380654a1969e9e45c45d2393b07d1",
+        "hiphop_d22_k01_p00/events.csv": "220f8d950207746ddd217badace4c9ba733025ec9431ebf8057b3afb495935c5",
+        "hiphop_d22_k01_p00/frames.csv": "5277751137fdee796da08496d2419aaa9aef04833e89c4297b27fdf4957e4131",
+        "hiphop_d22_k01_p00/summary.json": "8b35394c4199149121c12d182a981607e82ab8960430257e9801053384b818ae",
+        "hiphop_d22_k02_p00/events.csv": "9187a290137c7de17d53abb3eeac390efb4de26fbc1f7bce45e6f6949308af35",
+        "hiphop_d22_k02_p00/frames.csv": "37ec853ce6a51a0c7383ee1c5302c81e3b8598c4badbe6cabfb43576bb70279e",
+        "hiphop_d22_k02_p00/summary.json": "4d579bda998214fd1d41bdf0d7f477cbb5bd98329ff6f9cce328da04cda0b7b1",
+        "hiphop_d22_k03_p00/events.csv": "813865e675fa21e4db551d8a6f3080cf79981ff0bda785cc22a5745e10f92c47",
+        "hiphop_d22_k03_p00/frames.csv": "bd95086f61409dd0fa9cc2b61deed7ed01cd677e32ee1d89f38372134fcad563",
+        "hiphop_d22_k03_p00/summary.json": "b0f948aa3862163efa5f674f3baa111c9584de70acc207a58ba969fb45a4e954",
+        "hiphop_d22_k04_p00/events.csv": "b5b28ca0a6ce816c0563214568af83b7ed1d6c23bbe3e03745f4c6f4545173d9",
+        "hiphop_d22_k04_p00/frames.csv": "48015cf54da97b987aca12bed374cb8066c059010d57af5e53d2e369c48f94fc",
+        "hiphop_d22_k04_p00/summary.json": "e77b0cb928ef073f31f6fe1ba6e8d15ba3ccafc8cf98dc61b2ab86224c031abb",
+        "hiphop_d22_k06_p00/events.csv": "6cc4af0c78ae14f3d8d51fc64ca580b23d923fb1981461d89936be7d9a7295e7",
+        "hiphop_d22_k06_p00/frames.csv": "51ab5e61e6860f985d5739a2e43fa41cfc2745e5f0982457f7c1ad4ea37dc169",
+        "hiphop_d22_k06_p00/summary.json": "e979904157913d39de9c26522e2d97c446bd1bc392ba11ba81aea02f0a41b640",
+        "hiphop_d22_k12_p00/events.csv": "0c509bd4d4a8920e105d003ab2e3249480918db7641f748befa209323d6f5f74",
+        "hiphop_d22_k12_p00/frames.csv": "7bf68a6b1ad78388e2f9b6016630c39cc19edbb1466d0d5343b8982617a401df",
+        "hiphop_d22_k12_p00/summary.json": "466da980243acc15f77e28fd52e5c5ce8c4dd78dec34b404f9b12f5925c3689c",
+        "hiphop_d23_k01_p00/events.csv": "999d8203c18741aeb5280ea085a03996780d59765f4df024ce50e4c1e5169b79",
+        "hiphop_d23_k01_p00/frames.csv": "9e21cd2860f0ce4d610ff3e402977099e33992f3e3ecf1b0bf5f4a6282eceef1",
+        "hiphop_d23_k01_p00/summary.json": "6f961f065a04cc66da267b6f88708d9b33b1add9e3c6357ea846f98139fd6481",
+        "hiphop_d23_k02_p00/events.csv": "6b813bd76417fe58499c129a7ad270f6ab58307359096ff942cfabee193f060a",
+        "hiphop_d23_k02_p00/frames.csv": "3efe3cec53bb32c81fa284e74b11e758a410497f899048a9c1e900479d60eb54",
+        "hiphop_d23_k02_p00/summary.json": "5ba5029cd17f0ec371ccc5a34a1fdc93b4280144c3349972a7c2365030b3feb7",
+        "hiphop_d23_k03_p00/events.csv": "27e35a37a9d6bc3ad093c91251c5b692e67dbed3ea41d831db2d5a992e009b2a",
+        "hiphop_d23_k03_p00/frames.csv": "08dfb1809bab9bc292be124aa7145888df523990addb4a5f77c647740852f1eb",
+        "hiphop_d23_k03_p00/summary.json": "bd100409eacacac6874cad01de2ab12f5542b8b938d21fe3406882fdb38ca14f",
+        "hiphop_d23_k04_p00/events.csv": "a1f7329b1f2c9b1e9a65b3ebd1afdbee5fdcbc88d67564e7a2df7432a9255234",
+        "hiphop_d23_k04_p00/frames.csv": "61c7ac8983fd0d423f448e95017150353c96766b1352e2adeaa115244bfd0ce6",
+        "hiphop_d23_k04_p00/summary.json": "82dc36ede12d78e7813f1ab0d9af6e463d9fe73a4a02b70951a6b250a4624183",
+        "hiphop_d23_k06_p00/events.csv": "266fcc9603542e160577d61f6193b0e039b5ddbb6acbe1157f4234a328013941",
+        "hiphop_d23_k06_p00/frames.csv": "dd0889bf990093287eabfcf870cab5496511ced7570de4377b431687f3e9629c",
+        "hiphop_d23_k06_p00/summary.json": "e50e8a4850aaf176c77e2b31ac24855ba520ba93a2b5a7cd6ad50d215525bcb0",
+        "hiphop_d23_k12_p00/events.csv": "8dc39dd32f00bc8abc926818439b964dc99526675d29e85086d9afa181950dc5",
+        "hiphop_d23_k12_p00/frames.csv": "5061848cdb5ff5840bc3b752342dac1660f5cc91b8f7dd90181254100a82e2d1",
+        "hiphop_d23_k12_p00/summary.json": "febb4cba296b0ca8455a17b3828d5ca3eca8ac5222b7b16e7069e01acaf3c38f"
+      }
+    }
+  ],
+  "source_sha256": {
+    "audit_results.py": "4401621a9c479c14de2906326ecfc8c676e0079f06b96253a41b9a79d66fb08b",
+    "build_reference.py": "3aecd4360f53a9c3e9318b9ed3f468a26d1474b8f2ee2659620b6234d96c848e",
+    "evaluate_events.py": "cd18f7a7c25654c34eb39139c3488420d11587c98071b2af73e032bf211bfec9",
+    "evaluation_protocol.json": "8a6b5ec945c384afa9dd3d60b31234ff461a482a261dce63293131443bcf5867",
+    "events.py": "93fab77b0e3d8ceaf0ad5df9f9c88a02473bef71284ca1b49d7daf8ed294f7f1",
+    "fetch_model.py": "d7debe6ad998946b6ff88a0fbd3ed8ac5db6956baf01849d34fb1440476fdcd3",
+    "reference_v1.json": "1335dce9ce25a3d9039ca9bfe69bf671b2c26018ba319f7060f79e1ff734ac9c"
+  },
+  "evaluated_conditions": 6,
+  "not_evaluated_conditions": 12,
+  "output_sha256": {
+    "details.csv": "1d122f2b69e942891e5d193376a5064fe598e98fcd26ddf5a15284d63129bdc7",
+    "eligibility.json": "c5276710869758ecc3cb63de392a2fcffda74c71929f30ed9b72afe31df1eb0f",
+    "exclusions.csv": "42a6ac4126648e00c4291dfba2bf562bb42a3dd1610cc76fe92199bbaaeb5890",
+    "metrics.csv": "b28a50d496af84f0c104685c54561aca2283edffb4b8eac73499ef78a0cd31f1",
+    "primary_results.json": "39545527861f506423d3114b28f028d39cf944142ba9580003226ff7c23d1c79"
+  }
+}

@@ -1,0 +1,4 @@
+clip_id,side,interval_start_seconds,interval_end_seconds,status,annotator,coverage,method
+jazz_d01,right,12.4,12.5,needs_human_review,AI_assistant,non_exhaustive,visual_review_of_source_frames_without_pose_predictions
+hiphop_d22,left,7.9,8.0,needs_human_review,AI_assistant,non_exhaustive,visual_review_of_source_frames_without_pose_predictions
+hiphop_d22,right,7.9,8.0,needs_human_review,AI_assistant,non_exhaustive,visual_review_of_source_frames_without_pose_predictions

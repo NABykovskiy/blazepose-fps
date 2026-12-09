@@ -1,0 +1,954 @@
+{
+  "reference_id": "hiphop_d22_d23_mixed_provenance_v1",
+  "status": "exploratory_mixed_human_and_ai_assisted_reference",
+  "method_description_ru": "Часть отметок подтверждена автором в запросах 01-06 (включая явные границы соседних кадров для шести событий); остальные интервалы - консервативные визуальные кандидаты ИИ без ручного подтверждения. Неразличимые участки исключены. Это не независимая слепая разметка.",
+  "independent_blinded_annotation": false,
+  "full_rate_timing_verified": false,
+  "completeness_independently_validated": false,
+  "protocol_id": "interval_evaluation_v1",
+  "clips": [
+    {
+      "clip_id": "hiphop_d22",
+      "source": {
+        "filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+        "size_bytes": 61027514,
+        "sha256": "2590736627aac52ad0a7d52beff8b2a019051b9fccd6a8abc7edfb5cbf324827",
+        "frame_rate": "60000/1001",
+        "frame_indices_zero_based": true,
+        "time_origin": "first_original_video_frame",
+        "time_formula_seconds": "frame_index * 1001 / 60000",
+        "analysis_start_seconds": "6",
+        "analysis_end_seconds_exclusive": "30",
+        "analysis_first_frame": 360,
+        "analysis_last_frame": 1798
+      },
+      "events": [
+        {
+          "id": "H22-01",
+          "side": "left",
+          "start_frame": 475,
+          "end_frame": 476,
+          "provenance": "human_reported_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_reported_by_human",
+          "note": "Frames 468-475 below, 476-486 above; reported last-below 475.",
+          "start_time_fraction_seconds": "19019/2400",
+          "end_time_fraction_seconds": "119119/15000"
+        },
+        {
+          "id": "H22-02",
+          "side": "right",
+          "start_frame": 479,
+          "end_frame": 480,
+          "provenance": "human_reported_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_reported_by_human",
+          "note": "Right below through 479, above from 480; downward return later not an upward event.",
+          "start_time_fraction_seconds": "479479/60000",
+          "end_time_fraction_seconds": "1001/125"
+        },
+        {
+          "id": "H22-03",
+          "side": "right",
+          "start_frame": 512,
+          "end_frame": 513,
+          "provenance": "human_reported_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_reported_by_human",
+          "note": "Human reported 512 as the last frame with the wrist below its shoulder.",
+          "start_time_fraction_seconds": "16016/1875",
+          "end_time_fraction_seconds": "171171/20000"
+        },
+        {
+          "id": "H22-04",
+          "side": "right",
+          "start_frame": 543,
+          "end_frame": 544,
+          "provenance": "human_reported_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_reported_by_human",
+          "note": "Human reported 543 as the last below frame.",
+          "start_time_fraction_seconds": "181181/20000",
+          "end_time_fraction_seconds": "17017/1875"
+        },
+        {
+          "id": "H22-05",
+          "side": "left",
+          "start_frame": 545,
+          "end_frame": 546,
+          "provenance": "human_reported_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_reported_by_human",
+          "note": "Human reported 545 as the last below frame.",
+          "start_time_fraction_seconds": "109109/12000",
+          "end_time_fraction_seconds": "91091/10000"
+        },
+        {
+          "id": "H22-06",
+          "side": "left",
+          "start_frame": 572,
+          "end_frame": 576,
+          "provenance": "human_reported_approximate_equality_onset",
+          "timing_status": "approximate_onset_not_verified_last_below",
+          "note": "Human reports equality from about 576 without an above crossing; AI saw a below state at 572. Not an exact adjacent bracket.",
+          "start_time_fraction_seconds": "143143/15000",
+          "end_time_fraction_seconds": "6006/625"
+        },
+        {
+          "id": "H22-07",
+          "side": "right",
+          "start_frame": 572,
+          "end_frame": 579,
+          "provenance": "human_reported_approximate_equality_onset",
+          "timing_status": "approximate_onset_not_verified_last_below",
+          "note": "Human reports equality from about 577; conservative window kept because equality onset is approximate.",
+          "start_time_fraction_seconds": "143143/15000",
+          "end_time_fraction_seconds": "193193/20000"
+        },
+        {
+          "id": "H22-08",
+          "side": "right",
+          "start_frame": 638,
+          "end_frame": 639,
+          "provenance": "human_confirmed_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_confirmed_by_human",
+          "note": "Joint explicit confirmation that the next frame shows the wrist at its shoulder or above.",
+          "start_time_fraction_seconds": "319319/30000",
+          "end_time_fraction_seconds": "213213/20000"
+        },
+        {
+          "id": "H22-09",
+          "side": "left",
+          "start_frame": 640,
+          "end_frame": 641,
+          "provenance": "human_confirmed_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_confirmed_by_human",
+          "note": "Joint explicit confirmation that the next frame shows the wrist at its shoulder or above.",
+          "start_time_fraction_seconds": "4004/375",
+          "end_time_fraction_seconds": "641641/60000"
+        },
+        {
+          "id": "H22-10",
+          "side": "left",
+          "start_frame": 670,
+          "end_frame": 671,
+          "provenance": "human_confirmed_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_confirmed_by_human",
+          "note": "Joint explicit confirmation that the next frame shows the wrist at its shoulder or above.",
+          "start_time_fraction_seconds": "67067/6000",
+          "end_time_fraction_seconds": "671671/60000"
+        },
+        {
+          "id": "H22-11",
+          "side": "right",
+          "start_frame": 672,
+          "end_frame": 673,
+          "provenance": "human_confirmed_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_confirmed_by_human",
+          "note": "Joint explicit confirmation that the next frame shows the wrist at its shoulder or above.",
+          "start_time_fraction_seconds": "7007/625",
+          "end_time_fraction_seconds": "673673/60000"
+        },
+        {
+          "id": "H22-12",
+          "side": "left",
+          "start_frame": 701,
+          "end_frame": 702,
+          "provenance": "human_confirmed_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_confirmed_by_human",
+          "note": "Joint explicit confirmation that the next frame shows the wrist at its shoulder or above.",
+          "start_time_fraction_seconds": "701701/60000",
+          "end_time_fraction_seconds": "117117/10000"
+        },
+        {
+          "id": "H22-13",
+          "side": "right",
+          "start_frame": 703,
+          "end_frame": 704,
+          "provenance": "human_confirmed_adjacent_frame_bracket",
+          "timing_status": "exact_bracket_confirmed_by_human",
+          "note": "Joint explicit confirmation that the next frame shows the wrist at its shoulder or above.",
+          "start_time_fraction_seconds": "703703/60000",
+          "end_time_fraction_seconds": "22022/1875"
+        },
+        {
+          "id": "H22-14",
+          "side": "right",
+          "start_frame": 731,
+          "end_frame": 734,
+          "provenance": "human_reported_last_below_with_ai_endpoint",
+          "timing_status": "first_at_or_above_not_confirmed",
+          "note": "Human reported 731 as the last below frame; the qualifying endpoint 734 is an AI visual judgment, not human-confirmed.",
+          "start_time_fraction_seconds": "731731/60000",
+          "end_time_fraction_seconds": "367367/30000"
+        },
+        {
+          "id": "H22-15",
+          "side": "left",
+          "start_frame": 732,
+          "end_frame": 734,
+          "provenance": "human_reported_last_below_with_ai_endpoint",
+          "timing_status": "first_at_or_above_not_confirmed",
+          "note": "Human reported 732 as the last below frame; the qualifying endpoint 734 is an AI visual judgment, not human-confirmed.",
+          "start_time_fraction_seconds": "61061/5000",
+          "end_time_fraction_seconds": "367367/30000"
+        },
+        {
+          "id": "A22-01",
+          "side": "left",
+          "start_frame": 862,
+          "end_frame": 868,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Bent left wrist rises across the chest during the crossed-arm movement.",
+          "start_time_fraction_seconds": "431431/30000",
+          "end_time_fraction_seconds": "217217/15000"
+        },
+        {
+          "id": "A22-02",
+          "side": "right",
+          "start_frame": 870,
+          "end_frame": 877,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises near the face after the crossed-arm opening.",
+          "start_time_fraction_seconds": "29029/2000",
+          "end_time_fraction_seconds": "877877/60000"
+        },
+        {
+          "id": "A22-03",
+          "side": "right",
+          "start_frame": 894,
+          "end_frame": 900,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Separate rise across the face after a visible below interval; not a continuation of the earlier hold.",
+          "start_time_fraction_seconds": "149149/10000",
+          "end_time_fraction_seconds": "3003/200"
+        },
+        {
+          "id": "A22-04",
+          "side": "left",
+          "start_frame": 898,
+          "end_frame": 902,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist rises across the chest toward the face.",
+          "start_time_fraction_seconds": "449449/30000",
+          "end_time_fraction_seconds": "451451/30000"
+        },
+        {
+          "id": "A22-05",
+          "side": "right",
+          "start_frame": 923,
+          "end_frame": 926,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises into the bilateral high hold.",
+          "start_time_fraction_seconds": "923923/60000",
+          "end_time_fraction_seconds": "463463/30000"
+        },
+        {
+          "id": "A22-06",
+          "side": "left",
+          "start_frame": 926,
+          "end_frame": 930,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist follows into the bilateral high hold.",
+          "start_time_fraction_seconds": "463463/30000",
+          "end_time_fraction_seconds": "31031/2000"
+        },
+        {
+          "id": "A22-07",
+          "side": "right",
+          "start_frame": 964,
+          "end_frame": 970,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises after the turn back toward the camera.",
+          "start_time_fraction_seconds": "241241/15000",
+          "end_time_fraction_seconds": "97097/6000"
+        },
+        {
+          "id": "A22-08",
+          "side": "left",
+          "start_frame": 978,
+          "end_frame": 1001,
+          "provenance": "ai_visibility_limited_transition",
+          "timing_status": "broad_bracket_onset_visibility_limited",
+          "note": "Below at the early endpoint and above at the late endpoint; the crossing itself is not cleanly visible, so the bracket is broad.",
+          "start_time_fraction_seconds": "163163/10000",
+          "end_time_fraction_seconds": "1002001/60000"
+        },
+        {
+          "id": "A22-09",
+          "side": "right",
+          "start_frame": 1002,
+          "end_frame": 1006,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises beside the head.",
+          "start_time_fraction_seconds": "167167/10000",
+          "end_time_fraction_seconds": "503503/30000"
+        },
+        {
+          "id": "A22-10",
+          "side": "right",
+          "start_frame": 1034,
+          "end_frame": 1038,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist leads the rising pair.",
+          "start_time_fraction_seconds": "517517/30000",
+          "end_time_fraction_seconds": "173173/10000"
+        },
+        {
+          "id": "A22-11",
+          "side": "left",
+          "start_frame": 1034,
+          "end_frame": 1041,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist reaches its shoulder level slightly later in the same rise.",
+          "start_time_fraction_seconds": "517517/30000",
+          "end_time_fraction_seconds": "347347/20000"
+        },
+        {
+          "id": "A22-12",
+          "side": "right",
+          "start_frame": 1067,
+          "end_frame": 1071,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises in the next bilateral raise.",
+          "start_time_fraction_seconds": "1068067/60000",
+          "end_time_fraction_seconds": "357357/20000"
+        },
+        {
+          "id": "A22-13",
+          "side": "left",
+          "start_frame": 1067,
+          "end_frame": 1073,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist follows into the same high hold.",
+          "start_time_fraction_seconds": "1068067/60000",
+          "end_time_fraction_seconds": "1074073/60000"
+        },
+        {
+          "id": "A22-14",
+          "side": "right",
+          "start_frame": 1133,
+          "end_frame": 1140,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises toward the face while the left stays low.",
+          "start_time_fraction_seconds": "1134133/60000",
+          "end_time_fraction_seconds": "19019/1000"
+        },
+        {
+          "id": "A22-15",
+          "side": "left",
+          "start_frame": 1162,
+          "end_frame": 1168,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist rises into the bilateral raise.",
+          "start_time_fraction_seconds": "581581/30000",
+          "end_time_fraction_seconds": "73073/3750"
+        },
+        {
+          "id": "A22-16",
+          "side": "right",
+          "start_frame": 1162,
+          "end_frame": 1168,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises into the same bilateral raise.",
+          "start_time_fraction_seconds": "581581/30000",
+          "end_time_fraction_seconds": "73073/3750"
+        },
+        {
+          "id": "A22-17",
+          "side": "left",
+          "start_frame": 1199,
+          "end_frame": 1203,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist reaches its shoulder level; the raised fingers are not used as evidence.",
+          "start_time_fraction_seconds": "1200199/60000",
+          "end_time_fraction_seconds": "401401/20000"
+        },
+        {
+          "id": "A22-18",
+          "side": "left",
+          "start_frame": 1338,
+          "end_frame": 1344,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist rises while the right side stays ambiguous.",
+          "start_time_fraction_seconds": "223223/10000",
+          "end_time_fraction_seconds": "14014/625"
+        },
+        {
+          "id": "A22-19",
+          "side": "right",
+          "start_frame": 1367,
+          "end_frame": 1371,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises into another hold.",
+          "start_time_fraction_seconds": "1368367/60000",
+          "end_time_fraction_seconds": "457457/20000"
+        },
+        {
+          "id": "A22-20",
+          "side": "right",
+          "start_frame": 1413,
+          "end_frame": 1417,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises overhead.",
+          "start_time_fraction_seconds": "471471/20000",
+          "end_time_fraction_seconds": "1418417/60000"
+        },
+        {
+          "id": "A22-21",
+          "side": "left",
+          "start_frame": 1413,
+          "end_frame": 1417,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist rises overhead in the same motion.",
+          "start_time_fraction_seconds": "471471/20000",
+          "end_time_fraction_seconds": "1418417/60000"
+        },
+        {
+          "id": "A22-22",
+          "side": "right",
+          "start_frame": 1482,
+          "end_frame": 1486,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises clearly in front toward overhead.",
+          "start_time_fraction_seconds": "247247/10000",
+          "end_time_fraction_seconds": "743743/30000"
+        },
+        {
+          "id": "A22-23",
+          "side": "left",
+          "start_frame": 1482,
+          "end_frame": 1486,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist rises clearly in front toward overhead.",
+          "start_time_fraction_seconds": "247247/10000",
+          "end_time_fraction_seconds": "743743/30000"
+        },
+        {
+          "id": "A22-24",
+          "side": "right",
+          "start_frame": 1556,
+          "end_frame": 1560,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises while the left stays lower across the chest.",
+          "start_time_fraction_seconds": "389389/15000",
+          "end_time_fraction_seconds": "13013/500"
+        },
+        {
+          "id": "A22-25",
+          "side": "left",
+          "start_frame": 1613,
+          "end_frame": 1623,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist reaches its own lowered shoulder; the opposite shoulder is not the reference.",
+          "start_time_fraction_seconds": "1614613/60000",
+          "end_time_fraction_seconds": "541541/20000"
+        },
+        {
+          "id": "A22-26",
+          "side": "right",
+          "start_frame": 1617,
+          "end_frame": 1623,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises in the same overhead movement.",
+          "start_time_fraction_seconds": "539539/20000",
+          "end_time_fraction_seconds": "541541/20000"
+        },
+        {
+          "id": "A22-27",
+          "side": "right",
+          "start_frame": 1650,
+          "end_frame": 1656,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Crossed right arm approaches and reaches its own shoulder level.",
+          "start_time_fraction_seconds": "11011/400",
+          "end_time_fraction_seconds": "69069/2500"
+        },
+        {
+          "id": "A22-28",
+          "side": "right",
+          "start_frame": 1674,
+          "end_frame": 1678,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises into a high hold; the left stays below.",
+          "start_time_fraction_seconds": "279279/10000",
+          "end_time_fraction_seconds": "839839/30000"
+        },
+        {
+          "id": "A22-29",
+          "side": "right",
+          "start_frame": 1726,
+          "end_frame": 1738,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Torso lean contributes to the extended right wrist crossing its own shoulder height.",
+          "start_time_fraction_seconds": "863863/30000",
+          "end_time_fraction_seconds": "869869/30000"
+        },
+        {
+          "id": "A22-30",
+          "side": "right",
+          "start_frame": 1776,
+          "end_frame": 1782,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Outstretched right wrist crosses its own shoulder height during the final movement.",
+          "start_time_fraction_seconds": "37037/1250",
+          "end_time_fraction_seconds": "297297/10000"
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "U22-01",
+          "side": "right",
+          "start_frame": 608,
+          "end_frame": 613,
+          "reason": "Human reported an unresolved equality/below state at 609-611; conservative AI envelope retained.",
+          "start_time_fraction_seconds": "19019/1875",
+          "end_time_fraction_seconds": "613613/60000"
+        },
+        {
+          "id": "U22-02",
+          "side": "left",
+          "start_frame": 948,
+          "end_frame": 963,
+          "reason": "Turn away from the camera hides wrists and relative shoulder height.",
+          "start_time_fraction_seconds": "79079/5000",
+          "end_time_fraction_seconds": "321321/20000"
+        },
+        {
+          "id": "U22-02R",
+          "side": "right",
+          "start_frame": 948,
+          "end_frame": 963,
+          "reason": "Turn away from the camera hides wrists and relative shoulder height.",
+          "start_time_fraction_seconds": "79079/5000",
+          "end_time_fraction_seconds": "321321/20000"
+        },
+        {
+          "id": "U22-03",
+          "side": "left",
+          "start_frame": 1246,
+          "end_frame": 1258,
+          "reason": "Left wrist passes behind the torso or hip; inferred choreography is not a negative label.",
+          "start_time_fraction_seconds": "623623/30000",
+          "end_time_fraction_seconds": "629629/30000"
+        },
+        {
+          "id": "U22-04",
+          "side": "right",
+          "start_frame": 1276,
+          "end_frame": 1300,
+          "reason": "Outstretched wrist close to the covered shoulder joint; equality cannot be decided.",
+          "start_time_fraction_seconds": "319319/15000",
+          "end_time_fraction_seconds": "13013/600"
+        },
+        {
+          "id": "U22-05",
+          "side": "right",
+          "start_frame": 1309,
+          "end_frame": 1329,
+          "reason": "Right wrist hidden behind the torso during part of the interval.",
+          "start_time_fraction_seconds": "1310309/60000",
+          "end_time_fraction_seconds": "443443/20000"
+        },
+        {
+          "id": "U22-06",
+          "side": "right",
+          "start_frame": 1338,
+          "end_frame": 1348,
+          "reason": "Raised fingers visible but wrist near its own shoulder; event presence unresolved.",
+          "start_time_fraction_seconds": "223223/10000",
+          "end_time_fraction_seconds": "337337/15000"
+        },
+        {
+          "id": "U22-07",
+          "side": "left",
+          "start_frame": 1391,
+          "end_frame": 1399,
+          "reason": "Left wrist briefly passes behind the torso or hip.",
+          "start_time_fraction_seconds": "1392391/60000",
+          "end_time_fraction_seconds": "1400399/60000"
+        },
+        {
+          "id": "U22-08",
+          "side": "left",
+          "start_frame": 1448,
+          "end_frame": 1456,
+          "reason": "Left wrist passes behind the shoulder during the rise; crossing not directly visible.",
+          "start_time_fraction_seconds": "181181/7500",
+          "end_time_fraction_seconds": "91091/3750"
+        },
+        {
+          "id": "U22-09",
+          "side": "right",
+          "start_frame": 1448,
+          "end_frame": 1456,
+          "reason": "Right wrist passes behind the shoulder during the rise; crossing not directly visible.",
+          "start_time_fraction_seconds": "181181/7500",
+          "end_time_fraction_seconds": "91091/3750"
+        },
+        {
+          "id": "U22-10",
+          "side": "left",
+          "start_frame": 1526,
+          "end_frame": 1534,
+          "reason": "Fingers above shoulder level while wrist equality remains indistinguishable from slightly below.",
+          "start_time_fraction_seconds": "763763/30000",
+          "end_time_fraction_seconds": "767767/30000"
+        },
+        {
+          "id": "U22-11",
+          "side": "right",
+          "start_frame": 1526,
+          "end_frame": 1534,
+          "reason": "Fingers above shoulder level while wrist equality remains indistinguishable from slightly below.",
+          "start_time_fraction_seconds": "763763/30000",
+          "end_time_fraction_seconds": "767767/30000"
+        },
+        {
+          "id": "U22-12",
+          "side": "left",
+          "start_frame": 1576,
+          "end_frame": 1598,
+          "reason": "Body turn hides the left wrist or its shoulder reference.",
+          "start_time_fraction_seconds": "197197/7500",
+          "end_time_fraction_seconds": "799799/30000"
+        },
+        {
+          "id": "U22-13",
+          "side": "right",
+          "start_frame": 1576,
+          "end_frame": 1598,
+          "reason": "Body turn hides the right wrist or its shoulder reference.",
+          "start_time_fraction_seconds": "197197/7500",
+          "end_time_fraction_seconds": "799799/30000"
+        },
+        {
+          "id": "U22-14",
+          "side": "left",
+          "start_frame": 1772,
+          "end_frame": 1786,
+          "reason": "Extended left wrist remains near its shoulder height during the final movement.",
+          "start_time_fraction_seconds": "443443/15000",
+          "end_time_fraction_seconds": "893893/30000"
+        }
+      ]
+    },
+    {
+      "clip_id": "hiphop_d23",
+      "source": {
+        "filename": "gMH_sFM_c01_d23_mMH3_ch11.mp4",
+        "size_bytes": 63536799,
+        "sha256": "de6a2652b6290d2be9de275df2c2d325e7c473d202fba00cac5e6b21f53305d4",
+        "frame_rate": "60000/1001",
+        "frame_indices_zero_based": true,
+        "time_origin": "first_original_video_frame",
+        "time_formula_seconds": "frame_index * 1001 / 60000",
+        "analysis_start_seconds": "10",
+        "analysis_end_seconds_exclusive": "34",
+        "analysis_first_frame": 600,
+        "analysis_last_frame": 2037
+      },
+      "events": [
+        {
+          "id": "A23-01",
+          "side": "right",
+          "start_frame": 605,
+          "end_frame": 608,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Screen-left wrist rises from below to visibly above its shoulder at the analysis start.",
+          "start_time_fraction_seconds": "121121/12000",
+          "end_time_fraction_seconds": "19019/1875"
+        },
+        {
+          "id": "A23-02",
+          "side": "left",
+          "start_frame": 606,
+          "end_frame": 609,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Screen-right wrist follows in the same opening raise.",
+          "start_time_fraction_seconds": "101101/10000",
+          "end_time_fraction_seconds": "203203/20000"
+        },
+        {
+          "id": "A23-03",
+          "side": "right",
+          "start_frame": 737,
+          "end_frame": 741,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises through shoulder level during the second bilateral raise.",
+          "start_time_fraction_seconds": "737737/60000",
+          "end_time_fraction_seconds": "247247/20000"
+        },
+        {
+          "id": "A23-04",
+          "side": "left",
+          "start_frame": 738,
+          "end_frame": 742,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left cuff reaches shoulder level slightly later in the same motion.",
+          "start_time_fraction_seconds": "123123/10000",
+          "end_time_fraction_seconds": "371371/30000"
+        },
+        {
+          "id": "A23-05",
+          "side": "right",
+          "start_frame": 1277,
+          "end_frame": 1282,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist rises rapidly during the turn; motion blur prevents exact timing.",
+          "start_time_fraction_seconds": "1278277/60000",
+          "end_time_fraction_seconds": "641641/30000"
+        },
+        {
+          "id": "A23-06",
+          "side": "left",
+          "start_frame": 1277,
+          "end_frame": 1282,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist is visible rising to shoulder height before the turning overlap.",
+          "start_time_fraction_seconds": "1278277/60000",
+          "end_time_fraction_seconds": "641641/30000"
+        },
+        {
+          "id": "A23-07",
+          "side": "left",
+          "start_frame": 1438,
+          "end_frame": 1444,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist progresses from below to at/above its shoulder during a bilateral raise.",
+          "start_time_fraction_seconds": "719719/30000",
+          "end_time_fraction_seconds": "361361/15000"
+        },
+        {
+          "id": "A23-08",
+          "side": "right",
+          "start_frame": 1439,
+          "end_frame": 1446,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist reaches its shoulder after a clearly lower approach.",
+          "start_time_fraction_seconds": "1440439/60000",
+          "end_time_fraction_seconds": "241241/10000"
+        },
+        {
+          "id": "A23-09",
+          "side": "right",
+          "start_frame": 1500,
+          "end_frame": 1506,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist leads another bilateral raise.",
+          "start_time_fraction_seconds": "1001/40",
+          "end_time_fraction_seconds": "251251/10000"
+        },
+        {
+          "id": "A23-10",
+          "side": "left",
+          "start_frame": 1508,
+          "end_frame": 1515,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist reaches its own shoulder level as the arms extend forward.",
+          "start_time_fraction_seconds": "377377/15000",
+          "end_time_fraction_seconds": "101101/4000"
+        },
+        {
+          "id": "A23-11",
+          "side": "left",
+          "start_frame": 1646,
+          "end_frame": 1649,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Left wrist rises toward the chin and reaches above its shoulder height.",
+          "start_time_fraction_seconds": "823823/30000",
+          "end_time_fraction_seconds": "1650649/60000"
+        },
+        {
+          "id": "A23-12",
+          "side": "right",
+          "start_frame": 1649,
+          "end_frame": 1653,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Right wrist follows the left upward.",
+          "start_time_fraction_seconds": "1650649/60000",
+          "end_time_fraction_seconds": "551551/20000"
+        },
+        {
+          "id": "A23-13",
+          "side": "left",
+          "start_frame": 1880,
+          "end_frame": 1884,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "During the lateral lean the left wrist reaches its lowered same-side shoulder.",
+          "start_time_fraction_seconds": "47047/1500",
+          "end_time_fraction_seconds": "157157/5000"
+        },
+        {
+          "id": "A23-14",
+          "side": "right",
+          "start_frame": 1989,
+          "end_frame": 1994,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Back-facing right wrist extends upward and reaches its own shoulder height.",
+          "start_time_fraction_seconds": "663663/20000",
+          "end_time_fraction_seconds": "997997/30000"
+        },
+        {
+          "id": "A23-15",
+          "side": "left",
+          "start_frame": 2023,
+          "end_frame": 2029,
+          "provenance": "ai_visual_candidate_not_human_confirmed",
+          "timing_status": "conservative_ai_bracket",
+          "note": "Forward-raising far arm identified as anatomical left reaches its shoulder and continues high to the analysis end.",
+          "start_time_fraction_seconds": "2025023/60000",
+          "end_time_fraction_seconds": "2031029/60000"
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "U23-01",
+          "side": "left",
+          "start_frame": 768,
+          "end_frame": 810,
+          "reason": "Left wrist passes behind the torso or hip and cannot be followed reliably.",
+          "start_time_fraction_seconds": "8008/625",
+          "end_time_fraction_seconds": "27027/2000"
+        },
+        {
+          "id": "U23-02",
+          "side": "right",
+          "start_frame": 903,
+          "end_frame": 912,
+          "reason": "Wrist versus covered shoulder joint cannot be decided; fingers are higher than the wrist.",
+          "start_time_fraction_seconds": "301301/20000",
+          "end_time_fraction_seconds": "19019/1250"
+        },
+        {
+          "id": "U23-03",
+          "side": "left",
+          "start_frame": 1282,
+          "end_frame": 1285,
+          "reason": "Left wrist overlaps or is obscured during the turn after the visible raise.",
+          "start_time_fraction_seconds": "641641/30000",
+          "end_time_fraction_seconds": "257257/12000"
+        },
+        {
+          "id": "U23-04",
+          "side": "right",
+          "start_frame": 1291,
+          "end_frame": 1298,
+          "reason": "Right wrist obscured by the head or torso without an observed below reset.",
+          "start_time_fraction_seconds": "1292291/60000",
+          "end_time_fraction_seconds": "649649/30000"
+        },
+        {
+          "id": "U23-05",
+          "side": "right",
+          "start_frame": 1548,
+          "end_frame": 1552,
+          "reason": "Forward right wrist close to its covered shoulder joint; event presence unresolved.",
+          "start_time_fraction_seconds": "129129/5000",
+          "end_time_fraction_seconds": "97097/3750"
+        },
+        {
+          "id": "U23-06",
+          "side": "left",
+          "start_frame": 1710,
+          "end_frame": 1714,
+          "reason": "Left wrist approaches its shoulder band but below versus equality is indistinguishable.",
+          "start_time_fraction_seconds": "57057/2000",
+          "end_time_fraction_seconds": "857857/30000"
+        },
+        {
+          "id": "U23-07",
+          "side": "left",
+          "start_frame": 1750,
+          "end_frame": 1754,
+          "reason": "Left wrist close to and mostly below its shoulder while the elbow is lifted.",
+          "start_time_fraction_seconds": "7007/240",
+          "end_time_fraction_seconds": "877877/30000"
+        },
+        {
+          "id": "U23-08",
+          "side": "left",
+          "start_frame": 1809,
+          "end_frame": 1813,
+          "reason": "Left wrist near its own shoulder during the lateral extension; crossing unresolved.",
+          "start_time_fraction_seconds": "603603/20000",
+          "end_time_fraction_seconds": "1814813/60000"
+        },
+        {
+          "id": "U23-09",
+          "side": "right",
+          "start_frame": 1949,
+          "end_frame": 1967,
+          "reason": "Far right wrist hidden while turning; later low reappearance does not prove an absent crossing.",
+          "start_time_fraction_seconds": "1950949/60000",
+          "end_time_fraction_seconds": "1968967/60000"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "AI-assisted candidates were manually checked and corrected by the user; not an independent blinded reference or inter-rater reliability study.",
+    "Pilot aggregate event counts were known before this protocol. This is not preregistered or confirmatory analysis.",
+    "Guarded evaluation deliberately omits events near uncertain windows; report excluded events and side-specific evaluated duration.",
+    "Only recordings with an explicit reviewed reference receive accuracy metrics. Other recordings remain inference-only.",
+    "Phases and FPS conditions from one recording are repeated measurements, not independent participants.",
+    "Most hip-hop intervals are AI visual candidates; only 13 d22 events include direct human statements and absolute timing brackets are partially uncertain.",
+    "The d23 clip has no human-reviewed events; its whole event set is AI-only and provisional.",
+    "Events near exclusion windows are removed by the fixed guard; hip-hop metrics are conditional on the retained subset."
+  ],
+  "provenance_sha256": {
+    "protocol": "8a6b5ec945c384afa9dd3d60b31234ff461a482a261dce63293131443bcf5867",
+    "human_records": {
+      "hiphop_d22_review_request_01.json": "3f8d476346d490a841bcef97df2911e8c4a027b3228a132b16e79e66a25decf1",
+      "hiphop_d22_review_request_02.json": "5f1be616bf161a48b3ec5b08c04d92ac294a78250d3bd413656355011f479060",
+      "hiphop_d22_review_request_03.json": "22c5238acbe9ac46609554702b689acb50a99d5104f21810a4b97d049b391981",
+      "hiphop_d22_review_request_04.json": "00e769523816d7cb5973fce77c3f39898667d072decd4bb1bf5468742734157a",
+      "hiphop_d22_review_request_05.json": "8f0e928194eeac6914849f83221851a9ea922ca17e30664efbf43cb9259ea42e",
+      "hiphop_d22_review_request_06.json": "102402a8467e0bb26b61f5738e4ec0ed4cc817e825a33fea87d3cbde83e617fc"
+    },
+    "ai_annotations": {
+      "annotations/hiphop_d22_ai_early_v2.json": "dd7cf740dbe726f2ad974d196d2a975f85cd20490e0be1f28b3e537bc5f605be",
+      "annotations/hiphop_d22_ai_late_v2.json": "eb0ac9acf4bf1e24bcd53ed31faec448edc28edc1f8ebd252ca82136996ee6b7",
+      "annotations/hiphop_d23_ai_review_v2.json": "5618ed921466d8b06023a07dbe3b9938b5f8231437bbfcda8510b419e9e27024"
+    },
+    "builder": "60229f30c569d087b757184a1ef9407287283f2e627e104ec9c99a1497667245"
+  }
+}

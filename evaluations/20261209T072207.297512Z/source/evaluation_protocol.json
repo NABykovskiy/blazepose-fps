@@ -1,0 +1,32 @@
+{
+  "protocol_id": "interval_evaluation_v1",
+  "status": "exploratory_post_pilot_frozen_before_event_level_comparison",
+  "primary_tolerance_seconds": "1/5",
+  "sensitivity_tolerances_seconds": ["1/20", "1/10"],
+  "guard_seconds": "1/5",
+  "matching": "per_side_chronological_maximum_cardinality_then_minimum_total_distance_to_reference_interval",
+  "time_assignment": "first_retained_frame_at_or_above_shoulder",
+  "reference_timing": "inclusive_uncertainty_intervals_no_midpoint_substitution",
+  "exclusion_policy": "Expand same-side unresolved windows by a fixed guard and apply the guard at clip boundaries. Exclude intersecting reference intervals. Add each excluded reference interval expanded by guard to its same-side mask, repeating until stable, so a prediction plausibly associated with a censored event is not counted as a false positive. Exclude prediction timestamps inside final masks. All tolerance analyses use this identical annotation-only domain.",
+  "boundary_policy": "Eligible timestamps satisfy start+guard <= t < end-guard; an entire reference interval must fit.",
+  "pose_failure_policy": "No condition-specific reference exclusions for missing or low-confidence model landmarks; a missed eligible event remains a false negative.",
+  "timing_metrics": "For matched pairs only: minimum and maximum possible absolute timing errors over the annotated interval, in milliseconds; average and median separately. They are bounds conditional on selected matches and assumed annotation intervals, not verified physical errors or confidence intervals.",
+  "undefined_metrics": "JSON null and empty CSV fields; never replace undefined precision, recall or timing error with zero.",
+  "reference_resolution": {
+    "U01": "retain exclusion: visibility is corrected but crossing presence was not explicitly decided",
+    "U02": "remove exclusion: reviewer reports no crossing",
+    "U03": "record reviewer event at shown frame1095 with provisional preview-resolution interval1092-1095; do not claim full-rate verification",
+    "U04": "retain exclusion: crossing not visible",
+    "U05": "retain exclusion: crossing not visible",
+    "U06": "retain conservative exclusion for hidden wrist despite reviewer reporting no below return; do not add event",
+    "U07": "retain exclusion: self-occlusion",
+    "U08": "retain exclusion: self-occlusion"
+  },
+  "limitations": [
+    "AI-assisted candidates were manually checked and corrected by the user; not an independent blinded reference or inter-rater reliability study.",
+    "Pilot aggregate event counts were known before this protocol. This is not preregistered or confirmatory analysis.",
+    "Guarded evaluation deliberately omits events near uncertain windows; report excluded events and side-specific evaluated duration.",
+    "Only recordings with an explicit reviewed reference receive accuracy metrics. Other recordings remain inference-only.",
+    "Phases and FPS conditions from one recording are repeated measurements, not independent participants."
+  ]
+}

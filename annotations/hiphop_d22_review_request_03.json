@@ -1,0 +1,110 @@
+{
+  "review_request_id": "hiphop_d22_review_03",
+  "clip_id": "hiphop_d22",
+  "status": "human_observations_recorded_with_confirmed_uncertainty_partial_clip_not_frozen_reference",
+  "prepared_by": "AI_assistant",
+  "reviewer_kind": "human",
+  "recorded_by": "AI_assistant",
+  "feedback_verbatim_ru": "568–579: правая рука не пересекает плечо, на равно становится примерно с 577 кадра, левая рука тоже не пересекает, на ровне с плечом с 576 кадра,\n\n600–611: кисть правой руки не пересекает по высоте плечо на всех кадра, максимум на последних 3 поравнялась с ними",
+  "interpretation_notes": [
+    "The reviewer reports no crossing above shoulder height but also describes reaching shoulder level. Under the existing event definition, reaching at-or-above level from below qualifies; strict elevation above the shoulder is not required.",
+    "For frames568-579, right577 is explicitly approximate and left576 is the stated onset of equality. No adjacent last-below frames are explicitly supplied; do not fabricate exact crossing brackets.",
+    "The last three presented frames of the600-611 window are609,610,611. In a follow-up, the human reviewer confirmed that equality versus slightly below shoulder level is visually indistinguishable. Preserve this as an unresolved interval, not a negative interval or a confirmed event.",
+    "These partial observations do not establish complete per-frame states or an exhaustive full-clip reference."
+  ],
+  "source_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+  "source_sha256": "2590736627aac52ad0a7d52beff8b2a019051b9fccd6a8abc7edfb5cbf324827",
+  "source_identity_manifest": "results/20261208T140321.883605Z/manifest.json",
+  "frame_rate": "60000/1001",
+  "frame_indices_zero_based": true,
+  "previous_human_review": "annotations/hiphop_d22_review_request_02.json",
+  "selection_basis": "Next chronological candidate windows from the source-only six-frame-step screening recorded in review_request_02; no pose predictions or automatic event CSVs used.",
+  "screening_manifest": "review_frames/hiphop_d22_screening_360_714_v1/index.json",
+  "review_manifest": "review_frames/hiphop_d22_human_review_03/index.json",
+  "windows": [
+    {
+      "id": "H22-W03A",
+      "start_frame": 568,
+      "end_frame": 579,
+      "frame_step": 1,
+      "images": ["review_frames/hiphop_d22_human_review_03/sheet_000.png"]
+    },
+    {
+      "id": "H22-W03B",
+      "start_frame": 600,
+      "end_frame": 611,
+      "frame_step": 1,
+      "images": ["review_frames/hiphop_d22_human_review_03/sheet_001.png"]
+    }
+  ],
+  "display": {
+    "source_only_no_pose_overlays": true,
+    "crop_xywh": [650, 330, 600, 400],
+    "pixel_scale": 1,
+    "all_presented_sheets_visually_checked": true
+  },
+  "questions": [
+    {
+      "id": "H22-06",
+      "window_id": "H22-W03A",
+      "side": "left",
+      "wrist_image_side_in_this_window": "right",
+      "question_ru": "Кадры 568–579: есть ли переход левого запястья (справа на изображении) снизу вверх через уровень своего плеча? Если да, укажите последний кадр ниже и первый на уровне или выше; если нет или положение неразличимо, так и укажите.",
+      "response": {
+        "status": "shoulder_level_onset_reported_last_below_not_explicit",
+        "reviewer_crossing_description_ru": "левая рука тоже не пересекает, на ровне с плечом с 576 кадра",
+        "reported_at_level_from_frame": 576,
+        "last_below_frame": null,
+        "exact_crossing_bracket_confirmed": false,
+        "protocol_note": "Reaching shoulder level from below qualifies even without rising above it."
+      }
+    },
+    {
+      "id": "H22-07",
+      "window_id": "H22-W03A",
+      "side": "right",
+      "wrist_image_side_in_this_window": "left",
+      "question_ru": "Кадры 568–579: есть ли переход правого запястья (слева на изображении) снизу вверх через уровень своего плеча? Если да, укажите последний кадр ниже и первый на уровне или выше; если нет или положение неразличимо, так и укажите.",
+      "response": {
+        "status": "approximate_shoulder_level_onset_reported",
+        "reviewer_crossing_description_ru": "правая рука не пересекает плечо, на равно становится примерно с 577 кадра",
+        "approximate_at_level_from_frame": 577,
+        "last_below_frame": null,
+        "exact_crossing_bracket_confirmed": false,
+        "protocol_note": "Reaching shoulder level from below qualifies even without rising above it; the approximate onset is not an exact frame bracket."
+      }
+    },
+    {
+      "id": "H22-08",
+      "window_id": "H22-W03B",
+      "side": "right",
+      "wrist_image_side_in_this_window": "right",
+      "question_ru": "Кадры 600–611: есть ли переход правого запястья снизу вверх через уровень своего правого плеча? Рука идёт поперёк груди, её кисть здесь справа на изображении. Сравнивайте с собственным правым плечом, а не с противоположным. Если переход есть, укажите последний кадр ниже и первый на уровне или выше; если нет или положение неразличимо, так и укажите.",
+      "response": {
+        "status": "visually_indistinguishable_equality_or_below_confirmed_by_human",
+        "reviewer_crossing_description_ru": "кисть правой руки не пересекает по высоте плечо на всех кадра, максимум на последних 3 поравнялась с ними",
+        "last_three_presented_frames": [609, 610, 611],
+        "shoulder_level_relation": "indistinguishable_at_level_or_slightly_below",
+        "last_below_frame": null,
+        "exact_crossing_bracket_confirmed": false,
+        "clarification_question_ru": "На кадрах 609–611 правое запястье действительно достигает уровня своего правого плеча или остаётся чуть ниже? Если это неразличимо, так и укажите.",
+        "clarification_response": {
+          "verbatim_ru": "не различимо, достигает или чуть-чуть ниже",
+          "reviewer_kind": "human"
+        },
+        "uncertain_interval": {
+          "side": "right",
+          "start_frame": 609,
+          "end_frame": 611,
+          "status": "unresolved_reference_candidate_not_frozen",
+          "event_presence": "undetermined",
+          "negative_interval_confirmed": false
+        }
+      }
+    }
+  ],
+  "review_instructions_ru": "Нужны только пересечения снизу вверх относительно плечевого сустава той же руки. Отсутствие пересечения — допустимый ответ. Если запястье уже на уровне или выше в начале окна либо остаётся неясным в конце, сообщите об этом: окно можно расширить. Не угадывайте скрытое положение. Отметьте другие пересечения в показанных окнах, если они есть.",
+  "limitations": "These are two short candidate windows, not an exhaustive frame-by-frame annotation or a full-clip human reference.",
+  "reference_updated": false,
+  "accuracy_metrics_updated": false
+}

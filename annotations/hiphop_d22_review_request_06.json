@@ -1,0 +1,126 @@
+{
+  "review_request_id": "hiphop_d22_review_06",
+  "clip_id": "hiphop_d22",
+  "status": "human_last_below_and_negative_window_observations_recorded_partial_clip_not_frozen_reference",
+  "prepared_by": "AI_assistant",
+  "reviewer_kind": "human",
+  "recorded_by": "AI_assistant",
+  "feedback_verbatim_ru": "724–735: правая последний ниже 731, левая 732\n798–809: и правая и левая всегда ниже.",
+  "interpretation_notes": [
+    "For frames 724-735, the human reviewer explicitly identified right731 and left732 as the last frames below the same-side shoulder. First at-or-above frames were not explicitly supplied; the prior confirmation for requests 04 and 05 does not apply to these new observations.",
+    "For frames 798-809 inclusive, the human reviewer stated that both wrists remain below their same-side shoulders throughout. This confirms a negative upward-event interval for each side within this window only.",
+    "These partial observations do not establish an exhaustive full-clip reference."
+  ],
+  "source_filename": "gMH_sFM_c01_d22_mMH3_ch04.mp4",
+  "source_sha256": "2590736627aac52ad0a7d52beff8b2a019051b9fccd6a8abc7edfb5cbf324827",
+  "source_identity_manifest": "results/20261208T140321.883605Z/manifest.json",
+  "frame_rate": "60000/1001",
+  "frame_indices_zero_based": true,
+  "previous_human_review": "annotations/hiphop_d22_review_request_05.json",
+  "selection_basis": "Chronological source-only visual screening of frames 720-858 at a six-frame step, followed by consecutive-frame export of a rising-arm window and a near-shoulder-height candidate window. No pose predictions or automatic event CSVs used.",
+  "screening_manifest": "review_frames/hiphop_d22_screening_720_858_v1/index.json",
+  "screening": {
+    "reviewer_kind": "AI_assistant",
+    "first_sampled_frame": 720,
+    "last_sampled_frame": 858,
+    "frame_step": 6,
+    "all_presented_sheets_visually_checked": true,
+    "notes": [
+      "Sampled frames 726-732 suggest both wrists rising through shoulder height; consecutive frames 724-735 are presented for human review, without suggested crossing endpoints.",
+      "Frames 798-810 show both arms opening while the torso leans forward. Frames 798-809 are presented to check whether either wrist actually reaches its same-side shoulder height; no event is assumed.",
+      "The similar arm-opening movement around sampled frames 834-840 remains a pending candidate for consecutive-frame review.",
+      "Sparse screening does not confirm event absence between sampled frames, continuous coverage, or an exhaustive full-clip reference. Frames 715-719 were not included in this screening."
+    ]
+  },
+  "review_manifest": "review_frames/hiphop_d22_human_review_06/index.json",
+  "windows": [
+    {
+      "id": "H22-W06A",
+      "start_frame": 724,
+      "end_frame": 735,
+      "frame_step": 1,
+      "images": ["review_frames/hiphop_d22_human_review_06/sheet_000.png"]
+    },
+    {
+      "id": "H22-W06B",
+      "start_frame": 798,
+      "end_frame": 809,
+      "frame_step": 1,
+      "images": ["review_frames/hiphop_d22_human_review_06/sheet_001.png"]
+    }
+  ],
+  "display": {
+    "source_only_no_pose_overlays": true,
+    "crop_xywh": [650, 330, 600, 400],
+    "pixel_scale": 1,
+    "all_presented_sheets_visually_checked": true
+  },
+  "questions": [
+    {
+      "id": "H22-15",
+      "window_id": "H22-W06A",
+      "side": "left",
+      "wrist_image_side_in_this_window": "right",
+      "question_ru": "Кадры 724–735: достигает ли левое запястье (справа на изображении) уровня своего левого плеча снизу? Если да, укажите последний кадр ниже → первый на уровне или выше. Если события нет или положение неразличимо, так и укажите.",
+      "response": {
+        "status": "last_below_frame_reported_first_at_or_above_not_explicit",
+        "reported_frame": 732,
+        "frame_boundary_meaning": "last_below",
+        "last_below_frame": 732,
+        "first_at_or_above_frame": null,
+        "exact_crossing_bracket_confirmed": false
+      }
+    },
+    {
+      "id": "H22-16",
+      "window_id": "H22-W06A",
+      "side": "right",
+      "wrist_image_side_in_this_window": "left",
+      "question_ru": "Кадры 724–735: достигает ли правое запястье (слева на изображении) уровня своего правого плеча снизу? Если да, укажите последний кадр ниже → первый на уровне или выше. Если события нет или положение неразличимо, так и укажите.",
+      "response": {
+        "status": "last_below_frame_reported_first_at_or_above_not_explicit",
+        "reported_frame": 731,
+        "frame_boundary_meaning": "last_below",
+        "last_below_frame": 731,
+        "first_at_or_above_frame": null,
+        "exact_crossing_bracket_confirmed": false
+      }
+    },
+    {
+      "id": "H22-17",
+      "window_id": "H22-W06B",
+      "side": "left",
+      "wrist_image_side_in_this_window": "right",
+      "question_ru": "Кадры 798–809: достигает ли левое запястье (справа на изображении) уровня своего левого плеча или остаётся ниже? Если есть переход снизу, укажите последний кадр ниже → первый на уровне или выше. Отсутствие события и неразличимое положение — допустимые ответы.",
+      "response": {
+        "status": "below_shoulder_throughout_window_confirmed_by_human",
+        "start_frame": 798,
+        "end_frame": 809,
+        "endpoints_inclusive": true,
+        "shoulder_level_relation": "below",
+        "event_presence": "absent",
+        "negative_interval_confirmed": true
+      }
+    },
+    {
+      "id": "H22-18",
+      "window_id": "H22-W06B",
+      "side": "right",
+      "wrist_image_side_in_this_window": "left",
+      "question_ru": "Кадры 798–809: достигает ли правое запястье (слева на изображении) уровня своего правого плеча или остаётся ниже? Если есть переход снизу, укажите последний кадр ниже → первый на уровне или выше. Отсутствие события и неразличимое положение — допустимые ответы.",
+      "response": {
+        "status": "below_shoulder_throughout_window_confirmed_by_human",
+        "start_frame": 798,
+        "end_frame": 809,
+        "endpoints_inclusive": true,
+        "shoulder_level_relation": "below",
+        "event_presence": "absent",
+        "negative_interval_confirmed": true
+      }
+    }
+  ],
+  "review_instructions_ru": "Сравнивайте запястье с плечевым суставом той же руки по высоте в изображении, даже при наклоне корпуса. Достижение уровня тоже считается событием. Укажите последний кадр ниже и первый на уровне или выше; неразличимые промежуточные кадры не угадывайте. Если события нет, сообщите об этом. Если событие выходит за границы окна, окно можно расширить. Отметьте другие переходы снизу вверх в показанных окнах, если они есть.",
+  "limitations": "These are two short candidate windows, not an exhaustive frame-by-frame annotation or a full-clip human reference.",
+  "reference_updated": false,
+  "accuracy_metrics_updated": false
+}

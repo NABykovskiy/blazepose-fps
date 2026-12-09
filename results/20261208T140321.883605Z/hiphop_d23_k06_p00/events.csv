@@ -1,0 +1,15 @@
+side,frame_index,time_seconds,previous_frame_index,crossing_interval_start_seconds,crossing_interval_end_seconds,time_assignment,reference_status
+left,612,10.2102,606,10.1101,10.2102,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,612,10.2102,606,10.1101,10.2102,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,744,12.4124,738,12.3123,12.4124,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,744,12.4124,738,12.3123,12.4124,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1284,21.4214,1278,21.3213,21.4214,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1290,21.5215,1284,21.4214,21.5215,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1302,21.7217,1296,21.6216,21.7217,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1446,24.1241,1440,24.024,24.1241,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1446,24.1241,1440,24.024,24.1241,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1512,25.2252,1506,25.1251,25.2252,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1650,27.5275,1644,27.4274,27.5275,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1884,31.4314,1878,31.3313,31.4314,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1998,33.3333,1992,33.2332,33.3333,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,2028,33.8338,2022,33.7337,33.8338,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth

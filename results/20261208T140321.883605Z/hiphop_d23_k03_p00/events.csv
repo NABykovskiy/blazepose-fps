@@ -1,0 +1,17 @@
+side,frame_index,time_seconds,previous_frame_index,crossing_interval_start_seconds,crossing_interval_end_seconds,time_assignment,reference_status
+left,609,10.16015,606,10.1101,10.16015,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,609,10.16015,606,10.1101,10.16015,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,741,12.36235,738,12.3123,12.36235,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,741,12.36235,738,12.3123,12.36235,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1281,21.37135,1278,21.3213,21.37135,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1281,21.37135,1278,21.3213,21.37135,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1302,21.7217,1299,21.67165,21.7217,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1443,24.07405,1440,24.024,24.07405,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1443,24.07405,1440,24.024,24.07405,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1509,25.17515,1506,25.1251,25.17515,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1512,25.2252,1509,25.17515,25.2252,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1650,27.5275,1647,27.47745,27.5275,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1653,27.57755,1650,27.5275,27.57755,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,1884,31.4314,1881,31.38135,31.4314,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+right,1995,33.28325,1992,33.2332,33.28325,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
+left,2028,33.8338,2025,33.78375,33.8338,first_retained_frame_at_or_above_shoulder,automatic_candidate_not_ground_truth
